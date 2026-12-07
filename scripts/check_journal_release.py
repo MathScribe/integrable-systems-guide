@@ -11,8 +11,9 @@ from audit_resources import Client
 from validate_radar import normalize_doi, parse_date, validate_url
 
 ROOT = Path(__file__).resolve().parents[1]
-# Historical cards retain the evidence and precision available when published.
-POLICY_BASE = "b41ab566c308e3ecc3d48a7d1535850b12087ba4"
+# The last deployed release before the gate was enabled. Unchanged historical
+# citations keep their original precision; later citation or card edits are checked.
+POLICY_BASE = "71fee5bf554a9fcdb6261b8ebde195a7e1bc34df"
 CITATION_FIELDS = ("title", "authors", "doi", "journal", "year", "published",
                    "volume", "issue", "pages", "article_number", "first_online_evidence")
 
