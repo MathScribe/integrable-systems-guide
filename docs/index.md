@@ -14,7 +14,7 @@ hide:
   </div>
 </header>
 
-<div class="radar-browse-controls" data-default-period="all" data-total-count="656" data-earliest-date="2026-06-15">
+<div class="radar-browse-controls" data-default-period="all" data-total-count="699" data-earliest-date="2026-06-15">
   <div class="radar-browse-heading"><h2>论文浏览</h2><span class="radar-search-count" role="status" aria-live="polite"></span></div>
   <div class="radar-filter-bar">
   <div class="radar-local-search" role="search">
@@ -33,6 +33,686 @@ hide:
     <button type="button" class="radar-detail-toggle" hidden>展开</button>
 </div>
 <p class="radar-empty-state" hidden>没有找到匹配论文。试试其他关键词，或清除筛选。</p>
+
+### Solitonic travelling waves for the Gross-Pitaevskii equation in a strip {#paper-arxiv-2612-07776 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-07776" data-radar-month="2026-12" data-radar-date="2026-12-07" data-radar-directions="[&quot;waves&quot;]" data-radar-search="math.AP Gross–Pitaevskii equation dark solitons strip geometry bifurcation">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Solitonic travelling waves for the Gross-Pitaevskii equation in a strip</span><a class="radar-permalink" href="#paper-arxiv-2612-07776" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Philippe Gravejat, Shrish Parmeshwar">Philippe Gravejat, Shrish Parmeshwar</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.07776">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.07776">PDF</a></span><time datetime="2026-12-07" title="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1" aria-label="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1">2026-12-07</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者在带 Neumann 边界的条带中，从一维暗孤子构造新的 Gross–Pitaevskii 行波。</strong></p>
+    <p class="radar-reading-detail">对任意非零亚声速速度，找到随速度变化的显式临界条带宽度。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>结果来自临界宽度附近的微扰构造，行波以固定速度沿条带传播。</p>
+    </div>
+  </details>
+</article>
+
+### Vertex operators for Schur and Schur&#x27;s Q-functions via exactly solvable lattice models {#paper-arxiv-2612-07760 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-07760" data-radar-month="2026-12" data-radar-date="2026-12-07" data-radar-directions="[&quot;structures&quot;]" data-radar-search="math.CO math-ph math.RT nlin.SI Schur functions Schur Q-functions vertex operators six-vertex models KP hierarchy">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Vertex operators for Schur and Schur&#x27;s Q-functions via exactly solvable lattice models</span><a class="radar-permalink" href="#paper-arxiv-2612-07760" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Ben Brubaker, Andrew Hardt, Christian Korff, Simon Wood"><span class="radar-authors-short">Ben Brubaker, Andrew Hardt, et al.</span><span class="radar-authors-full">Ben Brubaker, Andrew Hardt, Christian Korff, Simon Wood</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.07760">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.07760">PDF</a></span><time datetime="2026-12-07" title="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1" aria-label="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1">2026-12-07</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者用非对称六顶点模型的转移矩阵实现 Schur 及 Schur Q 函数的顶点算子。</strong></p>
+    <p class="radar-reading-detail">这一实现可在整数上工作，并给出对称群线性与投影表示 Grothendieck 环乘法的组合描述。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>这些顶点算子分别与 A 型和 B 型 KP 层级的表示有关。</p>
+    </div>
+  </details>
+</article>
+
+### Integro-differential integrable equations for random matrices and directed polymers {#paper-arxiv-2612-07346 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-07346" data-radar-month="2026-12" data-radar-date="2026-12-07" data-radar-directions="[&quot;spectral&quot;, &quot;asymptotics&quot;]" data-radar-search="math-ph math.PR nlin.SI AKNS Fredholm determinant finite-temperature GUE directed polymers operator-valued Riemann–Hilbert">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Integro-differential integrable equations for random matrices and directed polymers</span><a class="radar-permalink" href="#paper-arxiv-2612-07346" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Thomas Bothner, Mattia Cafasso, Amari Jaconelli, Sofia Tarricone"><span class="radar-authors-short">Thomas Bothner, Mattia Cafasso, et al.</span><span class="radar-authors-full">Thomas Bothner, Mattia Cafasso, Amari Jaconelli, Sofia Tarricone</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.07346">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.07346">PDF</a></span><time datetime="2026-12-07" title="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1" aria-label="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1">2026-12-07</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者从有限温 GUE Hermite 核的 Fredholm 行列式导出积分–微分型 AKNS 系统。</strong></p>
+    <p class="radar-reading-detail">特化后出现积分–微分型 σ-Painlevé IV 方程，以及非交换的 Merola–Ragnisco–Tu 格点系统。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>推导使用算子值 Riemann–Hilbert 问题，把随机矩阵和有向聚合物中的行列式与可积方程联系起来。</p>
+    </div>
+  </details>
+</article>
+
+### Global well-posedness and scattering for the mass-critical NLS with an inverse-square potential {#paper-arxiv-2612-07336 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-07336" data-radar-month="2026-12" data-radar-date="2026-12-07" data-radar-directions="[&quot;waves&quot;]" data-radar-search="math.AP mass-critical NLS inverse-square potential scattering Hardy threshold">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Global well-posedness and scattering for the mass-critical NLS with an inverse-square potential</span><a class="radar-permalink" href="#paper-arxiv-2612-07336" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Xuan Liu">Xuan Liu</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.07336">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.07336">PDF</a></span><time datetime="2026-12-07" title="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1" aria-label="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1">2026-12-07</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者证明带反平方势的质量临界 NLS 在三维及以上的全局适定性与散射。</strong></p>
+    <p class="radar-reading-detail">势强度在 Hardy 界以上时，散焦情形覆盖任意 L² 初值。聚焦情形要求质量低于相应基态阈值。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>吸引势使用带势基态的质量，非负势使用自由方程基态的质量。</p>
+    </div>
+  </details>
+</article>
+
+### Borel Summation, Exact WKB and the Direct Monodromy Problem for the Six Painlevé Equations {#paper-arxiv-2612-07304 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-07304" data-radar-month="2026-12" data-radar-date="2026-12-07" data-radar-directions="[&quot;spectral&quot;, &quot;asymptotics&quot;]" data-radar-search="math-ph math.DG math.FA nlin.SI Painlevé I–VI exact WKB directional Borel summation direct monodromy">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Borel Summation, Exact WKB and the Direct Monodromy Problem for the Six Painlevé Equations</span><a class="radar-permalink" href="#paper-arxiv-2612-07304" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Mohamad Alameddine, Sergej Laub, Olivier Marchal">Mohamad Alameddine, Sergej Laub, Olivier Marchal</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.07304">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.07304">PDF</a></span><time datetime="2026-12-07" title="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1" aria-label="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1">2026-12-07</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者建立六个 Painlevé 方程的形式解和 Lax 波矩阵的方向 Borel 可和性。</strong></p>
+    <p class="radar-reading-detail">在指定 Stokes 区域中，把归一化连接矩阵显式写成单值参数和 ℏ 的函数，解决相应零参数解的正单值问题。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>结果依赖容许时间域与单值参数条件。对满足正则性假设的空间二重零点也给出跨越时的可和性。</p>
+    </div>
+  </details>
+</article>
+
+### Elliptic Integrable Models from Fusion Categories {#paper-arxiv-2612-07029 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-07029" data-radar-month="2026-12" data-radar-date="2026-12-07" data-radar-directions="[&quot;structures&quot;]" data-radar-search="cond-mat.stat-mech cond-mat.str-el hep-th math-ph fusion categories coupled Temperley–Lieb algebra elliptic Baxterisation integrable spin chains">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Elliptic Integrable Models from Fusion Categories</span><a class="radar-permalink" href="#paper-arxiv-2612-07029" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Yuan Miao, Yanming Su, Masahito Yamazaki, Xingyang Yu, Yi Zhang"><span class="radar-authors-short">Yuan Miao, Yanming Su, et al.</span><span class="radar-authors-full">Yuan Miao, Yanming Su, Masahito Yamazaki, Xingyang Yu, Yi Zhang</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.07029">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.07029">PDF</a></span><time datetime="2026-12-07" title="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1" aria-label="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1">2026-12-07</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者从融合范畴的模范畴构造五族椭圆可积自旋链。</strong></p>
+    <p class="radar-reading-detail">融合通道投影给出耦合 Temperley–Lieb 代数的表示，对相应代数作椭圆 Baxter 化得到八顶点型权重。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>具体格点族从 Rep(D₈) 的模范畴得到。投影的表示结论还适用于有限 Abel 群给出的更一般 Tambara–Yamagami 范畴。</p>
+    </div>
+  </details>
+</article>
+
+### Irregular Modules, Quantum Isomonodromy, and the Irregular KZ-BPZ Correspondence {#paper-arxiv-2612-06809 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-06809" data-radar-month="2026-12" data-radar-date="2026-12-07" data-radar-directions="[&quot;spectral&quot;, &quot;structures&quot;]" data-radar-search="hep-th math-ph math.QA math.RT quantum isomonodromy irregular KZ BPZ Wakimoto modules Drinfeld–Sokolov reduction">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Irregular Modules, Quantum Isomonodromy, and the Irregular KZ-BPZ Correspondence</span><a class="radar-permalink" href="#paper-arxiv-2612-06809" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Jie Sun">Jie Sun</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.06809">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.06809">PDF</a></span><time datetime="2026-12-07" title="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1" aria-label="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-04（UTC） · v1">2026-12-07</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者构造不规则型参数上的平坦量子等单值联络，使其与亏格零的不规则 KZ 联络对易。</strong></p>
+    <p class="radar-reading-detail">对 sl₂ 含多个不规则插入和自旋 1/2 插入的情形，建立不规则 KZ–BPZ 对应。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>方法使用不规则 Wakimoto 模和扭曲 Drinfeld–Sokolov 约化，并构造相应屏蔽积分解。</p>
+    </div>
+  </details>
+</article>
+
+### Recovery and stability of singular spatially-dependent coefficients in the NLS equation {#paper-arxiv-2612-06492 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-06492" data-radar-month="2026-12" data-radar-date="2026-12-07" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="math.AP inverse scattering spatially dependent NLS Lorentz spaces coefficient recovery">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Recovery and stability of singular spatially-dependent coefficients in the NLS equation</span><a class="radar-permalink" href="#paper-arxiv-2612-06492" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Luccas Campos, Jayden B. Gonzalez">Luccas Campos, Jayden B. Gonzalez</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.06492">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.06492">PDF</a></span><time datetime="2026-12-07" title="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-03（UTC） · v1" aria-label="新预印本 · 2026-12-07 · arXiv 提交日期 2026-12-03（UTC） · v1">2026-12-07</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者从 NLS 的小数据散射映射唯一确定空间依赖的奇异非线性系数。</strong></p>
+    <p class="radar-reading-detail">在更高的非线性幂范围内，还给出系数恢复的稳定性。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>结果针对三维及以上、系数属于指定 Lorentz 空间，并覆盖质量短程阈值以上至能量临界幂。</p>
+    </div>
+  </details>
+</article>
+
+### Infinite-point blow-up rates for the critical two-dimensional Zakharov--Kuznetsov equation {#paper-arxiv-2612-06354 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-06354" data-radar-month="2026-12" data-radar-date="2026-12-07" data-radar-directions="[&quot;waves&quot;, &quot;asymptotics&quot;]" data-radar-search="math.AP Zakharov–Kuznetsov critical blow-up soliton modulation prescribed blow-up rates">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Infinite-point blow-up rates for the critical two-dimensional Zakharov--Kuznetsov equation</span><a class="radar-permalink" href="#paper-arxiv-2612-06354" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Francisc Bozgan">Francisc Bozgan</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.06354">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.06354">PDF</a></span><time datetime="2026-12-07" title="新预印本 · 2026-12-07 · arXiv 提交日期 2026-11-24（UTC） · v1" aria-label="新预印本 · 2026-12-07 · arXiv 提交日期 2026-11-24（UTC） · v1">2026-12-07</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者在二维质量临界 Zakharov–Kuznetsov 方程中构造有限时爆破解，爆破时孤子中心沿一个方向逃向无穷远。</strong></p>
+    <p class="radar-reading-detail">可实现尺度 λ∼(T−t)ᵛ 的任意指数 v&gt;1/2，以及一族带对数修正的临界平方根尺度。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>证明在基态附近，给每一缩放律匹配前方尾部，再用调制估计和统一的自举控制辐射。</p>
+    </div>
+  </details>
+</article>
+
+### Inverse Scattering Transform for the Coupled Yajima–Oikawa System Under Nonzero Boundary Conditions {#paper-doi-10-7566-jpsj-96-014001 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-doi-10-7566-jpsj-96-014001" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="coupled Yajima–Oikawa inverse scattering transform nonzero boundary conditions norming coefficients">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Inverse Scattering Transform for the Coupled Yajima–Oikawa System Under Nonzero Boundary Conditions</span><a class="radar-permalink" href="#paper-doi-10-7566-jpsj-96-014001" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Yuxuan Li, Tanlin Li, Lin Huang">Yuxuan Li, Tanlin Li, Lin Huang</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.7566/jpsj.96.014001">Journal of the Physical Society of Japan 96, 014001 (2027)</a></span><time datetime="2026-12-04" title="正式发表 · 2026-12-04" aria-label="正式发表 · 2026-12-04">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者在原 4×4 Lax 表述中为耦合 Yajima–Oikawa 系统构造逆散射方案。两个短波分量局域，长波具有有限背景。</strong></p>
+    <p class="radar-reading-detail">一般简单离散谱轨道带有两个独立的规范系数。对选定的简单无反射谱，端点补全把亚纯反问题化为短波的 N 孤子行列式。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>长波可由同一行列式恢复。论文给出单孤子谱参数与速度、宽度、分量强度的关系。</p>
+    </div>
+  </details>
+</article>
+
+### Cohomology and quantization of Lagrangian multiforms for the KdV hierarchy {#paper-arxiv-2612-05987 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-05987" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;structures&quot;]" data-radar-search="math-ph math.QA nlin.SI KdV hierarchy Lagrangian multiform horizontal cohomology vertex algebra">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Cohomology and quantization of Lagrangian multiforms for the KdV hierarchy</span><a class="radar-permalink" href="#paper-arxiv-2612-05987" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Shintarou Yanagida">Shintarou Yanagida</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.05987">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.05987">PDF</a></span><time datetime="2026-12-04" title="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1" aria-label="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者用量子 KdV 的 Hamilton 密度构造 Heisenberg 顶点代数值的闭二形式。</strong></p>
+    <p class="radar-reading-detail">经重标度取经典极限，在解空间上恢复势 mKdV 的 Lagrangian 多重形式，允许相差一个恰当形式。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>对包含指定低阶流的子族，文中计算相应权重下的水平上同调，并比较量子和经典情形。</p>
+    </div>
+  </details>
+</article>
+
+### Nonscattering relative solitary waves below $4π$ for two-dimensional Schrödinger maps {#paper-arxiv-2612-05966 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-05966" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;waves&quot;]" data-radar-search="math.AP math.DS Schrödinger maps solitary waves scattering threshold energy-critical dynamics">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Nonscattering relative solitary waves below <span class="arithmatex">$4π$</span> for two-dimensional Schrödinger maps</span><a class="radar-permalink" href="#paper-arxiv-2612-05966" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Pang-hung Chung, Dan Han">Pang-hung Chung, Dan Han</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.05966">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.05966">PDF</a></span><time datetime="2026-12-04" title="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1" aria-label="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者在二维 Schrödinger 映射中构造拓扑次数为零、能量低于 4π 且在两个时间方向都不自由散射的行波族。</strong></p>
+    <p class="radar-reading-detail">其能量可覆盖立方 NLS 径向基态平方质量右侧的一个区间。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>文章构造光滑全局解，随着能量变化所得的相对孤波始终低于文中给出的显式能量上界。</p>
+    </div>
+  </details>
+</article>
+
+### Edge Fluctuations in Quantum Spin Chains {#paper-arxiv-2612-05902 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-05902" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;asymptotics&quot;, &quot;structures&quot;]" data-radar-search="cond-mat.stat-mech cond-mat.quant-gas math-ph nlin.SI XXZ Airy point process edge fluctuations Fredholm determinant">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Edge Fluctuations in Quantum Spin Chains</span><a class="radar-permalink" href="#paper-arxiv-2612-05902" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Žiga Krajnik">Žiga Krajnik</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.05902">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.05902">PDF</a></span><time datetime="2026-12-04" title="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1" aria-label="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者分析 XXZ 链中 Bernoulli 粒子库向真空膨胀时的边缘涨落。</strong></p>
+    <p class="radar-reading-detail">部分占据时，典型边缘由稀疏化 Airy 点过程描述，其稀疏化参数在自由费米点发生跳变。纯畴壁初值则产生另一套稀有粒子涨落尺度。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>从填充率依赖的 Gaudin–Izergin–Korepin 行列式出发推导渐近，并用张量网络模拟对照。</p>
+    </div>
+  </details>
+</article>
+
+### Sharp local well-posedness for the quadratic nonlinear Schrödinger system on the line {#paper-arxiv-2612-05715 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-05715" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;waves&quot;]" data-radar-search="math.AP quadratic NLS system local well-posedness dispersion ratio normal forms gauge transform">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Sharp local well-posedness for the quadratic nonlinear Schrödinger system on the line</span><a class="radar-permalink" href="#paper-arxiv-2612-05715" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Simão Correia, Rafael Deiga">Simão Correia, Rafael Deiga</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.05715">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.05715">PDF</a></span><time datetime="2026-12-04" title="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1" aria-label="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者刻画实线上二次耦合 NLS 系统局部适定性的 Sobolev 指数范围，阈值随色散比变化。</strong></p>
+    <p class="radar-reading-detail">构造相应反例覆盖互补区域，端点另留。部分非对角正则性还可得到全局适定性。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>证明按两个分量的正则性分别使用不动点、正规形与非线性光滑化、以及低正则规范变换。</p>
+    </div>
+  </details>
+</article>
+
+### Lattice doubling and the linear stability of solitary waves in the complementary generalized ABS model {#paper-arxiv-2612-05639 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-05639" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;waves&quot;, &quot;spectral&quot;]" data-radar-search="nlin.PS nonlinear Dirac spectral stability species doubling Wilson derivative SLAC derivative">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Lattice doubling and the linear stability of solitary waves in the complementary generalized ABS model</span><a class="radar-permalink" href="#paper-arxiv-2612-05639" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Laurence A. Jacobs, Avinash Khare">Laurence A. Jacobs, Avinash Khare</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.05639">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.05639">PDF</a></span><time datetime="2026-12-04" title="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1" aria-label="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者在广义 cABS 孤波的线性稳定性计算中，辨认出由格点倍增产生的伪不稳定谱。</strong></p>
+    <p class="radar-reading-detail">Wilson 与 SLAC 离散在网格加密时给出相同的谱判断，改变盒长可排除有限区间碰撞。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>在数值覆盖的参数范围内，除了与电荷斜率相关的实不稳定模，还存在复本征值四元组。</p>
+    </div>
+  </details>
+</article>
+
+### Conditional symmetries of quad-graph partial difference equations with an application to the lpKdV equation {#paper-arxiv-2612-05436 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-05436" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;structures&quot;]" data-radar-search="nlin.SI math-ph quad-graph equations conditional symmetries lattice potential KdV reductions">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Conditional symmetries of quad-graph partial difference equations with an application to the lpKdV equation</span><a class="radar-permalink" href="#paper-arxiv-2612-05436" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Yuki Kinoshita, Linyu Peng">Yuki Kinoshita, Linyu Peng</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.05436">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.05436">PDF</a></span><time datetime="2026-12-04" title="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1" aria-label="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v1">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者为四边形格点方程建立广义条件对称的判别，可处理涉及任意奇数个相邻格点的特征。</strong></p>
+    <p class="radar-reading-detail">在指定假设下，判别等价于两套递推在同一格点给出相同的值。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>在格点势 KdV 上用这一框架构造条件约化及相应解族。</p>
+    </div>
+  </details>
+</article>
+
+### Nonlocal symmetries of spectral functions, $N$-fold finite transformations and exact solutions for the Sawada--Kotera equation {#paper-arxiv-2612-04895 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-04895" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;structures&quot;, &quot;waves&quot;]" data-radar-search="nlin.SI Sawada–Kotera equation nonlocal symmetries Riccati equations spectral transformations">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Nonlocal symmetries of spectral functions, <span class="arithmatex">$N$</span>-fold finite transformations and exact solutions for the Sawada--Kotera equation</span><a class="radar-permalink" href="#paper-arxiv-2612-04895" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Xiazhi Hao, Mingxia Ji">Xiazhi Hao, Mingxia Ji</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.04895">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.04895">PDF</a></span><time datetime="2026-12-04" title="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v2" aria-label="新预印本 · 2026-12-04 · arXiv 提交日期 2026-12-03（UTC） · v2">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者从 Sawada–Kotera 的 Lax 对及伴随 Lax 对构造作用于势和本征函数的 N 重有限变换。</strong></p>
+    <p class="radar-reading-detail">N 对谱函数生成的非局域对称闭合成矩阵 Riccati 系统，积分后给出块行列式表示。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>零种子可产生周期波、孤子和呼吸子。单孤子种子的二重变换给出孤子与呼吸子相互作用的例子。</p>
+    </div>
+  </details>
+</article>
+
+### A counterexample to fixed-profile soliton resolution for the three-dimensional quintic wave equation {#paper-arxiv-2611-17291 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2611-17291" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;waves&quot;, &quot;asymptotics&quot;]" data-radar-search="math.AP quintic wave equation soliton resolution conformal class exterior energy">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">A counterexample to fixed-profile soliton resolution for the three-dimensional quintic wave equation</span><a class="radar-permalink" href="#paper-arxiv-2611-17291" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Xuwen Chen, Justin Holmer, Shunlin Shen">Xuwen Chen, Justin Holmer, Shunlin Shen</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2611.17291">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2611.17291">PDF</a></span><time datetime="2026-12-04" title="重大修订 · 2026-12-04 · arXiv 修订日期 2026-12-03（UTC） · v2" aria-label="重大修订 · 2026-12-04 · arXiv 修订日期 2026-12-03（UTC） · v2">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>修订稿为三维聚焦五次波方程建立单核子序列捕获定理。在完全共形非退化条件下，沿时间子序列得到的单核分解延伸为全时渐近。</strong></p>
+    <p class="radar-reading-detail">延伸后保留同一共形类、速度和自由波。原有反例则在同一共形类中实现两个不同的相似轨道极限。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>证明从识别自由辐射出发，通过外锥上的线性化能量估计和对共形族横向误差的控制得到收敛。</p>
+    </div>
+  </details>
+</article>
+
+### Radiation and persistent shape dynamics for the five-dimensional energy-critical nonlinear wave equation {#paper-arxiv-2611-17243 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2611-17243" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;waves&quot;, &quot;asymptotics&quot;]" data-radar-search="math.AP energy-critical wave equation soliton resolution conformal class radiation">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Radiation and persistent shape dynamics for the five-dimensional energy-critical nonlinear wave equation</span><a class="radar-permalink" href="#paper-arxiv-2611-17243" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Xuwen Chen, Justin Holmer, Shunlin Shen">Xuwen Chen, Justin Holmer, Shunlin Shen</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2611.17243">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2611.17243">PDF</a></span><time datetime="2026-12-04" title="重大修订 · 2026-12-04 · arXiv 修订日期 2026-12-03（UTC） · v2" aria-label="重大修订 · 2026-12-04 · arXiv 修订日期 2026-12-03（UTC） · v2">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>修订稿在五维聚焦临界波方程中增加单核分解定理。能量有界的前向全局解若沿时间子序列分解为一个满足完全共形非退化条件的核和自由波，该分解可延伸到所有充分晚的时间。</strong></p>
+    <p class="radar-reading-detail">延伸后核的共形类、速度和自由辐射保持相同。文中构造的反例说明同一共形类内仍可出现不同的相似轨道。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>新增论证使用自由辐射的识别、线性化外部能量估计和调制控制。</p>
+    </div>
+  </details>
+</article>
+
+### Bogoliubov-de Gennes spectrum, steady Cherenkov emission and recoil of solitons with third-order dispersion {#paper-arxiv-2610-09814 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2610-09814" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;waves&quot;, &quot;spectral&quot;]" data-radar-search="physics.optics gr-qc nlin.PS NLS solitons third-order dispersion Bogoliubov–de Gennes Cherenkov radiation">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Bogoliubov-de Gennes spectrum, steady Cherenkov emission and recoil of solitons with third-order dispersion</span><a class="radar-permalink" href="#paper-arxiv-2610-09814" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Hasan Oguz">Hasan Oguz</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2610.09814">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2610.09814">PDF</a></span><time datetime="2026-12-04" title="重大修订 · 2026-12-04 · arXiv 修订日期 2026-12-02（UTC） · v3" aria-label="重大修订 · 2026-12-04 · arXiv 修订日期 2026-12-02（UTC） · v3">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>修订稿给出三阶色散扰动孤子的定态一阶公式，并解析计算以未扰动孤子线性化时出现的伪谱分裂。</strong></p>
+    <p class="radar-reading-detail">还求出初始失配辐射的首项质量损失，并用定态 Cherenkov 辐射通量拟合和守恒平衡描述孤子反冲。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>谱比较针对周期区域和文中工作点。模型忽略 Raman 响应及自陡峭，稳态辐射率通过数值测量。</p>
+    </div>
+  </details>
+</article>
+
+### On the Dunajski hierarchy and its generalization: recurrence relations and Hamiltonian-type vector field Lax pair {#paper-doi-10-1007-s11005-026-02199-w .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-doi-10-1007-s11005-026-02199-w" data-radar-month="2026-12" data-radar-date="2026-12-03" data-radar-directions="[&quot;structures&quot;]" data-radar-search="Dunajski hierarchy dispersionless systems Hamiltonian vector fields Lax pair negative flows">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">On the Dunajski hierarchy and its generalization: recurrence relations and Hamiltonian-type vector field Lax pair</span><a class="radar-permalink" href="#paper-doi-10-1007-s11005-026-02199-w" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Yuping Li, Kelei Tian, Ying Xu, Ge Yi"><span class="radar-authors-short">Yuping Li, Kelei Tian, et al.</span><span class="radar-authors-full">Yuping Li, Kelei Tian, Ying Xu, Ge Yi</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1007/s11005-026-02199-w">Letters in Mathematical Physics 117, 5 (2027)</a></span><time datetime="2026-12-03" title="正式发表 · 2026-12-03" aria-label="正式发表 · 2026-12-03">2026-12-03</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者为 3+1 维 Dunajski 层级建立递推关系和 Hamilton 型向量场 Lax 对，并引入谱参数的负分次来推广层级。</strong></p>
+    <p class="radar-reading-detail">推广层级的首个非平凡流给出由四个耦合偏微分方程组成的闭合无色散系统。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>文章由层级系数函数的递推组织各个流，并讨论向量场表述的高维形式。</p>
+    </div>
+  </details>
+</article>
+
+### Classical integrability of the Koroteev--Shakirov system with elliptic dependence on momenta and trigonometric or rational dependence on coordinates {#paper-arxiv-2612-04237 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-04237" data-radar-month="2026-12" data-radar-date="2026-12-03" data-radar-directions="[&quot;structures&quot;, &quot;spectral&quot;]" data-radar-search="math-ph hep-th nlin.SI Koroteev–Shakirov system Poisson commutativity elliptic Kronecker function">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Classical integrability of the Koroteev--Shakirov system with elliptic dependence on momenta and trigonometric or rational dependence on coordinates</span><a class="radar-permalink" href="#paper-arxiv-2612-04237" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="A. Zotov">A. Zotov</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.04237">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.04237">PDF</a></span><time datetime="2026-12-03" title="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-02（UTC） · v1" aria-label="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-02（UTC） · v1">2026-12-03</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者证明 Koroteev–Shakirov 多体系统在动量椭圆依赖、坐标有理或三角依赖时具有经典可积性。</strong></p>
+    <p class="radar-reading-detail">对任意粒子数，Hamilton 量的生成函数可写成含 theta 函数及其导数的行列式之比，并且彼此 Poisson 对易。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>证明用椭圆 Kronecker 函数构造辅助函数，由解析性质导出所需恒等式。</p>
+    </div>
+  </details>
+</article>
+
+### On standard forms of 2-coupled 1d cubic NLS systems that possess fourth conserved quantity and their Lax formulation {#paper-arxiv-2612-03936 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-03936" data-radar-month="2026-12" data-radar-date="2026-12-03" data-radar-directions="[&quot;structures&quot;, &quot;waves&quot;]" data-radar-search="nlin.SI math.AP coupled cubic NLS fourth conservation law Lax pairs matrix NLS classification">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">On standard forms of 2-coupled 1d cubic NLS systems that possess fourth conserved quantity and their Lax formulation</span><a class="radar-permalink" href="#paper-arxiv-2612-03936" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Satoshi Masaki">Satoshi Masaki</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.03936">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.03936">PDF</a></span><time datetime="2026-12-03" title="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-02（UTC） · v1" aria-label="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-02（UTC） · v1">2026-12-03</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者把具有第四守恒量且能量二次部非退化的一维双分量立方 NLS 归约为十二个标准形。</strong></p>
+    <p class="radar-reading-detail">通过实现为矩阵立方 NLS，为十二型分别给出 Lax 对，并证明它们在可逆复线性分量变换下两两不等价。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>第四守恒量的标度阶对应齐次 H³ᐟ² 范数的平方。若所有守恒能量的二次部均退化，则可分离出一个标量立方 NLS。</p>
+    </div>
+  </details>
+</article>
+
+### Fully cladded thin-film lithium niobate soliton microcombs for optical frequency division {#paper-arxiv-2612-03555 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-03555" data-radar-month="2026-12" data-radar-date="2026-12-03" data-radar-directions="[&quot;waves&quot;]" data-radar-search="physics.optics dissipative Kerr solitons microcombs lithium niobate optical frequency division">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Fully cladded thin-film lithium niobate soliton microcombs for optical frequency division</span><a class="radar-permalink" href="#paper-arxiv-2612-03555" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Min Wang, Chenyang Cao, Xinrui Luo, Zhenyu Xie, Hengwei Zhang, Zhen Li, Yiming Lei, Zeyu Luo, Zhendong Zhu, Cheng Wang, Qi-Fan Yang, Yaowen Hu"><span class="radar-authors-short">Min Wang, Chenyang Cao, et al.</span><span class="radar-authors-full">Min Wang, Chenyang Cao, Xinrui Luo, Zhenyu Xie, Hengwei Zhang, Zhen Li, Yiming Lei, Zeyu Luo, Zhendong Zhu, Cheng Wang, Qi-Fan Yang, Yaowen Hu</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.03555">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.03555">PDF</a></span><time datetime="2026-12-03" title="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-02（UTC） · v1" aria-label="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-02（UTC） · v1">2026-12-03</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者在全包覆的薄膜铌酸锂微环中产生稳定的单孤子频率梳。</strong></p>
+    <p class="radar-reading-detail">通过波导色散设计和选择性耦合，多个微环半径上均获得单孤子，梳带宽超过 300 nm。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>实验还实现双点光学分频，重复频率相位噪声降低逾 45 dB。器件在环境条件下放置两个月后仍保持相应性能。</p>
+    </div>
+  </details>
+</article>
+
+### Linear asymptotic stability of line solitary waves in two-dimensional Fermi--Pasta--Ulam lattices {#paper-arxiv-2612-03489 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-03489" data-radar-month="2026-12" data-radar-date="2026-12-03" data-radar-directions="[&quot;waves&quot;, &quot;asymptotics&quot;]" data-radar-search="math.AP Fermi–Pasta–Ulam lattice line solitons transverse stability KP-II approximation">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Linear asymptotic stability of line solitary waves in two-dimensional Fermi--Pasta--Ulam lattices</span><a class="radar-permalink" href="#paper-arxiv-2612-03489" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Yohei Yamazaki">Yohei Yamazaki</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.03489">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.03489">PDF</a></span><time datetime="2026-12-03" title="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-02（UTC） · v1" aria-label="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-02（UTC） · v1">2026-12-03</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者证明二维 Fermi–Pasta–Ulam 格点中一维线孤波对局域横向调制具有线性渐近稳定性。</strong></p>
+    <p class="radar-reading-detail">对应的半离散线性算子由沿行波的 Floquet 分析得到，再用 KP-II 近似处理横向谱。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>结论在指数加权空间中建立。Lyapunov–Schmidt 约化和预解算子估计用于控制共振模。</p>
+    </div>
+  </details>
+</article>
+
+### Stability of solitary waves in the generalized massive Thirring model {#paper-arxiv-2612-03044 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-03044" data-radar-month="2026-12" data-radar-date="2026-12-03" data-radar-directions="[&quot;waves&quot;, &quot;spectral&quot;]" data-radar-search="nlin.PS massive Thirring model nonlinear Dirac stability VK condition SLAC derivative">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Stability of solitary waves in the generalized massive Thirring model</span><a class="radar-permalink" href="#paper-arxiv-2612-03044" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Laurence A. Jacobs, Avinash Khare, Fred Cooper">Laurence A. Jacobs, Avinash Khare, Fred Cooper</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.03044">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.03044">PDF</a></span><time datetime="2026-12-03" title="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-02（UTC） · v1" aria-label="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-02（UTC） · v1">2026-12-03</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者结合闭式电荷与数值线性谱，刻画广义 massive Thirring 孤波的失稳区间。</strong></p>
+    <p class="radar-reading-detail">在正频分支上，实不稳定本征值的出现与电荷斜率变号对应。另外辨认出狭窄的弱振荡失稳带。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>谱结果来自奇网格 SLAC 离散、盒长扫描和直接演化，覆盖文中给出的非线性幂和频率范围。</p>
+    </div>
+  </details>
+</article>
+
+### Long-time computations of KdV and mKdV soliton gases {#paper-arxiv-2612-02725 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-02725" data-radar-month="2026-12" data-radar-date="2026-12-03" data-radar-directions="[&quot;spectral&quot;, &quot;asymptotics&quot;]" data-radar-search="nlin.SI math-ph math.NA nlin.PS KdV focusing mKdV soliton gases numerical Riemann–Hilbert nonlinear steepest descent">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Long-time computations of KdV and mKdV soliton gases</span><a class="radar-permalink" href="#paper-arxiv-2612-02725" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Cade Ballew, Deniz Bilman, Thomas Trogdon">Cade Ballew, Deniz Bilman, Thomas Trogdon</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.02725">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.02725">PDF</a></span><time datetime="2026-12-03" title="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-01（UTC） · v1" aria-label="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-01（UTC） · v1">2026-12-03</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者给出直接计算 KdV 和聚焦 mKdV 孤子气体长时演化的 Riemann–Hilbert 数值方法，也可处理叠加的离散孤子。</strong></p>
+    <p class="radar-reading-detail">对不同射线构造跳跃轮廓随之变化的 g 函数，再用两阶段求解处理变形后的跳跃。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>算法按给定时间直接求解。文中示例检验到 t=10⁶，KdV 计算还需施加原点留数条件。</p>
+    </div>
+  </details>
+</article>
+
+### Soliton solutions on elliptic backgrounds via reductions of the KP-Toda hierarchy {#paper-arxiv-2612-02722 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-02722" data-radar-month="2026-12" data-radar-date="2026-12-03" data-radar-directions="[&quot;waves&quot;, &quot;structures&quot;]" data-radar-search="nlin.SI math-ph KP–Toda hierarchy elliptic backgrounds NLS solitons sine-Gordon Gram determinant">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Soliton solutions on elliptic backgrounds via reductions of the KP-Toda hierarchy</span><a class="radar-permalink" href="#paper-arxiv-2612-02722" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Changyan Shi, Bao-Feng Feng">Changyan Shi, Bao-Feng Feng</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.02722">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.02722">PDF</a></span><time datetime="2026-12-03" title="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-01（UTC） · v1" aria-label="新预印本 · 2026-12-03 · arXiv 提交日期 2026-12-01（UTC） · v1">2026-12-03</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者从 KP–Toda 层级的椭圆 Gram 行列式构造椭圆背景上的孤子。</strong></p>
+    <p class="radar-reading-detail">约化给出 dn 和 cn 背景上的聚焦 NLS 与 sn 背景上的散焦 NLS，并建立一般 N 孤子行列式及其正则性。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>方法通过第二次 Miwa 变换引入辅助 Toda 流，也给出旋转椭圆背景上的 sine–Gordon 扭结和呼吸子。</p>
+    </div>
+  </details>
+</article>
+
+### XY-anisotropy dependence of the spontaneous staggered magnetization of the gapped XYZ spin-$1/2$ chain {#paper-arxiv-2610-12798 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2610-12798" data-radar-month="2026-12" data-radar-date="2026-12-03" data-radar-directions="[&quot;spectral&quot;, &quot;structures&quot;]" data-radar-search="cond-mat.str-el cond-mat.stat-mech nlin.SI XYZ chain staggered magnetization eight-vertex model elliptic parametrization">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">XY-anisotropy dependence of the spontaneous staggered magnetization of the gapped XYZ spin-<span class="arithmatex">$1/2$</span> chain</span><a class="radar-permalink" href="#paper-arxiv-2610-12798" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Felipe Taha Sant&#x27;Ana">Felipe Taha Sant&#x27;Ana</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2610.12798">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2610.12798">PDF</a></span><time datetime="2026-12-03" title="重大修订 · 2026-12-03 · arXiv 修订日期 2026-12-01（UTC） · v2" aria-label="重大修订 · 2026-12-03 · arXiv 修订日期 2026-12-01（UTC） · v2">2026-12-03</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>修订稿把有隙 XYZ 链的自发交错磁化从小 XY 各向异性展开推广为整个反铁磁相上的显式函数。</strong></p>
+    <p class="radar-reading-detail">通过代数求逆把八顶点模型的椭圆变量换成 Hamilton 耦合，并得到靠近相边界时磁化消失的行为。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>闭式结果结合椭圆乘积的模变换，并与自旋链上的四阶微扰计算独立对照。</p>
+    </div>
+  </details>
+</article>
+
+### Experimental Demonstration of Abnormal Noise Localization in a Multi-Span Optical Fiber Link Using Inverse Scattering Transform {#paper-doi-10-1109-jlt-2026-3759435 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-doi-10-1109-jlt-2026-3759435" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="inverse scattering transform nonlinear Fourier transform optical fiber noise localization">
+<div class="radar-row-summary radar-row-bibliography">      <span class="radar-row-heading"><a class="radar-paper-title" href="https://doi.org/10.1109/jlt.2026.3759435" target="_blank" rel="noopener noreferrer">Experimental Demonstration of Abnormal Noise Localization in a Multi-Span Optical Fiber Link Using Inverse Scattering Transform</a><a class="radar-permalink" href="#paper-doi-10-1109-jlt-2026-3759435" aria-label="此论文固定链接" title="此论文固定链接">#</a></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Hideaki Shimpo, Takumi Motomura, Kaito Geshi, Akihiro Maruta, Ken Mishina">Hideaki Shimpo, Takumi Motomura, Kaito Geshi, Akihiro Maruta, Ken Mishina</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1109/jlt.2026.3759435">Journal of Lightwave Technology 1-12 (2026)</a></span><time datetime="2026-12-02" title="正式发表 · 2026-12-02" aria-label="正式发表 · 2026-12-02">2026-12-02</time></span>
+</div>
+</article>
+
+### Dynamics of entanglement entropy after a global quantum quench in integrable field theories {#paper-arxiv-2612-02423 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-02423" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;asymptotics&quot;, &quot;structures&quot;]" data-radar-search="cond-mat.str-el hep-th integrable field theory quantum quenches form factors entanglement entropy">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Dynamics of entanglement entropy after a global quantum quench in integrable field theories</span><a class="radar-permalink" href="#paper-arxiv-2612-02423" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Emanuele Di Salvo, Jacopo De Nardis, Dirk Schuricht">Emanuele Di Salvo, Jacopo De Nardis, Dirk Schuricht</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.02423">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.02423">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者从分支点扭转场的形状因子展开得到全局淬火后半直线纠缠熵的增长。</strong></p>
+    <p class="radar-reading-detail">共振项产生线性增长，粒子数扇区间的干涉产生振荡修正。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>行列式表示可重求和负责线性增长的一整类项，为相互作用可积场论的非平衡计算提供方法。</p>
+    </div>
+  </details>
+</article>
+
+### Integrable Halperin fractional quantum Hall edges beyond free theory {#paper-arxiv-2612-02398 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-02398" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;structures&quot;, &quot;spectral&quot;]" data-radar-search="cond-mat.str-el hep-th math-ph Halperin states affine Gaudin algebraic Bethe ansatz dynamical structure factor">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Integrable Halperin fractional quantum Hall edges beyond free theory</span><a class="radar-permalink" href="#paper-arxiv-2612-02398" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Zihan Zhou, Chen Bai, Yuqi Li, Biao Lian, Xiao Wang"><span class="radar-authors-short">Zihan Zhou, Chen Bai, et al.</span><span class="radar-authors-full">Zihan Zhou, Chen Bai, Yuqi Li, Biao Lian, Xiao Wang</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.02398">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.02398">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者把两族 Halperin 分数量子 Hall 边缘理论映射到仿射 Gaudin 场论，并构造代数 Bethe 解。</strong></p>
+    <p class="radar-reading-detail">可积结构给出无穷多个对易局域荷，还可用于计算电荷密度响应的动力学结构因子。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>在无穷长边缘极限，结构因子只在有限速度区间内非零。文章以填充率 4/3 的边缘作数值对照。</p>
+    </div>
+  </details>
+</article>
+
+### On the traveling waves of the Zakharov-Ito system {#paper-arxiv-2612-02378 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-02378" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;waves&quot;, &quot;structures&quot;]" data-radar-search="math.AP Zakharov–Ito system periodic traveling waves constrained minimization spectral stability">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">On the traveling waves of the Zakharov-Ito system</span><a class="radar-permalink" href="#paper-arxiv-2612-02378" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Sevdzhan Hakkaev, Milena Stanislavova, Atanas G. Stefanov">Sevdzhan Hakkaev, Milena Stanislavova, Atanas G. Stefanov</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.02378">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.02378">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v2" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v2">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者构造 Zakharov–Ito 系统的行波，分析第二分量的均值如何决定周期波的形态。</strong></p>
+    <p class="radar-reading-detail">零均值只给出第二分量消失的 KdV 椭圆余弦波。非零均值时，可由带约束的 Hamilton 量极小化构造耦合周期波并证明谱稳定性。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>证明用正则化变分问题处理缺乏紧性，并分别考察周期与实线情形。</p>
+    </div>
+  </details>
+</article>
+
+### Hydrodynamic diffusive correlations in the integrable Non-Linear Schrödinger equation {#paper-arxiv-2612-02278 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-02278" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;waves&quot;, &quot;asymptotics&quot;]" data-radar-search="cond-mat.stat-mech cond-mat.quant-gas nlin.SI quant-ph defocusing NLS generalized hydrodynamics diffusive correlations soliton gas">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Hydrodynamic diffusive correlations in the integrable Non-Linear Schrödinger equation</span><a class="radar-permalink" href="#paper-arxiv-2612-02278" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Maciej Łebek, Miłosz Panfil, Alvise Bastianello">Maciej Łebek, Miłosz Panfil, Alvise Bastianello</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.02278">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.02278">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者研究经典散焦 NLS 中弹道传播之后的扩散尺度关联。</strong></p>
+    <p class="radar-reading-detail">工作用微观方程的直接数值数据检验广义流体力学与孤子气体描述在这一尺度的预测。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>研究针对排斥相互作用，并讨论哪些关联可在光学实验中测量。</p>
+    </div>
+  </details>
+</article>
+
+### Jordan blocks of quantum KdV from resonant BLZ polynomials at $c=-2$ {#paper-arxiv-2612-01968 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-01968" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;spectral&quot;, &quot;structures&quot;]" data-radar-search="hep-th math-ph nlin.SI quantum KdV BLZ polynomials Jordan blocks Virasoro modules">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Jordan blocks of quantum KdV from resonant BLZ polynomials at <span class="arithmatex">$c=-2$</span></span><a class="radar-permalink" href="#paper-arxiv-2612-01968" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Ye Zhou">Ye Zhou</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.01968">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.01968">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者由共振 BLZ 多项式恢复量子 KdV 局域荷在共振扇区上的联合 Jordan 结构。</strong></p>
+    <p class="radar-reading-detail">固定整数动量时，最大 Jordan 块的大小对各高阶荷相同，并随能级按平方根量级增长。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>结论针对自由费米点 c=−2，利用碰撞分支的 Wronskian 系数和动量导数。</p>
+    </div>
+  </details>
+</article>
+
+### Thermodynamic Analyticity, Gevrey Singularities, and Soliton Condensation for the Focusing Quintic NLS Gibbs Ensemble {#paper-arxiv-2612-01139 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-01139" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;waves&quot;, &quot;asymptotics&quot;]" data-radar-search="math.AP math.PR focusing quintic NLS Gibbs measure soliton condensation Gevrey singularity">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Thermodynamic Analyticity, Gevrey Singularities, and Soliton Condensation for the Focusing Quintic NLS Gibbs Ensemble</span><a class="radar-permalink" href="#paper-arxiv-2612-01139" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Chenyuan Zhang, Lifeng Zhao, Yiming Zong">Chenyuan Zhang, Lifeng Zhao, Yiming Zong</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.01139">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.01139">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者刻画一维聚焦五次 NLS Gibbs 配分函数在基态质量阈值附近的正则性。</strong></p>
+    <p class="radar-reading-detail">亚临界区域内，配分函数关于反温度和质量截断联合实解析。沿临界边界仍可对反温度解析，横向只具有最优单侧 Gevrey-2 正则性。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>文章用全纯延拓和精确尾估计，并把高阶导数的增长与条件分布向单个饱和质量孤子的集中联系起来。</p>
+    </div>
+  </details>
+</article>
+
+### Coupled-mode reductions in the cubic-quintic NLS with a double-well potential {#paper-arxiv-2612-01005 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-01005" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;waves&quot;]" data-radar-search="math.AP cubic–quintic NLS double-well potential symmetry breaking coupled-mode reduction">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Coupled-mode reductions in the cubic-quintic NLS with a double-well potential</span><a class="radar-permalink" href="#paper-arxiv-2612-01005" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Mitchell Curran, Robert Marangell, Jeremy L Marzuola, Yuslenita Muda, Hadi Susanto"><span class="radar-authors-short">Mitchell Curran, Robert Marangell, et al.</span><span class="radar-authors-full">Mitchell Curran, Robert Marangell, Jeremy L Marzuola, Yuslenita Muda, Hadi Susanto</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.01005">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.01005">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者研究双势阱中散焦五次项怎样改变聚焦立方 NLS 束缚态的分岔。</strong></p>
+    <p class="radar-reading-detail">双模约化显示功率升高后，对称、反对称和非对称支之间还会出现额外分岔。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>初次对称破缺附近有跟踪定理。更高功率区间的分岔由原偏微分方程驻波的数值延拓检验。</p>
+    </div>
+  </details>
+</article>
+
+### Polynomial upper bounds on Sobolev norms for the 4D energy-critical NLS on irrational tori: the small-energy case {#paper-arxiv-2612-00977 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-00977" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;waves&quot;, &quot;asymptotics&quot;]" data-radar-search="math.AP math-ph energy-critical NLS irrational tori Sobolev growth long-time Strichartz">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Polynomial upper bounds on Sobolev norms for the 4D energy-critical NLS on irrational tori: the small-energy case</span><a class="radar-permalink" href="#paper-arxiv-2612-00977" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Xilu Zhu">Xilu Zhu</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.00977">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.00977">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者证明一般四维非有理环面上的散焦能量临界 NLS，在能量充分小时，高阶 Sobolev 范数至多按时间的幂增长。</strong></p>
+    <p class="radar-reading-detail">结论覆盖每个 s&gt;1 的 Hˢ 范数。为得到长时 Strichartz 估计，文章在连续的单位时间区间上汇总局部时空范数。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>利用环面的非有理性与 TT* 论证得到估计，再通过反向 I 方法控制修正能量。</p>
+    </div>
+  </details>
+</article>
+
+### Multiple Skew Orthogonality of Mixed Type and the Multicomponent Pfaff-Toda Hierarchy {#paper-arxiv-2612-00619 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-00619" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;spectral&quot;, &quot;structures&quot;]" data-radar-search="math.CA math-ph nlin.SI multiple skew orthogonality Pfaff–Toda spectral Favard theorem matrix measures">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Multiple Skew Orthogonality of Mixed Type and the Multicomponent Pfaff-Toda Hierarchy</span><a class="radar-permalink" href="#paper-arxiv-2612-00619" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Manuel Mañas">Manuel Mañas</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.00619">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.00619">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-12-01（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者构造矩形测度矩阵上的混合型多重斜正交体系，把多分量 Pfaff–Toda 流落实到这类谱数据上。</strong></p>
+    <p class="radar-reading-detail">对满足正性条件的双对角分解，谱 Favard 定理导出任意有限带宽的三角斜递推，左右分量数可独立取值。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>文章分别处理符号核和移位 Cauchy 核，给出相应正规性与有限截断控制条件。</p>
+    </div>
+  </details>
+</article>
+
+### Integrable kernels on Riemann surfaces, Riemann-Hilbert problems, and Fredholm determinants {#paper-arxiv-2612-00372 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-00372" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;spectral&quot;, &quot;structures&quot;]" data-radar-search="math-ph math.AG nlin.SI integrable operators Riemann surfaces Tyurin data Riemann–Hilbert problem Fredholm determinants">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Integrable kernels on Riemann surfaces, Riemann-Hilbert problems, and Fredholm determinants</span><a class="radar-permalink" href="#paper-arxiv-2612-00372" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Marco Bertola, Giulio Ruzza">Marco Bertola, Giulio Ruzza</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.00372">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.00372">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-11-30（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-11-30（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者把 IIKS 可积算子理论推广到紧 Riemann 曲面上的轮廓。</strong></p>
+    <p class="radar-reading-detail">以由 Tyurin 数据确定的矩阵 Cauchy 核替代标量核。算子可逆等价于相应 Riemann–Hilbert 问题唯一可解，其解也给出预解算子。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>向量丛的一阶上同调解释何时可解性与唯一性分离。文章还通过 Fay 联络和 Tyurin 数据的变化推导 Fredholm 行列式变分公式。</p>
+    </div>
+  </details>
+</article>
+
+### Exact solution of the time-dependent Schrödinger equation for a three-component pairing model with $1/t$ coupling {#paper-arxiv-2612-00212 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-00212" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;structures&quot;]" data-radar-search="cond-mat.supr-con math-ph nlin.SI quant-ph Richardson–Gaudin time-dependent pairing KZ equations Landau–Zener">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Exact solution of the time-dependent Schrödinger equation for a three-component pairing model with <span class="arithmatex">$1/t$</span> coupling</span><a class="radar-permalink" href="#paper-arxiv-2612-00212" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Pradip Kattel, Abay Zhakenov, Natan Andrei, Emil Yuzbashyan"><span class="radar-authors-short">Pradip Kattel, Abay Zhakenov, et al.</span><span class="radar-authors-full">Pradip Kattel, Abay Zhakenov, Natan Andrei, Emil Yuzbashyan</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.00212">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.00212">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-11-30（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-11-30（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者求解三个组分、配对强度与时间成反比的量子多体模型的含时 Schrödinger 方程。</strong></p>
+    <p class="radar-reading-detail">波函数具有由定态 Richardson–Gaudin 根组织的嵌套轮廓积分表示。守恒的局部能级奇偶性划分动力学扇区。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>构造使用相容的 Gaudin–Knizhnik–Zamolodchikov 方程，并在一个有限扇区求出四态 Landau–Zener 跃迁概率。</p>
+    </div>
+  </details>
+</article>
+
+### Cosmological spectroscopy: from KdV invariants to universal bounds on graviton production {#paper-arxiv-2612-00124 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-00124" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;spectral&quot;, &quot;structures&quot;]" data-radar-search="hep-th gr-qc math-ph KdV hierarchy scattering trace identities inverse problems cosmological particle production">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Cosmological spectroscopy: from KdV invariants to universal bounds on graviton production</span><a class="radar-permalink" href="#paper-arxiv-2612-00124" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Yulia A. Ageeva, Maxim A. Stepanov">Yulia A. Ageeva, Maxim A. Stepanov</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.00124">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.00124">PDF</a></span><time datetime="2026-12-02" title="新预印本 · 2026-12-02 · arXiv 提交日期 2026-11-30（UTC） · v1" aria-label="新预印本 · 2026-12-02 · arXiv 提交日期 2026-11-30（UTC） · v1">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者用 KdV 等谱流构造不同的宇宙演化历程，使它们有相同的张量粒子产生谱。</strong></p>
+    <p class="radar-reading-detail">散射迹恒等式把粒子产生谱的对数矩和 KdV 守恒积分联系起来，可由谱约束背景几何。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>借助 KdV 与 mKdV 的联系，文章还对两个静态区之间先收缩后膨胀的情形给出积分张量响应的下界。</p>
+    </div>
+  </details>
+</article>
+
+### Chiral Integrable Boundary States of ABJM Spin Chain from Reflection Equations {#paper-arxiv-2602-01697 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2602-01697" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;structures&quot;]" data-radar-search="hep-th nlin.SI ABJM spin chain reflection equations matrix product states Bethe overlap">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Chiral Integrable Boundary States of ABJM Spin Chain from Reflection Equations</span><a class="radar-permalink" href="#paper-arxiv-2602-01697" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Yang Liu, Nan Bai, Mao-Zhong Shao, Jun-Bao Wu"><span class="radar-authors-short">Yang Liu, Nan Bai, et al.</span><span class="radar-authors-full">Yang Liu, Nan Bai, Mao-Zhong Shao, Jun-Bao Wu</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2602.01697">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2602.01697">PDF</a> · <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1088/1572-9494/aeae10">Communications in Theoretical Physics 79, 015201 (2027)</a></span><time datetime="2026-12-02" title="正式发表 · 2026-12-02 · v3" aria-label="正式发表 · 2026-12-02 · v3">2026-12-02</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者从反射方程和融合过程构造 ABJM 自旋链上的手征可积矩阵乘积态，系统长度可取任意偶数。</strong></p>
+    <p class="radar-reading-detail">对四格点的手征可积积态，文中提出与 Bethe 态的精确重叠公式。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>可积态的构造基于反射代数，手征可积子空间另有数值分析。</p>
+    </div>
+  </details>
+</article>
 
 ### Yang-Baxter Operator over the $p$-adic Numbers {#paper-arxiv-2611-41451 .radar-search-heading}
 
@@ -360,7 +1040,7 @@ hide:
   <details class="radar-paper-details">
     <summary class="radar-row-summary">
       <span class="radar-row-heading"><span class="radar-paper-title">Long-time asymptotic behavior of the defocusing mKdV equation with a finite-genus algebro-geometric background</span><a class="radar-permalink" href="#paper-arxiv-2611-38413" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
-      <span class="radar-row-meta"><span class="radar-row-authors" title="Engui Fan, Yuan Li, Yiling Yang">Engui Fan, Yuan Li, Yiling Yang</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2611.38413">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2611.38413">PDF</a></span><time datetime="2026-12-01" title="新预印本 · 2026-12-01 · arXiv 提交日期 2026-11-28（UTC） · v1" aria-label="新预印本 · 2026-12-01 · arXiv 提交日期 2026-11-28（UTC） · v1">2026-12-01</time></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Engui Fan, Yuan Li, Yiling Yang">Engui Fan, Yuan Li, Yiling Yang</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2611.38413">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2611.38413">PDF</a></span><time datetime="2026-12-01" title="新预印本 · 2026-12-01 · arXiv 提交日期 2026-11-28（UTC） · v2" aria-label="新预印本 · 2026-12-01 · arXiv 提交日期 2026-11-28（UTC） · v2">2026-12-01</time></span>
     </summary>
     <div class="radar-expanded-content">
     <p class="radar-paper-overview"><strong>作者刻画有限亏格背景上散焦 mKdV 的长时渐近，区分临界过渡、振荡和快衰减区域。</strong></p>
@@ -414,6 +1094,22 @@ hide:
     <p class="radar-paper-overview"><strong>修订稿用对合守恒量刻画环面 Kirchhoff–Pohozaev 方程的 Sobolev 范数随时间的行为。</strong></p>
     <p class="radar-reading-detail">在文中讨论的情形，负能量给出有界范数，正能量产生线性阶增长。</p>
     <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>文章还在一维有限 Fourier 支撑上给出解析 Birkhoff 正规形，并在高维给出支撑条件。</p>
+    </div>
+  </details>
+</article>
+
+### Integrability landscape of Motzkin spin chains {#paper-arxiv-2612-00796 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-00796" data-radar-month="2026-11" data-radar-date="2026-11-30" data-radar-added-on="2026-12-07" data-radar-directions="[&quot;structures&quot;]" data-radar-search="quant-ph math-ph nlin.SI Motzkin spin chains local conserved charges Yang–Baxter integrability fragmentation">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Integrability landscape of Motzkin spin chains</span><a class="radar-permalink" href="#paper-arxiv-2612-00796" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Wen-Ming Fan, Kun Hao, Yang-Yang Chen, Xiao-Hui Wang, Kun Zhang, Vladimir Korepin"><span class="radar-authors-short">Wen-Ming Fan, Kun Hao, et al.</span><span class="radar-authors-full">Wen-Ming Fan, Kun Hao, Yang-Yang Chen, Xiao-Hui Wang, Kun Zhang, Vladimir Korepin</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.00796">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.00796">PDF</a> · <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1103/t54v-hs7v">Physical Review B 114, 295124 (2026)</a></span><time datetime="2026-11-30" title="正式发表 · 2026-11-30 · v2" aria-label="正式发表 · 2026-11-30 · v2">2026-11-30</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者区分了自旋一 Motzkin 链及其受限模型的局域守恒荷结构。</strong></p>
+    <p class="radar-reading-detail">完整模型缺少非平凡局域守恒荷；自由模型可显式写出已有守恒层级中的三局域和四局域荷。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>极端动力学约束下的模型还出现由 Hilbert 空间碎片化诱导的大量局域守恒荷。</p>
     </div>
   </details>
 </article>
@@ -622,6 +1318,38 @@ hide:
     <p class="radar-paper-overview"><strong>作者从非等谱 AKNS 问题导出含时空外场的非局域变系数层级，并为其中的 Gross–Pitaevskii 方程建立逆散射表述。</strong></p>
     <p class="radar-reading-detail">在指定 PT 对称约化下，本征函数有两类对称条件，分别给出两类逆散射解。</p>
     <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>结论针对文中的三个外势及 Ablowitz–Musslimani 型非局域约化。稳定性和双孤子相互作用由数值模拟考察。</p>
+    </div>
+  </details>
+</article>
+
+### Modified Riemann–Hilbert method for a nonlinear Schrödinger-type equation with nonzero boundary conditions: Simple and higher-order poles {#paper-doi-10-4213-tmf11260 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-doi-10-4213-tmf11260" data-radar-month="2026-11" data-radar-date="2026-11-28" data-radar-added-on="2026-12-07" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="nonzero background NLS-type equation Riemann–Hilbert problem higher-order poles uniformization">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Modified Riemann–Hilbert method for a nonlinear Schrödinger-type equation with nonzero boundary conditions: Simple and higher-order poles</span><a class="radar-permalink" href="#paper-doi-10-4213-tmf11260" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Zixuan He, Youhui Zheng, Guofei Zhang, Hailiang Zhang"><span class="radar-authors-short">Zixuan He, Youhui Zheng, et al.</span><span class="radar-authors-full">Zixuan He, Youhui Zheng, Guofei Zhang, Hailiang Zhang</span></span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.4213/tmf11260">Теоретическая и математическая физика 229, 566-593 (2026)</a></span><time datetime="2026-11-28" title="正式发表 · 2026-11-28" aria-label="正式发表 · 2026-11-28">2026-11-28</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者在非零边界 NLS 型方程的逆散射表述中统一处理简单极点与任意阶极点的留数条件。</strong></p>
+    <p class="radar-reading-detail">解用多孤子和高阶束缚态的紧凑行列式表示，给出暗孤子、亮孤子与呼吸子等例子。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>方法将双叶 Riemann 曲面上的谱参数一致化，同时保留 Lax 对的内在对称性。</p>
+    </div>
+  </details>
+</article>
+
+### Inverse scattering transform of the generalized Sasa–Satsuma equation involving high-order poles {#paper-doi-10-4213-tmf11240 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-doi-10-4213-tmf11240" data-radar-month="2026-11" data-radar-date="2026-11-28" data-radar-added-on="2026-12-07" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="Sasa–Satsuma equation inverse scattering transform Riemann–Hilbert problem higher-order poles">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Inverse scattering transform of the generalized Sasa–Satsuma equation involving high-order poles</span><a class="radar-permalink" href="#paper-doi-10-4213-tmf11240" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Xia Cheng, Jing Shen, Huan Liu">Xia Cheng, Jing Shen, Huan Liu</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.4213/tmf11240">Теоретическая и математическая физика 229, 672-687 (2026)</a></span><time datetime="2026-11-28" title="正式发表 · 2026-11-28" aria-label="正式发表 · 2026-11-28">2026-11-28</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者为广义 Sasa–Satsuma 方程的高阶离散谱给出统一留数条件。</strong></p>
+    <p class="radar-reading-detail">在无反射势情形，相应 Riemann–Hilbert 问题可用线性代数方程组重构高阶极点解。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>文章从离散谱分析导出留数系统，并用选定参数下的显式解作例子。</p>
     </div>
   </details>
 </article>
@@ -2574,38 +3302,6 @@ hide:
     <p class="radar-paper-overview"><strong>作者在 Weierstrass 椭圆周期背景上构造广义 Sawada–Kotera 方程的非线性波。</strong></p>
     <p class="radar-reading-detail">椭圆函数的不同退化给出三角、双曲及有理三类极限波形。</p>
     <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>作者从含椭圆势的三阶谱问题出发，使用 Halphen 方程确定特征函数并施行 Darboux 变换。</p>
-    </div>
-  </details>
-</article>
-
-### A counterexample to fixed-profile soliton resolution for the three-dimensional quintic wave equation {#paper-arxiv-2611-17291 .radar-search-heading}
-
-<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2611-17291" data-radar-month="2026-11" data-radar-date="2026-11-13" data-radar-directions="[&quot;waves&quot;, &quot;asymptotics&quot;]" data-radar-search="math.AP soliton resolution energy-critical wave equation">
-  <details class="radar-paper-details">
-    <summary class="radar-row-summary">
-      <span class="radar-row-heading"><span class="radar-paper-title">A counterexample to fixed-profile soliton resolution for the three-dimensional quintic wave equation</span><a class="radar-permalink" href="#paper-arxiv-2611-17291" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
-      <span class="radar-row-meta"><span class="radar-row-authors" title="Xuwen Chen, Justin Holmer, Shunlin Shen">Xuwen Chen, Justin Holmer, Shunlin Shen</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2611.17291">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2611.17291">PDF</a></span><time datetime="2026-11-13" title="新预印本 · 2026-11-13 · arXiv 提交日期 2026-11-12（UTC） · v1" aria-label="新预印本 · 2026-11-13 · arXiv 提交日期 2026-11-12（UTC） · v1">2026-11-13</time></span>
-    </summary>
-    <div class="radar-expanded-content">
-    <p class="radar-paper-overview"><strong>对三维聚焦能量临界波方程，构造有界的正向整体解，给出固定剖面孤子分解的反例。</strong></p>
-    <p class="radar-reading-detail">解可以从任意接近变号定态的位置出发；其核心有两个不在同一相似轨道上的极限，另有一项自由辐射。</p>
-    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>构造使用能量可求和的辐射波包累积驱动形状变化，并以计算机辅助证书验证定态的谱条件。</p>
-    </div>
-  </details>
-</article>
-
-### Radiation and persistent shape dynamics for the five-dimensional energy-critical nonlinear wave equation {#paper-arxiv-2611-17243 .radar-search-heading}
-
-<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2611-17243" data-radar-month="2026-11" data-radar-date="2026-11-13" data-radar-directions="[&quot;waves&quot;, &quot;asymptotics&quot;]" data-radar-search="math.AP soliton resolution radiation energy-critical wave equation">
-  <details class="radar-paper-details">
-    <summary class="radar-row-summary">
-      <span class="radar-row-heading"><span class="radar-paper-title">Radiation and persistent shape dynamics for the five-dimensional energy-critical nonlinear wave equation</span><a class="radar-permalink" href="#paper-arxiv-2611-17243" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
-      <span class="radar-row-meta"><span class="radar-row-authors" title="Xuwen Chen, Justin Holmer, Shunlin Shen">Xuwen Chen, Justin Holmer, Shunlin Shen</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2611.17243">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2611.17243">PDF</a></span><time datetime="2026-11-13" title="新预印本 · 2026-11-13 · arXiv 提交日期 2026-11-12（UTC） · v1" aria-label="新预印本 · 2026-11-13 · arXiv 提交日期 2026-11-12（UTC） · v1">2026-11-13</time></span>
-    </summary>
-    <div class="radar-expanded-content">
-    <p class="radar-paper-overview"><strong>对五维非径向聚焦能量临界波方程，构造始终接近一个变号定态的整体解，其定态剖面持续改变形状。</strong></p>
-    <p class="radar-reading-detail">除去平移、缩放和旋转后，剖面的极限集仍含连续多个等价类，排除了由有限个固定剖面和固定速度组成的分解。</p>
-    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>构造通过入射自由波累积产生形变，所需定态谱界有计算机辅助验证。</p>
     </div>
   </details>
 </article>
@@ -6498,22 +7194,6 @@ hide:
   </details>
 </article>
 
-### Bogoliubov-de Gennes spectrum, Cherenkov radiation and recoil of solitons with third-order dispersion underlying optical analogue horizons {#paper-arxiv-2610-09814 .radar-search-heading}
-
-<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2610-09814" data-radar-month="2026-10" data-radar-date="2026-10-08" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="physics.optics gr-qc nlin.PS third-order dispersion Bogoliubov-de Gennes spectrum Cherenkov radiation soliton recoil">
-  <details class="radar-paper-details">
-    <summary class="radar-row-summary">
-      <span class="radar-row-heading"><span class="radar-paper-title">Bogoliubov-de Gennes spectrum, Cherenkov radiation and recoil of solitons with third-order dispersion underlying optical analogue horizons</span><a class="radar-permalink" href="#paper-arxiv-2610-09814" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
-      <span class="radar-row-meta"><span class="radar-row-authors" title="Hasan Oguz">Hasan Oguz</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2610.09814">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2610.09814">PDF</a></span><time datetime="2026-10-08" title="新预印本 · 2026-10-08 · arXiv 提交日期 2026-10-07（UTC） · v2" aria-label="新预印本 · 2026-10-08 · arXiv 提交日期 2026-10-07（UTC） · v2">2026-10-08</time></span>
-    </summary>
-    <div class="radar-expanded-content">
-    <p class="radar-paper-overview"><strong>指出三阶色散 NLS 的稳定性计算必须围绕色散方程自身的定常波，而以可积孤子作背景会产生伪不稳定谱。</strong></p>
-    <p class="radar-reading-detail">论文计算 Cherenkov 辐射通量，并结合质量与动量平衡重现孤子反冲及辐射损失率下降；还辨析上游辐射通道的振幅限制。</p>
-    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>证据来自定常态谱计算与无 Raman 效应 Kerr 介质模型的数值演化。实谱结论针对给定工作点和周期网格，热辐射关系并非由计算推出。</p>
-    </div>
-  </details>
-</article>
-
 ### Nonlinear Spectral Computing {#paper-arxiv-2610-09081 .radar-search-heading}
 
 <article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2610-09081" data-radar-month="2026-10" data-radar-date="2026-10-08" data-radar-directions="[&quot;spectral&quot;, &quot;structures&quot;]" data-radar-search="nlin.SI math-ph physics.class-ph physics.comp-ph physics.optics nonlinear Fourier transform nonlinear spectral computing NLS Boolean gates">
@@ -6984,7 +7664,7 @@ hide:
   <details class="radar-paper-details">
     <summary class="radar-row-summary">
       <span class="radar-row-heading"><span class="radar-paper-title">Complete Factorial Asymptotics and Integrable Structure of Generalized Charlier Recurrence Coefficients</span><a class="radar-permalink" href="#paper-arxiv-2610-00396" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
-      <span class="radar-row-meta"><span class="radar-row-authors" title="Mahouton Norbert Hounkonnou">Mahouton Norbert Hounkonnou</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2610.00396">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2610.00396">PDF</a></span><time datetime="2026-10-02" title="新预印本 · 2026-10-02 · arXiv 提交日期 2026-09-30（UTC） · v1" aria-label="新预印本 · 2026-10-02 · arXiv 提交日期 2026-09-30（UTC） · v1">2026-10-02</time></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Mahouton Norbert Hounkonnou">Mahouton Norbert Hounkonnou</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2610.00396">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2610.00396">PDF</a> · <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1142/s0129055x26500248">Reviews in Mathematical Physics S0129055X26500248 (2026)</a></span><time datetime="2026-10-02" title="新预印本 · 2026-10-02 · arXiv 提交日期 2026-09-30（UTC） · v1" aria-label="新预印本 · 2026-10-02 · arXiv 提交日期 2026-09-30（UTC） · v1">2026-10-02</time></span>
     </summary>
     <div class="radar-expanded-content">
     <p class="radar-paper-overview"><strong>精确确定广义 Charlier 递推系数中超越全部代数阶的阶乘级小修正，并求出离散 Painlevé II 的连接常数。</strong></p>
@@ -9976,7 +10656,7 @@ hide:
   <details class="radar-paper-details">
     <summary class="radar-row-summary">
       <span class="radar-row-heading"><span class="radar-paper-title">On difference-differential Lax pairs and integrals of Painlevé equations in finite characteristic</span><a class="radar-permalink" href="#paper-arxiv-2607-06980" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
-      <span class="radar-row-meta"><span class="radar-row-authors" title="Nalini Joshi, Tomas Lasic Latimer, Pieter Roffelsen">Nalini Joshi, Tomas Lasic Latimer, Pieter Roffelsen</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2607.06980">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2607.06980">PDF</a></span><time datetime="2026-07-08" title="新预印本 · 2026-07-08 · v1" aria-label="新预印本 · 2026-07-08 · v1">2026-07-08</time></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Nalini Joshi, Tomas Lasic Latimer, Pieter Roffelsen">Nalini Joshi, Tomas Lasic Latimer, Pieter Roffelsen</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2607.06980">arXiv</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2607.06980">PDF</a></span><time datetime="2026-07-08" title="新预印本 · 2026-07-08 · v2" aria-label="新预印本 · 2026-07-08 · v2">2026-07-08</time></span>
     </summary>
     <div class="radar-expanded-content">
     <p class="radar-paper-overview"><strong>将 Painlevé 的 Lax 表述转到有限特征，构造由素数特征组织的守恒量族。</strong></p>

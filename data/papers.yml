@@ -1709,14 +1709,14 @@
   url: https://arxiv.org/abs/2607.06980
   arxiv_id: '2607.06980'
   doi: null
-  metadata_checked_at: '2026-10-15'
+  metadata_checked_at: '2026-12-07'
   keywords:
   - Lax pair
   - Painlevé
   submitted: '2026-07-08'
   submitted_at: '2026-07-08T04:02:50Z'
-  updated: '2026-07-08'
-  version: v1
+  updated: '2026-12-04'
+  version: v2
 - id: arxiv:2607.07345
   title: Spin-current-controlled anisotropic deformation of magnetic lump solitons
   authors:
@@ -6998,12 +6998,12 @@
   - Mahouton Norbert Hounkonnou
   url: https://arxiv.org/abs/2610.00396
   arxiv_id: '2610.00396'
-  doi: null
+  doi: 10.1142/s0129055x26500248
   submitted: '2026-09-30'
   submitted_at: '2026-09-30T11:53:56Z'
   updated: '2026-09-30'
   version: v1
-  metadata_checked_at: '2026-10-02'
+  metadata_checked_at: '2026-12-07'
   arxiv_categories:
   - math-ph
   keywords:
@@ -7012,6 +7012,17 @@
   - factorial asymptotics
   - Bessel connection formula
   - Hankel determinant
+  journal: Reviews in Mathematical Physics
+  year: 2026
+  published: '2026-12-04'
+  pages: S0129055X26500248
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1142/s0129055x26500248
+    statement: 'Crossref published-online.date-parts: [[2026, 12, 4]]'
+    date: '2026-12-04'
+    unassigned:
+    - volume
+    - issue
 - id: arxiv:2610.01571
   title: On-shell renormalization of sine-Gordon by the quantum inverse scattering method
   authors:
@@ -7882,7 +7893,7 @@
   - Bethe ansatz
   - multi-hole eigenstates
 - id: arxiv:2610.09814
-  title: Bogoliubov-de Gennes spectrum, Cherenkov radiation and recoil of solitons with third-order dispersion underlying optical analogue horizons
+  title: Bogoliubov-de Gennes spectrum, steady Cherenkov emission and recoil of solitons with third-order dispersion
   authors:
   - Hasan Oguz
   url: https://arxiv.org/abs/2610.09814
@@ -7890,18 +7901,18 @@
   doi: null
   submitted: '2026-10-07'
   submitted_at: '2026-10-07T10:35:48Z'
-  updated: '2026-10-09'
-  version: v2
-  metadata_checked_at: '2026-10-12'
+  updated: '2026-12-02'
+  version: v3
+  metadata_checked_at: '2026-12-07'
   arxiv_categories:
   - physics.optics
   - gr-qc
   - nlin.PS
   keywords:
+  - NLS solitons
   - third-order dispersion
-  - Bogoliubov-de Gennes spectrum
+  - Bogoliubov–de Gennes
   - Cherenkov radiation
-  - soliton recoil
 - id: arxiv:2610.11413
   title: Impact of Stimulated Brillouin scattering on Modulation Instability in fiber Fabry-Perot resonators
   authors:
@@ -13113,14 +13124,16 @@
   doi: null
   submitted: '2026-11-12'
   submitted_at: '2026-11-12T18:53:35Z'
-  updated: '2026-11-12'
-  version: v1
-  metadata_checked_at: '2026-11-13'
+  updated: '2026-12-03'
+  version: v2
+  metadata_checked_at: '2026-12-07'
   arxiv_categories:
   - math.AP
   keywords:
+  - quintic wave equation
   - soliton resolution
-  - energy-critical wave equation
+  - conformal class
+  - exterior energy
 - id: arxiv:2611.17243
   title: Radiation and persistent shape dynamics for the five-dimensional energy-critical nonlinear wave equation
   authors:
@@ -13132,15 +13145,16 @@
   doi: null
   submitted: '2026-11-12'
   submitted_at: '2026-11-12T18:32:20Z'
-  updated: '2026-11-12'
-  version: v1
-  metadata_checked_at: '2026-11-13'
+  updated: '2026-12-03'
+  version: v2
+  metadata_checked_at: '2026-12-07'
   arxiv_categories:
   - math.AP
   keywords:
-  - soliton resolution
-  - radiation
   - energy-critical wave equation
+  - soliton resolution
+  - conformal class
+  - radiation
 - id: arxiv:2507.03880
   title: Integrable self-adaptive moving mesh schemes for multi-component short pulse type equations under periodic and one-end Dirichlet boundary conditions
   authors:
@@ -16110,9 +16124,9 @@
   doi: null
   submitted: '2026-11-28'
   submitted_at: '2026-11-28T01:32:55Z'
-  updated: '2026-11-28'
-  version: v1
-  metadata_checked_at: '2026-12-01'
+  updated: '2026-12-03'
+  version: v2
+  metadata_checked_at: '2026-12-07'
   arxiv_categories:
   - math-ph
   - nlin.SI
@@ -16630,3 +16644,997 @@
   volume: '26'
   pages: '3'
   issue: '1'
+- id: arxiv:2612.00124
+  arxiv_id: '2612.00124'
+  url: https://arxiv.org/abs/2612.00124
+  title: 'Cosmological spectroscopy: from KdV invariants to universal bounds on graviton production'
+  authors:
+  - Yulia A. Ageeva
+  - Maxim A. Stepanov
+  doi: null
+  submitted: '2026-11-30'
+  submitted_at: '2026-11-30T19:00:06Z'
+  updated: '2026-11-30'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - hep-th
+  - gr-qc
+  - math-ph
+  keywords:
+  - KdV hierarchy
+  - scattering trace identities
+  - inverse problems
+  - cosmological particle production
+- id: arxiv:2612.00212
+  arxiv_id: '2612.00212'
+  url: https://arxiv.org/abs/2612.00212
+  title: Exact solution of the time-dependent Schrödinger equation for a three-component pairing model with $1/t$ coupling
+  authors:
+  - Pradip Kattel
+  - Abay Zhakenov
+  - Natan Andrei
+  - Emil Yuzbashyan
+  doi: null
+  submitted: '2026-11-30'
+  submitted_at: '2026-11-30T19:09:16Z'
+  updated: '2026-11-30'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - cond-mat.supr-con
+  - math-ph
+  - nlin.SI
+  - quant-ph
+  keywords:
+  - Richardson–Gaudin
+  - time-dependent pairing
+  - KZ equations
+  - Landau–Zener
+- id: arxiv:2612.00372
+  arxiv_id: '2612.00372'
+  url: https://arxiv.org/abs/2612.00372
+  title: Integrable kernels on Riemann surfaces, Riemann-Hilbert problems, and Fredholm determinants
+  authors:
+  - Marco Bertola
+  - Giulio Ruzza
+  doi: null
+  submitted: '2026-11-30'
+  submitted_at: '2026-11-30T21:07:52Z'
+  updated: '2026-11-30'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math-ph
+  - math.AG
+  - nlin.SI
+  keywords:
+  - integrable operators
+  - Riemann surfaces
+  - Tyurin data
+  - Riemann–Hilbert problem
+  - Fredholm determinants
+- id: arxiv:2612.00619
+  arxiv_id: '2612.00619'
+  url: https://arxiv.org/abs/2612.00619
+  title: Multiple Skew Orthogonality of Mixed Type and the Multicomponent Pfaff-Toda Hierarchy
+  authors:
+  - Manuel Mañas
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T00:32:19Z'
+  updated: '2026-12-01'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.CA
+  - math-ph
+  - nlin.SI
+  keywords:
+  - multiple skew orthogonality
+  - Pfaff–Toda
+  - spectral Favard theorem
+  - matrix measures
+- id: arxiv:2612.00796
+  arxiv_id: '2612.00796'
+  url: https://arxiv.org/abs/2612.00796
+  title: Integrability landscape of Motzkin spin chains
+  authors:
+  - Wen-Ming Fan
+  - Kun Hao
+  - Yang-Yang Chen
+  - Xiao-Hui Wang
+  - Kun Zhang
+  - Vladimir Korepin
+  doi: 10.1103/t54v-hs7v
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T02:51:05Z'
+  updated: '2026-12-04'
+  version: v2
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - quant-ph
+  - math-ph
+  - nlin.SI
+  keywords:
+  - Motzkin spin chains
+  - local conserved charges
+  - Yang–Baxter integrability
+  - fragmentation
+  journal: Physical Review B
+  year: 2026
+  published: '2026-11-30'
+  volume: '114'
+  issue: '29'
+  pages: '295124'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1103/t54v-hs7v
+    statement: 'Crossref published-online.date-parts: [[2026, 11, 30]]'
+    date: '2026-11-30'
+- id: arxiv:2612.00977
+  arxiv_id: '2612.00977'
+  url: https://arxiv.org/abs/2612.00977
+  title: 'Polynomial upper bounds on Sobolev norms for the 4D energy-critical NLS on irrational tori: the small-energy case'
+  authors:
+  - Xilu Zhu
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T05:04:48Z'
+  updated: '2026-12-01'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  - math-ph
+  keywords:
+  - energy-critical NLS
+  - irrational tori
+  - Sobolev growth
+  - long-time Strichartz
+- id: arxiv:2612.01005
+  arxiv_id: '2612.01005'
+  url: https://arxiv.org/abs/2612.01005
+  title: Coupled-mode reductions in the cubic-quintic NLS with a double-well potential
+  authors:
+  - Mitchell Curran
+  - Robert Marangell
+  - Jeremy L Marzuola
+  - Yuslenita Muda
+  - Hadi Susanto
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T05:30:55Z'
+  updated: '2026-12-01'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - cubic–quintic NLS
+  - double-well potential
+  - symmetry breaking
+  - coupled-mode reduction
+- id: arxiv:2612.01139
+  arxiv_id: '2612.01139'
+  url: https://arxiv.org/abs/2612.01139
+  title: Thermodynamic Analyticity, Gevrey Singularities, and Soliton Condensation for the Focusing Quintic NLS Gibbs Ensemble
+  authors:
+  - Chenyuan Zhang
+  - Lifeng Zhao
+  - Yiming Zong
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T07:01:40Z'
+  updated: '2026-12-01'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  - math.PR
+  keywords:
+  - focusing quintic NLS
+  - Gibbs measure
+  - soliton condensation
+  - Gevrey singularity
+- id: arxiv:2612.01968
+  arxiv_id: '2612.01968'
+  url: https://arxiv.org/abs/2612.01968
+  title: Jordan blocks of quantum KdV from resonant BLZ polynomials at $c=-2$
+  authors:
+  - Ye Zhou
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T14:54:33Z'
+  updated: '2026-12-01'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - hep-th
+  - math-ph
+  - nlin.SI
+  keywords:
+  - quantum KdV
+  - BLZ polynomials
+  - Jordan blocks
+  - Virasoro modules
+- id: arxiv:2612.02278
+  arxiv_id: '2612.02278'
+  url: https://arxiv.org/abs/2612.02278
+  title: Hydrodynamic diffusive correlations in the integrable Non-Linear Schrödinger equation
+  authors:
+  - Maciej Łebek
+  - Miłosz Panfil
+  - Alvise Bastianello
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T17:33:55Z'
+  updated: '2026-12-01'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - cond-mat.stat-mech
+  - cond-mat.quant-gas
+  - nlin.SI
+  - quant-ph
+  keywords:
+  - defocusing NLS
+  - generalized hydrodynamics
+  - diffusive correlations
+  - soliton gas
+- id: arxiv:2612.02378
+  arxiv_id: '2612.02378'
+  url: https://arxiv.org/abs/2612.02378
+  title: On the traveling waves of the Zakharov-Ito system
+  authors:
+  - Sevdzhan Hakkaev
+  - Milena Stanislavova
+  - Atanas G. Stefanov
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T18:29:00Z'
+  updated: '2026-12-02'
+  version: v2
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Zakharov–Ito system
+  - periodic traveling waves
+  - constrained minimization
+  - spectral stability
+- id: arxiv:2612.02398
+  arxiv_id: '2612.02398'
+  url: https://arxiv.org/abs/2612.02398
+  title: Integrable Halperin fractional quantum Hall edges beyond free theory
+  authors:
+  - Zihan Zhou
+  - Chen Bai
+  - Yuqi Li
+  - Biao Lian
+  - Xiao Wang
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T18:43:12Z'
+  updated: '2026-12-01'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - cond-mat.str-el
+  - hep-th
+  - math-ph
+  keywords:
+  - Halperin states
+  - affine Gaudin
+  - algebraic Bethe ansatz
+  - dynamical structure factor
+- id: arxiv:2612.02423
+  arxiv_id: '2612.02423'
+  url: https://arxiv.org/abs/2612.02423
+  title: Dynamics of entanglement entropy after a global quantum quench in integrable field theories
+  authors:
+  - Emanuele Di Salvo
+  - Jacopo De Nardis
+  - Dirk Schuricht
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T18:54:48Z'
+  updated: '2026-12-01'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - cond-mat.str-el
+  - hep-th
+  keywords:
+  - integrable field theory
+  - quantum quenches
+  - form factors
+  - entanglement entropy
+- id: arxiv:2612.02722
+  arxiv_id: '2612.02722'
+  url: https://arxiv.org/abs/2612.02722
+  title: Soliton solutions on elliptic backgrounds via reductions of the KP-Toda hierarchy
+  authors:
+  - Changyan Shi
+  - Bao-Feng Feng
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T20:31:08Z'
+  updated: '2026-12-01'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - nlin.SI
+  - math-ph
+  keywords:
+  - KP–Toda hierarchy
+  - elliptic backgrounds
+  - NLS solitons
+  - sine-Gordon
+  - Gram determinant
+- id: arxiv:2612.02725
+  arxiv_id: '2612.02725'
+  url: https://arxiv.org/abs/2612.02725
+  title: Long-time computations of KdV and mKdV soliton gases
+  authors:
+  - Cade Ballew
+  - Deniz Bilman
+  - Thomas Trogdon
+  doi: null
+  submitted: '2026-12-01'
+  submitted_at: '2026-12-01T20:34:15Z'
+  updated: '2026-12-01'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - nlin.SI
+  - math-ph
+  - math.NA
+  - nlin.PS
+  keywords:
+  - KdV
+  - focusing mKdV
+  - soliton gases
+  - numerical Riemann–Hilbert
+  - nonlinear steepest descent
+- id: arxiv:2612.03044
+  arxiv_id: '2612.03044'
+  url: https://arxiv.org/abs/2612.03044
+  title: Stability of solitary waves in the generalized massive Thirring model
+  authors:
+  - Laurence A. Jacobs
+  - Avinash Khare
+  - Fred Cooper
+  doi: null
+  submitted: '2026-12-02'
+  submitted_at: '2026-12-02T03:02:07Z'
+  updated: '2026-12-02'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - nlin.PS
+  keywords:
+  - massive Thirring model
+  - nonlinear Dirac
+  - stability
+  - VK condition
+  - SLAC derivative
+- id: arxiv:2612.03489
+  arxiv_id: '2612.03489'
+  url: https://arxiv.org/abs/2612.03489
+  title: Linear asymptotic stability of line solitary waves in two-dimensional Fermi--Pasta--Ulam lattices
+  authors:
+  - Yohei Yamazaki
+  doi: null
+  submitted: '2026-12-02'
+  submitted_at: '2026-12-02T09:36:31Z'
+  updated: '2026-12-02'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Fermi–Pasta–Ulam lattice
+  - line solitons
+  - transverse stability
+  - KP-II approximation
+- id: arxiv:2612.03555
+  arxiv_id: '2612.03555'
+  url: https://arxiv.org/abs/2612.03555
+  title: Fully cladded thin-film lithium niobate soliton microcombs for optical frequency division
+  authors:
+  - Min Wang
+  - Chenyang Cao
+  - Xinrui Luo
+  - Zhenyu Xie
+  - Hengwei Zhang
+  - Zhen Li
+  - Yiming Lei
+  - Zeyu Luo
+  - Zhendong Zhu
+  - Cheng Wang
+  - Qi-Fan Yang
+  - Yaowen Hu
+  doi: null
+  submitted: '2026-12-02'
+  submitted_at: '2026-12-02T10:10:48Z'
+  updated: '2026-12-02'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - physics.optics
+  keywords:
+  - dissipative Kerr solitons
+  - microcombs
+  - lithium niobate
+  - optical frequency division
+- id: arxiv:2612.03936
+  arxiv_id: '2612.03936'
+  url: https://arxiv.org/abs/2612.03936
+  title: On standard forms of 2-coupled 1d cubic NLS systems that possess fourth conserved quantity and their Lax formulation
+  authors:
+  - Satoshi Masaki
+  doi: null
+  submitted: '2026-12-02'
+  submitted_at: '2026-12-02T14:42:27Z'
+  updated: '2026-12-02'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - nlin.SI
+  - math.AP
+  keywords:
+  - coupled cubic NLS
+  - fourth conservation law
+  - Lax pairs
+  - matrix NLS
+  - classification
+- id: arxiv:2612.04237
+  arxiv_id: '2612.04237'
+  url: https://arxiv.org/abs/2612.04237
+  title: Classical integrability of the Koroteev--Shakirov system with elliptic dependence on momenta and trigonometric or rational dependence on coordinates
+  authors:
+  - A. Zotov
+  doi: null
+  submitted: '2026-12-02'
+  submitted_at: '2026-12-02T17:49:46Z'
+  updated: '2026-12-02'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math-ph
+  - hep-th
+  - nlin.SI
+  keywords:
+  - Koroteev–Shakirov system
+  - Poisson commutativity
+  - elliptic Kronecker function
+- id: arxiv:2612.04895
+  arxiv_id: '2612.04895'
+  url: https://arxiv.org/abs/2612.04895
+  title: Nonlocal symmetries of spectral functions, $N$-fold finite transformations and exact solutions for the Sawada--Kotera equation
+  authors:
+  - Xiazhi Hao
+  - Mingxia Ji
+  doi: null
+  submitted: '2026-12-03'
+  submitted_at: '2026-12-03T03:18:12Z'
+  updated: '2026-12-04'
+  version: v2
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - nlin.SI
+  keywords:
+  - Sawada–Kotera equation
+  - nonlocal symmetries
+  - Riccati equations
+  - spectral transformations
+- id: arxiv:2612.05436
+  arxiv_id: '2612.05436'
+  url: https://arxiv.org/abs/2612.05436
+  title: Conditional symmetries of quad-graph partial difference equations with an application to the lpKdV equation
+  authors:
+  - Yuki Kinoshita
+  - Linyu Peng
+  doi: null
+  submitted: '2026-12-03'
+  submitted_at: '2026-12-03T10:31:39Z'
+  updated: '2026-12-03'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - nlin.SI
+  - math-ph
+  keywords:
+  - quad-graph equations
+  - conditional symmetries
+  - lattice potential KdV
+  - reductions
+- id: arxiv:2612.05639
+  arxiv_id: '2612.05639'
+  url: https://arxiv.org/abs/2612.05639
+  title: Lattice doubling and the linear stability of solitary waves in the complementary generalized ABS model
+  authors:
+  - Laurence A. Jacobs
+  - Avinash Khare
+  doi: null
+  submitted: '2026-12-03'
+  submitted_at: '2026-12-03T13:05:30Z'
+  updated: '2026-12-03'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - nlin.PS
+  keywords:
+  - nonlinear Dirac
+  - spectral stability
+  - species doubling
+  - Wilson derivative
+  - SLAC derivative
+- id: arxiv:2612.05715
+  arxiv_id: '2612.05715'
+  url: https://arxiv.org/abs/2612.05715
+  title: Sharp local well-posedness for the quadratic nonlinear Schrödinger system on the line
+  authors:
+  - Simão Correia
+  - Rafael Deiga
+  doi: null
+  submitted: '2026-12-03'
+  submitted_at: '2026-12-03T13:54:25Z'
+  updated: '2026-12-03'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - quadratic NLS system
+  - local well-posedness
+  - dispersion ratio
+  - normal forms
+  - gauge transform
+- id: arxiv:2612.05902
+  arxiv_id: '2612.05902'
+  url: https://arxiv.org/abs/2612.05902
+  title: Edge Fluctuations in Quantum Spin Chains
+  authors:
+  - Žiga Krajnik
+  doi: null
+  submitted: '2026-12-03'
+  submitted_at: '2026-12-03T15:24:16Z'
+  updated: '2026-12-03'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - cond-mat.stat-mech
+  - cond-mat.quant-gas
+  - math-ph
+  - nlin.SI
+  keywords:
+  - XXZ
+  - Airy point process
+  - edge fluctuations
+  - Fredholm determinant
+- id: arxiv:2612.05966
+  arxiv_id: '2612.05966'
+  url: https://arxiv.org/abs/2612.05966
+  title: Nonscattering relative solitary waves below $4π$ for two-dimensional Schrödinger maps
+  authors:
+  - Pang-hung Chung
+  - Dan Han
+  doi: null
+  submitted: '2026-12-03'
+  submitted_at: '2026-12-03T15:53:00Z'
+  updated: '2026-12-03'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  - math.DS
+  keywords:
+  - Schrödinger maps
+  - solitary waves
+  - scattering threshold
+  - energy-critical dynamics
+- id: arxiv:2612.05987
+  arxiv_id: '2612.05987'
+  url: https://arxiv.org/abs/2612.05987
+  title: Cohomology and quantization of Lagrangian multiforms for the KdV hierarchy
+  authors:
+  - Shintarou Yanagida
+  doi: null
+  submitted: '2026-12-03'
+  submitted_at: '2026-12-03T16:05:04Z'
+  updated: '2026-12-03'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math-ph
+  - math.QA
+  - nlin.SI
+  keywords:
+  - KdV hierarchy
+  - Lagrangian multiform
+  - horizontal cohomology
+  - vertex algebra
+- id: arxiv:2612.06354
+  arxiv_id: '2612.06354'
+  url: https://arxiv.org/abs/2612.06354
+  title: Infinite-point blow-up rates for the critical two-dimensional Zakharov--Kuznetsov equation
+  authors:
+  - Francisc Bozgan
+  doi: null
+  submitted: '2026-11-24'
+  submitted_at: '2026-11-24T18:20:36Z'
+  updated: '2026-11-24'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Zakharov–Kuznetsov
+  - critical blow-up
+  - soliton modulation
+  - prescribed blow-up rates
+- id: arxiv:2612.06492
+  arxiv_id: '2612.06492'
+  url: https://arxiv.org/abs/2612.06492
+  title: Recovery and stability of singular spatially-dependent coefficients in the NLS equation
+  authors:
+  - Luccas Campos
+  - Jayden B. Gonzalez
+  doi: null
+  submitted: '2026-12-03'
+  submitted_at: '2026-12-03T20:10:34Z'
+  updated: '2026-12-03'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - inverse scattering
+  - spatially dependent NLS
+  - Lorentz spaces
+  - coefficient recovery
+- id: arxiv:2612.06809
+  arxiv_id: '2612.06809'
+  url: https://arxiv.org/abs/2612.06809
+  title: Irregular Modules, Quantum Isomonodromy, and the Irregular KZ-BPZ Correspondence
+  authors:
+  - Jie Sun
+  doi: null
+  submitted: '2026-12-04'
+  submitted_at: '2026-12-04T03:47:51Z'
+  updated: '2026-12-04'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - hep-th
+  - math-ph
+  - math.QA
+  - math.RT
+  keywords:
+  - quantum isomonodromy
+  - irregular KZ
+  - BPZ
+  - Wakimoto modules
+  - Drinfeld–Sokolov reduction
+- id: arxiv:2612.07029
+  arxiv_id: '2612.07029'
+  url: https://arxiv.org/abs/2612.07029
+  title: Elliptic Integrable Models from Fusion Categories
+  authors:
+  - Yuan Miao
+  - Yanming Su
+  - Masahito Yamazaki
+  - Xingyang Yu
+  - Yi Zhang
+  doi: null
+  submitted: '2026-12-04'
+  submitted_at: '2026-12-04T07:58:47Z'
+  updated: '2026-12-04'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - cond-mat.stat-mech
+  - cond-mat.str-el
+  - hep-th
+  - math-ph
+  keywords:
+  - fusion categories
+  - coupled Temperley–Lieb algebra
+  - elliptic Baxterisation
+  - integrable spin chains
+- id: arxiv:2612.07304
+  arxiv_id: '2612.07304'
+  url: https://arxiv.org/abs/2612.07304
+  title: Borel Summation, Exact WKB and the Direct Monodromy Problem for the Six Painlevé Equations
+  authors:
+  - Mohamad Alameddine
+  - Sergej Laub
+  - Olivier Marchal
+  doi: null
+  submitted: '2026-12-04'
+  submitted_at: '2026-12-04T11:18:01Z'
+  updated: '2026-12-04'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math-ph
+  - math.DG
+  - math.FA
+  - nlin.SI
+  keywords:
+  - Painlevé I–VI
+  - exact WKB
+  - directional Borel summation
+  - direct monodromy
+- id: arxiv:2612.07336
+  arxiv_id: '2612.07336'
+  url: https://arxiv.org/abs/2612.07336
+  title: Global well-posedness and scattering for the mass-critical NLS with an inverse-square potential
+  authors:
+  - Xuan Liu
+  doi: null
+  submitted: '2026-12-04'
+  submitted_at: '2026-12-04T11:39:26Z'
+  updated: '2026-12-04'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - mass-critical NLS
+  - inverse-square potential
+  - scattering
+  - Hardy threshold
+- id: arxiv:2612.07346
+  arxiv_id: '2612.07346'
+  url: https://arxiv.org/abs/2612.07346
+  title: Integro-differential integrable equations for random matrices and directed polymers
+  authors:
+  - Thomas Bothner
+  - Mattia Cafasso
+  - Amari Jaconelli
+  - Sofia Tarricone
+  doi: null
+  submitted: '2026-12-04'
+  submitted_at: '2026-12-04T11:49:38Z'
+  updated: '2026-12-04'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math-ph
+  - math.PR
+  - nlin.SI
+  keywords:
+  - AKNS
+  - Fredholm determinant
+  - finite-temperature GUE
+  - directed polymers
+  - operator-valued Riemann–Hilbert
+- id: arxiv:2612.07760
+  arxiv_id: '2612.07760'
+  url: https://arxiv.org/abs/2612.07760
+  title: Vertex operators for Schur and Schur's Q-functions via exactly solvable lattice models
+  authors:
+  - Ben Brubaker
+  - Andrew Hardt
+  - Christian Korff
+  - Simon Wood
+  doi: null
+  submitted: '2026-12-04'
+  submitted_at: '2026-12-04T16:26:52Z'
+  updated: '2026-12-04'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.CO
+  - math-ph
+  - math.RT
+  - nlin.SI
+  keywords:
+  - Schur functions
+  - Schur Q-functions
+  - vertex operators
+  - six-vertex models
+  - KP hierarchy
+- id: arxiv:2612.07776
+  arxiv_id: '2612.07776'
+  url: https://arxiv.org/abs/2612.07776
+  title: Solitonic travelling waves for the Gross-Pitaevskii equation in a strip
+  authors:
+  - Philippe Gravejat
+  - Shrish Parmeshwar
+  doi: null
+  submitted: '2026-12-04'
+  submitted_at: '2026-12-04T16:40:49Z'
+  updated: '2026-12-04'
+  version: v1
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Gross–Pitaevskii equation
+  - dark solitons
+  - strip geometry
+  - bifurcation
+- id: arxiv:2610.12798
+  arxiv_id: '2610.12798'
+  url: https://arxiv.org/abs/2610.12798
+  title: XY-anisotropy dependence of the spontaneous staggered magnetization of the gapped XYZ spin-$1/2$ chain
+  authors:
+  - Felipe Taha Sant'Ana
+  doi: null
+  submitted: '2026-10-08'
+  submitted_at: '2026-10-08T23:09:55Z'
+  updated: '2026-12-01'
+  version: v2
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - cond-mat.str-el
+  - cond-mat.stat-mech
+  - nlin.SI
+  keywords:
+  - XYZ chain
+  - staggered magnetization
+  - eight-vertex model
+  - elliptic parametrization
+- id: doi:10.1007/s11005-026-02199-w
+  title: 'On the Dunajski hierarchy and its generalization: recurrence relations and Hamiltonian-type vector field Lax pair'
+  authors:
+  - Yuping Li
+  - Kelei Tian
+  - Ying Xu
+  - Ge Yi
+  url: https://doi.org/10.1007/s11005-026-02199-w
+  keywords:
+  - Dunajski hierarchy
+  - dispersionless systems
+  - Hamiltonian vector fields
+  - Lax pair
+  - negative flows
+  doi: 10.1007/s11005-026-02199-w
+  journal: Letters in Mathematical Physics
+  year: 2027
+  metadata_checked_at: '2026-12-07'
+  published: '2026-12-03'
+  volume: '117'
+  issue: '1'
+  pages: '5'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1007/s11005-026-02199-w
+    statement: 'Crossref published-online.date-parts: [[2026, 12, 3]]'
+    date: '2026-12-03'
+- id: arxiv:2602.01697
+  arxiv_id: '2602.01697'
+  url: https://arxiv.org/abs/2602.01697
+  title: Chiral Integrable Boundary States of ABJM Spin Chain from Reflection Equations
+  authors:
+  - Yang Liu
+  - Nan Bai
+  - Mao-Zhong Shao
+  - Jun-Bao Wu
+  doi: 10.1088/1572-9494/aeae10
+  submitted: '2026-02-02'
+  submitted_at: '2026-02-02T06:12:27Z'
+  updated: '2026-04-14'
+  version: v3
+  metadata_checked_at: '2026-12-07'
+  arxiv_categories:
+  - hep-th
+  - nlin.SI
+  keywords:
+  - ABJM spin chain
+  - reflection equations
+  - matrix product states
+  - Bethe overlap
+  journal: Communications in Theoretical Physics
+  year: 2027
+  published: '2026-12-02'
+  volume: '79'
+  issue: '1'
+  pages: '015201'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1088/1572-9494/aeae10
+    statement: 'Crossref published-online.date-parts: [[2026, 12, 2]]'
+    date: '2026-12-02'
+- id: doi:10.4213/tmf11240
+  title: Inverse scattering transform of the generalized Sasa–Satsuma equation involving high-order poles
+  authors:
+  - Xia Cheng
+  - Jing Shen
+  - Huan Liu
+  url: https://doi.org/10.4213/tmf11240
+  keywords:
+  - Sasa–Satsuma equation
+  - inverse scattering transform
+  - Riemann–Hilbert problem
+  - higher-order poles
+  doi: 10.4213/tmf11240
+  journal: Теоретическая и математическая физика
+  year: 2026
+  metadata_checked_at: '2026-12-07'
+  published: '2026-11-28'
+  volume: '229'
+  issue: '3'
+  pages: 672-687
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.4213/tmf11240
+    statement: 'Crossref published-online.date-parts: [[2026, 11, 28]]'
+    date: '2026-11-28'
+- id: doi:10.4213/tmf11260
+  title: 'Modified Riemann–Hilbert method for a nonlinear Schrödinger-type equation with nonzero boundary conditions: Simple and higher-order poles'
+  authors:
+  - Zixuan He
+  - Youhui Zheng
+  - Guofei Zhang
+  - Hailiang Zhang
+  url: https://doi.org/10.4213/tmf11260
+  keywords:
+  - nonzero background
+  - NLS-type equation
+  - Riemann–Hilbert problem
+  - higher-order poles
+  - uniformization
+  doi: 10.4213/tmf11260
+  journal: Теоретическая и математическая физика
+  year: 2026
+  metadata_checked_at: '2026-12-07'
+  published: '2026-11-28'
+  volume: '229'
+  issue: '3'
+  pages: 566-593
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.4213/tmf11260
+    statement: 'Crossref published-online.date-parts: [[2026, 11, 28]]'
+    date: '2026-11-28'
+- id: doi:10.7566/jpsj.96.014001
+  title: Inverse Scattering Transform for the Coupled Yajima–Oikawa System Under Nonzero Boundary Conditions
+  authors:
+  - Yuxuan Li
+  - Tanlin Li
+  - Lin Huang
+  url: https://doi.org/10.7566/jpsj.96.014001
+  keywords:
+  - coupled Yajima–Oikawa
+  - inverse scattering transform
+  - nonzero boundary conditions
+  - norming coefficients
+  doi: 10.7566/jpsj.96.014001
+  journal: Journal of the Physical Society of Japan
+  year: 2027
+  metadata_checked_at: '2026-12-07'
+  volume: '96'
+  issue: '1'
+  pages: '014001'
+  published: '2026-12-04'
+  first_online_evidence:
+    url: https://journals.jps.jp/doi/10.7566/JPSJ.96.014001
+    statement: Published December 4, 2026
+    date: '2026-12-04'
+- id: doi:10.1109/jlt.2026.3759435
+  title: Experimental Demonstration of Abnormal Noise Localization in a Multi-Span Optical Fiber Link Using Inverse Scattering Transform
+  authors:
+  - Hideaki Shimpo
+  - Takumi Motomura
+  - Kaito Geshi
+  - Akihiro Maruta
+  - Ken Mishina
+  url: https://doi.org/10.1109/jlt.2026.3759435
+  keywords:
+  - inverse scattering transform
+  - nonlinear Fourier transform
+  - optical fiber
+  - noise localization
+  doi: 10.1109/jlt.2026.3759435
+  journal: Journal of Lightwave Technology
+  year: 2026
+  metadata_checked_at: '2026-12-07'
+  pages: 1-12
+  published: '2026-12-02'
+  first_online_evidence:
+    url: https://ieeexplore.ieee.org/document/11821317/
+    statement: 'Date of Publication: 02 December 2026 (Early Access)'
+    date: '2026-12-02'
+    unassigned:
+    - volume
+    - issue
