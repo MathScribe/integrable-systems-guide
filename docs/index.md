@@ -34,22 +34,6 @@ hide:
 </div>
 <p class="radar-empty-state" hidden>没有找到匹配论文。试试其他关键词，或清除筛选。</p>
 
-### Inverse Scattering Transform for the Coupled Yajima–Oikawa System Under Nonzero Boundary Conditions {#paper-doi-10-7566-jpsj-96-014001 .radar-search-heading}
-
-<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-doi-10-7566-jpsj-96-014001" data-radar-month="2026-12" data-radar-date="" data-radar-added-on="2026-12-07" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="coupled Yajima–Oikawa inverse scattering transform nonzero boundary conditions norming coefficients">
-  <details class="radar-paper-details">
-    <summary class="radar-row-summary">
-      <span class="radar-row-heading"><span class="radar-paper-title">Inverse Scattering Transform for the Coupled Yajima–Oikawa System Under Nonzero Boundary Conditions</span><a class="radar-permalink" href="#paper-doi-10-7566-jpsj-96-014001" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
-      <span class="radar-row-meta"><span class="radar-row-authors" title="Yuxuan Li, Tanlin Li, Lin Huang">Yuxuan Li, Tanlin Li, Lin Huang</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.7566/jpsj.96.014001">Journal of the Physical Society of Japan 96, 014001 (2027)</a></span></span>
-    </summary>
-    <div class="radar-expanded-content">
-    <p class="radar-paper-overview"><strong>作者在原 4×4 Lax 表述中为耦合 Yajima–Oikawa 系统构造逆散射方案。两个短波分量局域，长波具有有限背景。</strong></p>
-    <p class="radar-reading-detail">一般简单离散谱轨道带有两个独立的规范系数。对选定的简单无反射谱，端点补全把亚纯反问题化为短波的 N 孤子行列式。</p>
-    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>长波可由同一行列式恢复。论文给出单孤子谱参数与速度、宽度、分量强度的关系。</p>
-    </div>
-  </details>
-</article>
-
 ### Experimental Demonstration of Abnormal Noise Localization in a Multi-Span Optical Fiber Link Using Inverse Scattering Transform {#paper-doi-10-1109-jlt-2026-3759435 .radar-search-heading}
 
 <article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-doi-10-1109-jlt-2026-3759435" data-radar-month="2026-12" data-radar-date="" data-radar-added-on="2026-12-07" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="inverse scattering transform nonlinear Fourier transform optical fiber noise localization">
@@ -198,6 +182,22 @@ hide:
     <p class="radar-paper-overview"><strong>作者在二维质量临界 Zakharov–Kuznetsov 方程中构造有限时爆破解，爆破时孤子中心沿一个方向逃向无穷远。</strong></p>
     <p class="radar-reading-detail">可实现尺度 λ∼(T−t)ᵛ 的任意指数 v&gt;1/2，以及一族带对数修正的临界平方根尺度。</p>
     <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>证明在基态附近，给每一缩放律匹配前方尾部，再用调制估计和统一的自举控制辐射。</p>
+    </div>
+  </details>
+</article>
+
+### Inverse Scattering Transform for the Coupled Yajima–Oikawa System Under Nonzero Boundary Conditions {#paper-doi-10-7566-jpsj-96-014001 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-doi-10-7566-jpsj-96-014001" data-radar-month="2026-12" data-radar-date="2026-12-04" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="coupled Yajima–Oikawa inverse scattering transform nonzero boundary conditions norming coefficients">
+  <details class="radar-paper-details">
+    <summary class="radar-row-summary">
+      <span class="radar-row-heading"><span class="radar-paper-title">Inverse Scattering Transform for the Coupled Yajima–Oikawa System Under Nonzero Boundary Conditions</span><a class="radar-permalink" href="#paper-doi-10-7566-jpsj-96-014001" aria-label="此论文固定链接" title="此论文固定链接">#</a><span class="radar-expand-icon" aria-hidden="true">⌄</span></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Yuxuan Li, Tanlin Li, Lin Huang">Yuxuan Li, Tanlin Li, Lin Huang</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.7566/jpsj.96.014001">Journal of the Physical Society of Japan 96, 014001 (2027)</a></span><time datetime="2026-12-04" title="正式发表 · 2026-12-04" aria-label="正式发表 · 2026-12-04">2026-12-04</time></span>
+    </summary>
+    <div class="radar-expanded-content">
+    <p class="radar-paper-overview"><strong>作者在原 4×4 Lax 表述中为耦合 Yajima–Oikawa 系统构造逆散射方案。两个短波分量局域，长波具有有限背景。</strong></p>
+    <p class="radar-reading-detail">一般简单离散谱轨道带有两个独立的规范系数。对选定的简单无反射谱，端点补全把亚纯反问题化为短波的 N 孤子行列式。</p>
+    <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>长波可由同一行列式恢复。论文给出单孤子谱参数与速度、宽度、分量强度的关系。</p>
     </div>
   </details>
 </article>

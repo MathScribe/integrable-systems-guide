@@ -76,5 +76,5 @@ sources:
     kind: candidate-verification
     checked_at: '2026-12-07T03:42:27Z'
     last_status: candidate-only
-    coverage_note: Verified candidate bibliography against publisher pages and Crossref deposits. First online dates remain unspecified for the coupled
-      Yajima–Oikawa scattering and fiber-noise localization records.
+    coverage_note: Verified candidate bibliography against publisher pages and Crossref deposits. The JPSJ article history confirms December 4 for the coupled
+      Yajima–Oikawa paper. First online date and issue assignment remain unverified for the fiber-noise localization record.
