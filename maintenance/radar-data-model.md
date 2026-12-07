@@ -53,7 +53,7 @@ Keep issue years (including next-year assignments) in the citation. Reconcile
 missing optional fields on a later successful source pass, without repeated
 publisher retries or an active pending item solely for those fields.
 
-For journal bibliography entering or changing in a release from 2026-11-20,
+For journal bibliography entering or changing after the release gate is enabled,
 store the exact first-online day in `papers.yml` as `published`. Record a
 `first_online_evidence` mapping on the same paper, with `url` (primary source;
 use its public DOI/URL for a saved publisher PDF), `statement` (the date label
