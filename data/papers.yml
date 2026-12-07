@@ -7016,6 +7016,13 @@
   year: 2026
   published: '2026-12-04'
   pages: S0129055X26500248
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1142/s0129055x26500248
+    statement: 'Crossref published-online.date-parts: [[2026, 12, 4]]'
+    date: '2026-12-04'
+    unassigned:
+    - volume
+    - issue
 - id: arxiv:2610.01571
   title: On-shell renormalization of sine-Gordon by the quantum inverse scattering method
   authors:
@@ -16760,6 +16767,10 @@
   volume: '114'
   issue: '29'
   pages: '295124'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1103/t54v-hs7v
+    statement: 'Crossref published-online.date-parts: [[2026, 11, 30]]'
+    date: '2026-11-30'
 - id: arxiv:2612.00977
   arxiv_id: '2612.00977'
   url: https://arxiv.org/abs/2612.00977
@@ -17489,6 +17500,10 @@
   volume: '117'
   issue: '1'
   pages: '5'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1007/s11005-026-02199-w
+    statement: 'Crossref published-online.date-parts: [[2026, 12, 3]]'
+    date: '2026-12-03'
 - id: arxiv:2602.01697
   arxiv_id: '2602.01697'
   url: https://arxiv.org/abs/2602.01697
@@ -17518,6 +17533,10 @@
   volume: '79'
   issue: '1'
   pages: '015201'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1088/1572-9494/aeae10
+    statement: 'Crossref published-online.date-parts: [[2026, 12, 2]]'
+    date: '2026-12-02'
 - id: doi:10.4213/tmf11240
   title: Inverse scattering transform of the generalized Sasa–Satsuma equation involving high-order poles
   authors:
@@ -17538,6 +17557,10 @@
   volume: '229'
   issue: '3'
   pages: 672-687
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.4213/tmf11240
+    statement: 'Crossref published-online.date-parts: [[2026, 11, 28]]'
+    date: '2026-11-28'
 - id: doi:10.4213/tmf11260
   title: 'Modified Riemann–Hilbert method for a nonlinear Schrödinger-type equation with nonzero boundary conditions: Simple and higher-order poles'
   authors:
@@ -17560,6 +17583,10 @@
   volume: '229'
   issue: '3'
   pages: 566-593
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.4213/tmf11260
+    statement: 'Crossref published-online.date-parts: [[2026, 11, 28]]'
+    date: '2026-11-28'
 - id: doi:10.7566/jpsj.96.014001
   title: Inverse Scattering Transform for the Coupled Yajima–Oikawa System Under Nonzero Boundary Conditions
   authors:
