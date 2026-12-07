@@ -2,80 +2,83 @@ schema_version: 2
 sources:
   arxiv_nlin_si:
     kind: arxiv-announcement
-    announced_through: '2026-11-13'
+    announced_through: '2026-12-01'
     last_status: complete
-    coverage_note: 'Nov 7–13: dates and counts validated on 105 official pages across 15 categories. New and cross-listed events screened.'
+    coverage_note: 'Nov 28–Dec 1: validated all 60 dated pages across 15 configured categories; Nov 28–29 empty. Bounded title screening of 2,456 distinct
+      dated listings and primary abstracts for plausible candidates.'
     replacements:
       last_status: complete
-      checked_through: '2026-11-13'
+      checked_through: '2026-12-01'
       open_gaps: []
-      coverage_note: Replacements screened separately; 21 outstanding Nov 5–6 category/date pages recovered. Compared adjacent versions for the short-pulse moving mesh and KP-II scattering
-        advances. Catchup excludes post-v5 and journal-only replacements.
-    checked_at: '2026-11-13T13:12:54Z'
+      coverage_note: Screened replacements separately. Compared adjacent full-text versions for five selected revisions. Checked five registered v5+
+        histories with no new versions; journal-only and post-v5 updates are outside Catchup.
+    checked_at: '2026-12-01T07:29:04.571307Z'
   arxiv_nlin_ps:
     kind: arxiv-announcement
-    announced_through: '2026-11-13'
+    announced_through: '2026-12-01'
     last_status: complete
-    coverage_note: 'Nov 7–13: dates and counts validated on 105 official pages across 15 categories. New and cross-listed events screened.'
+    coverage_note: 'Nov 28–Dec 1: validated all 60 dated pages across 15 configured categories; Nov 28–29 empty. Bounded title screening of 2,456 distinct
+      dated listings and primary abstracts for plausible candidates.'
     replacements:
       last_status: complete
-      checked_through: '2026-11-13'
+      checked_through: '2026-12-01'
       open_gaps: []
-      coverage_note: Replacements screened separately; 21 outstanding Nov 5–6 category/date pages recovered. Compared adjacent versions for the short-pulse moving mesh and KP-II scattering
-        advances. Catchup excludes post-v5 and journal-only replacements.
-    checked_at: '2026-11-13T13:12:54Z'
+      coverage_note: Screened replacements separately. Compared adjacent full-text versions for five selected revisions. Checked five registered v5+
+        histories with no new versions; journal-only and post-v5 updates are outside Catchup.
+    checked_at: '2026-12-01T07:29:04.571307Z'
   arxiv_cross_category:
     kind: arxiv-announcement
-    announced_through: '2026-11-13'
+    announced_through: '2026-12-01'
     last_status: complete
-    coverage_note: 'Nov 7–13: dates and counts validated on 105 official pages across 15 categories. New and cross-listed events screened.'
+    coverage_note: 'Nov 28–Dec 1: validated all 60 dated pages across 15 configured categories; Nov 28–29 empty. Bounded title screening of 2,456 distinct
+      dated listings and primary abstracts for plausible candidates.'
     replacements:
       last_status: complete
-      checked_through: '2026-11-13'
+      checked_through: '2026-12-01'
       open_gaps: []
-      coverage_note: Replacements screened separately; 21 outstanding Nov 5–6 category/date pages recovered. Compared adjacent versions for the short-pulse moving mesh and KP-II scattering
-        advances. Catchup excludes post-v5 and journal-only replacements.
-    checked_at: '2026-11-13T13:12:54Z'
+      coverage_note: Screened replacements separately. Compared adjacent full-text versions for five selected revisions. Checked five registered v5+
+        histories with no new versions; journal-only and post-v5 updates are outside Catchup.
+    checked_at: '2026-12-01T07:29:04.571307Z'
     additional_category_window:
       category: cond-mat.quant-gas
       from: '2026-09-14'
-      through: '2026-11-13'
-      note: Validated Nov 7–13 dated lists.
+      through: '2026-12-01'
+      note: Validated the Nov 28–Dec 1 cond-mat.quant-gas pages.
   crossref:
     kind: ranked-title-backstop
-    reconciliation_checked_at: '2026-10-31T04:16:32.959056Z'
+    reconciliation_checked_at: '2026-11-27T07:56:29Z'
     reconciliation_cadence: weekly
-    reconciliation_note: 35 exact-title/author requests attempted for strong arXiv candidates; 29 completed without exact title matches, six HTTP429 responses. Optional journal metadata
-      gaps do not block verified arXiv events.
+    reconciliation_note: 99 exact-title and first-author queries for current candidates and recently selected records. 96 completed without a match;
+      3 HTTP 429 responses.
     overlap_days: 3
-    title_query_note: Reviewed successful Nov 9 weekly artifact and Nov 7–13 overlapping online pass; latter returned 10 matched candidates.
-    online_query_through: '2026-11-13'
+    title_query_note: 'Nov 25–Dec 1 overlap: 16 ranked title queries, 516 raw records and 15 exact phrase matches. Verified two journal intakes, including
+      one found in the overlap.'
+    online_query_through: '2026-12-01'
     online_status: complete
-    registration_query_through: '2026-11-13'
+    registration_query_through: '2026-12-01'
     registration_status: complete
-    registration_note: Reviewed successful Nov 9 weekly artifact and Nov 7–13 overlapping created pass; latter returned 8 matched candidates.
-    reconciliation_last_attempt_at: '2026-11-04T05:17:11.969459Z'
+    registration_note: 'Independent five-phrase DOI-created pass: 213 raw records, 22 exact phrase matches. Registration dates were used only for discovery.'
+    reconciliation_last_attempt_at: '2026-12-01T07:39:27Z'
     reconciliation_last_status: partial
     reconciliation_open_queries:
-    - https://arxiv.org/abs/2610.41470
-    - https://arxiv.org/abs/2611.00531
-    - https://arxiv.org/abs/2611.01488
-    - https://arxiv.org/abs/2611.03857
-    - https://arxiv.org/abs/2611.05015
-    - https://arxiv.org/abs/2611.00992
+    - https://api.crossref.org/works?query.title=A+sharper+bilinear+estimate+and+the+global+well-posedness+of+multiplicative+stochastic+Korteweg-de+Vries+equations+in+%24H%5Es%28%5Cmathbb%7BR%7D%29%2C%5C+s%5Cin%5Cmathbb%7BN%7D%5E%2B%24&query.author=Chen&filter=type%3Ajournal-article&rows=4
+    - https://api.crossref.org/works?query.title=Filtered+%24R%24-Matrices%3A+PBW+Quantization+and+Integrable+Systems&query.author=Fang&filter=type%3Ajournal-article&rows=4
+    - https://api.crossref.org/works?query.title=Hankel+determinants+of+Motzkin+path+generating+functions+and+the+Hirota-Miwa+equation&query.author=Sun&filter=type%3Ajournal-article&rows=4
   zbmath:
     kind: mathematical-index-backstop
     cadence: biweekly
     checked_at: '2026-09-27T02:12:13Z'
     last_status: partial
-    coverage_note: Nov 9 scheduled MSC workflow failed; previous successful watermark retained.
+    coverage_note: The Nov 30 scheduled job skipped its discovery step on cadence. The Dec 1 bounded retry returned HTTP 404 before collecting records.
+      The prior successful watermark is retained.
     publication_years:
     - 2026
     - 2027
-    last_attempt_at: '2026-11-09T01:49:54Z'
+    last_attempt_at: '2026-12-01T07:30:02.298611Z'
     last_attempt_status: failed
   publisher_verification:
     kind: candidate-verification
-    checked_at: '2026-11-13T13:12:54Z'
+    checked_at: '2026-12-01T07:39:27Z'
     last_status: candidate-only
-    coverage_note: Reviewed publisher-deposited Crossref records for journal intakes and existing SSEP bibliography. Two Elsevier deposits lack a verified first-online day.
+    coverage_note: Cambridge Core and Springer Nature Link confirmed the two first-online dates; publisher-deposited Crossref records confirmed bibliography
+      including volume and article numbers.
