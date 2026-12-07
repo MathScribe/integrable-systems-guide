@@ -34,14 +34,6 @@ hide:
 </div>
 <p class="radar-empty-state" hidden>没有找到匹配论文。试试其他关键词，或清除筛选。</p>
 
-### Experimental Demonstration of Abnormal Noise Localization in a Multi-Span Optical Fiber Link Using Inverse Scattering Transform {#paper-doi-10-1109-jlt-2026-3759435 .radar-search-heading}
-
-<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-doi-10-1109-jlt-2026-3759435" data-radar-month="2026-12" data-radar-date="" data-radar-added-on="2026-12-07" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="inverse scattering transform nonlinear Fourier transform optical fiber noise localization">
-<div class="radar-row-summary radar-row-bibliography">      <span class="radar-row-heading"><a class="radar-paper-title" href="https://doi.org/10.1109/jlt.2026.3759435" target="_blank" rel="noopener noreferrer">Experimental Demonstration of Abnormal Noise Localization in a Multi-Span Optical Fiber Link Using Inverse Scattering Transform</a><a class="radar-permalink" href="#paper-doi-10-1109-jlt-2026-3759435" aria-label="此论文固定链接" title="此论文固定链接">#</a></span>
-      <span class="radar-row-meta"><span class="radar-row-authors" title="Hideaki Shimpo, Takumi Motomura, Kaito Geshi, Akihiro Maruta, Ken Mishina">Hideaki Shimpo, Takumi Motomura, Kaito Geshi, Akihiro Maruta, Ken Mishina</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1109/jlt.2026.3759435">Journal of Lightwave Technology 1-12 (2026)</a></span></span>
-</div>
-</article>
-
 ### Solitonic travelling waves for the Gross-Pitaevskii equation in a strip {#paper-arxiv-2612-07776 .radar-search-heading}
 
 <article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-arxiv-2612-07776" data-radar-month="2026-12" data-radar-date="2026-12-07" data-radar-directions="[&quot;waves&quot;]" data-radar-search="math.AP Gross–Pitaevskii equation dark solitons strip geometry bifurcation">
@@ -504,6 +496,14 @@ hide:
     <p class="radar-reading-method"><span class="radar-reading-label">方法与范围：</span>闭式结果结合椭圆乘积的模变换，并与自旋链上的四阶微扰计算独立对照。</p>
     </div>
   </details>
+</article>
+
+### Experimental Demonstration of Abnormal Noise Localization in a Multi-Span Optical Fiber Link Using Inverse Scattering Transform {#paper-doi-10-1109-jlt-2026-3759435 .radar-search-heading}
+
+<article class="radar-paper-card radar-paper-card--native" data-radar-native="true" data-radar-anchor="paper-doi-10-1109-jlt-2026-3759435" data-radar-month="2026-12" data-radar-date="2026-12-02" data-radar-directions="[&quot;spectral&quot;, &quot;waves&quot;]" data-radar-search="inverse scattering transform nonlinear Fourier transform optical fiber noise localization">
+<div class="radar-row-summary radar-row-bibliography">      <span class="radar-row-heading"><a class="radar-paper-title" href="https://doi.org/10.1109/jlt.2026.3759435" target="_blank" rel="noopener noreferrer">Experimental Demonstration of Abnormal Noise Localization in a Multi-Span Optical Fiber Link Using Inverse Scattering Transform</a><a class="radar-permalink" href="#paper-doi-10-1109-jlt-2026-3759435" aria-label="此论文固定链接" title="此论文固定链接">#</a></span>
+      <span class="radar-row-meta"><span class="radar-row-authors" title="Hideaki Shimpo, Takumi Motomura, Kaito Geshi, Akihiro Maruta, Ken Mishina">Hideaki Shimpo, Takumi Motomura, Kaito Geshi, Akihiro Maruta, Ken Mishina</span> <span class="radar-row-sources"><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1109/jlt.2026.3759435">Journal of Lightwave Technology 1-12 (2026)</a></span><time datetime="2026-12-02" title="正式发表 · 2026-12-02" aria-label="正式发表 · 2026-12-02">2026-12-02</time></span>
+</div>
 </article>
 
 ### Dynamics of entanglement entropy after a global quantum quench in integrable field theories {#paper-arxiv-2612-02423 .radar-search-heading}

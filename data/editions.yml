@@ -7265,9 +7265,8 @@ frontier:
       method_scope: 长波可由同一行列式恢复。论文给出单孤子谱参数与速度、宽度、分量强度的关系。
   - paper_id: doi:10.1109/jlt.2026.3759435
     signal_type: journal-publication
-    signal_date: null
-    event_source: https://api.crossref.org/works/10.1109/jlt.2026.3759435
+    signal_date: '2026-12-02'
+    event_source: https://ieeexplore.ieee.org/document/11821317/
     directions:
     - spectral
     - waves
-    added_on: '2026-12-07'

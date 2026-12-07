@@ -17630,3 +17630,11 @@
   year: 2026
   metadata_checked_at: '2026-12-07'
   pages: 1-12
+  published: '2026-12-02'
+  first_online_evidence:
+    url: https://ieeexplore.ieee.org/document/11821317/
+    statement: 'Date of Publication: 02 December 2026 (Early Access)'
+    date: '2026-12-02'
+    unassigned:
+    - volume
+    - issue

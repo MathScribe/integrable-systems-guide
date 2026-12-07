@@ -74,7 +74,7 @@ sources:
     last_attempt_status: failed
   publisher_verification:
     kind: candidate-verification
-    checked_at: '2026-12-07T03:42:27Z'
+    checked_at: '2026-12-07T04:39:22Z'
     last_status: candidate-only
-    coverage_note: Verified candidate bibliography against publisher pages and Crossref deposits. The JPSJ article history confirms December 4 for the coupled
-      Yajima–Oikawa paper. First online date and issue assignment remain unverified for the fiber-noise localization record.
+    coverage_note: Verified all eight changed journal citations against publisher pages or Crossref deposits. JPSJ confirms December 4 for the coupled
+      Yajima–Oikawa paper. IEEE Xplore confirms December 2 for the Early Access fiber-noise localization paper, with volume and issue unassigned.
