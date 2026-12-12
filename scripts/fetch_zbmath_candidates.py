@@ -87,14 +87,12 @@ def request_json(
 
 def build_search_string(start: datetime, end: datetime, codes: list[str], *, future_years: int = 0) -> str:
     if not isinstance(future_years, int) or not 0 <= future_years <= 1:
-        raise ValueError("future_years must be0 or1")
-    last_year = end.year + future_years
-    if start.year == last_year:
-        year_clause = str(last_year)
-    else:
-        year_clause = f"{start.year} - {last_year}"
-    code_clause = " | ".join(str(code) for code in codes)
-    return f"dt:j & py:{year_clause} & cc:({code_clause})"
+        raise ValueError("future_years must be 0 or 1")
+    # The spaced range py:2026 - 2027 returned HTTP 404. Qualify each alternative.
+    years = range(start.year, end.year + future_years + 1)
+    year_clause = " | ".join(f"py:{year}" for year in years)
+    code_clause = " | ".join(f"cc:{code}" for code in codes)
+    return f"dt:j & ({year_clause}) & ({code_clause})"
 
 
 def build_url(query: str, *, page: int, rows: int) -> str:
@@ -201,6 +199,7 @@ def fetch_manifest(
     query = build_search_string(start, end, codes, future_years=future_years)
     candidates: dict[str, dict[str, Any]] = {}
     raw_items = 0
+    seen_ids: set[str] = set()
     pages_fetched = 0
     total_results: int | None = None
     status = "complete"
@@ -221,12 +220,16 @@ def fetch_manifest(
                 raise RuntimeError("zbMATH reported an unsuccessful query")
             if not isinstance(items, list):
                 raise RuntimeError("zbMATH returned no result list")
-            total_results = int(api_status.get("nr_total_results", len(items)))
+            reported = int(api_status["nr_total_results"])
+            if total_results is not None and reported != total_results:
+                raise RuntimeError("zbMATH result count changed during pagination")
+            total_results = reported
             pages_fetched += 1
             raw_items += len(items)
             for item in items:
-                if not isinstance(item, dict) or not isinstance(item.get("datestamp"), str):
-                    continue
+                if not isinstance(item, dict) or item.get("id") is None or not isinstance(item.get("datestamp"), str):
+                    raise ValueError("zbMATH record lacks an ID or datestamp")
+                seen_ids.add(str(item["id"]))
                 datestamp = parse_utc_timestamp(str(item["datestamp"]), "item.datestamp")
                 if not (start <= datestamp <= end):
                     continue
@@ -237,12 +240,9 @@ def fetch_manifest(
                 progress(f"zbMATH page {page + 1}: {len(items)} records")
             if raw_items >= total_results or len(items) < rows:
                 break
-        if total_results is not None and raw_items < total_results:
+        if total_results is not None and len(seen_ids) != total_results:
             status = "partial"
-            error = (
-                f"bounded query stopped after {raw_items} of {total_results} records; "
-                "increase zbmath.max_pages only after reviewing query scope"
-            )
+            error = f"bounded query retrieved {len(seen_ids)} distinct IDs in {raw_items} rows, expected {total_results}"
     except Exception as exc:
         status = "partial"
         error = f"{type(exc).__name__}: {exc}"
@@ -261,7 +261,8 @@ def fetch_manifest(
             "total_results": total_results,
             "pages_fetched": pages_fetched,
             "raw_items": raw_items,
-            "result_set_exhausted": total_results is not None and raw_items >= total_results,
+            "distinct_items": len(seen_ids),
+            "result_set_exhausted": status == "complete" and len(seen_ids) == total_results,
         },
         "error": error,
         "candidate_count": len(candidates),

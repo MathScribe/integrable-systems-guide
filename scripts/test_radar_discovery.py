@@ -9,6 +9,7 @@ import json
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 import yaml
 
@@ -43,7 +44,12 @@ def test_source_precision_and_backstops() -> None:
     assert result["date_basis"] == "created" and result["coverage"] == "ranked-title-registration-backstop"
     assert result["candidates"][0]["published_online"] == "2026-07-27"
     now=datetime(2026,9,27,tzinfo=timezone.utc)
-    assert "py:2026 - 2027" in zbmath.build_search_string(now,now,["37K10"],future_years=1)
+    query = zbmath.build_search_string(now, now, ["37K10", "37K15"], future_years=1)
+    assert query == "dt:j & (py:2026 | py:2027) & (cc:37K10 | cc:37K15)"
+    assert parse_qs(urlsplit(zbmath.build_url(query, page=0, rows=100)).query)["search_string"] == [query]
+    assert zbmath.build_search_string(now, now, ["37K10"]) == "dt:j & (py:2026) & (cc:37K10)"
+    assert "(py:2025 | py:2026 | py:2027)" in zbmath.build_search_string(
+        now.replace(year=2025), now, ["37K10"], future_years=1)
 
 
 def test_catchup_dates_types_and_failure() -> None:
@@ -325,6 +331,7 @@ def test_zbmath_bounded_msc_pagination_and_datestamp_filter() -> None:
     )
     assert manifest["status"] == "complete"
     assert manifest["query"]["result_set_exhausted"] is True
+    assert manifest["query"]["distinct_items"] == 3
     assert manifest["candidate_count"] == 2
     assert [item["zbmath_id"] for item in manifest["candidates"]] == ["1", "3"]
     assert len(fake.urls) == 2
@@ -360,6 +367,20 @@ def test_zbmath_bounded_msc_pagination_and_datestamp_filter() -> None:
     )
     assert truncated["status"] == "partial"
     assert truncated["query"]["result_set_exhausted"] is False
+
+    # Receiving the same page twice must not advance a watermark.
+    repeated_page = {
+        "status": {"execution_bool": True, "nr_total_results": 2},
+        "result": [zbmath_item(1, "Repeat", "2026-07-20T00:00:00Z")],
+    }
+    duplicate = zbmath.fetch_manifest(
+        {"zbmath": {"rows_per_page": 1, "max_pages": 2, "msc_codes": ["37K10"]}},
+        start_value="2026-07-01T00:00:00Z", end_value="2026-07-29T00:00:00Z",
+        urlopen=FakeUrlOpen([repeated_page, repeated_page]), sleep=lambda _: None,
+    )
+    assert duplicate["status"] == "partial" and duplicate["candidate_count"] == 1
+    assert duplicate["query"]["raw_items"] == 2 and duplicate["query"]["distinct_items"] == 1
+    assert not duplicate["query"]["result_set_exhausted"]
 
 
 def test_frozen_editorial_calibration_set() -> None:
