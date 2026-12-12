@@ -43,14 +43,16 @@
 .group-papers button:disabled { opacity: 0.35; cursor: default; }
 .group-papers button:hover:not(:disabled), .group-papers button:focus-visible,
 .group-papers input:focus-visible, .group-papers select:focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 2px; }
-.group-papers-toolbar { min-height: 1.3rem; font-size: 0.6rem; color: var(--md-default-fg-color--light); }
+.group-papers-toolbar { min-height: 1.6rem; font-size: 0.67rem; color: #536d71; }
+.group-papers-toolbar button { white-space: nowrap; min-height: 1.8rem; }
+.group-paper-body { min-width: 0; overflow-wrap: anywhere; }
 .group-paper { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); gap: 0.65rem; padding: 0.85rem 0; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
-.group-paper-year { font-size: 0.63rem; padding-top: 0.12rem; color: var(--md-default-fg-color--light); font-variant-numeric: tabular-nums; }
+.group-paper-year { font-size: 0.68rem; padding-top: 0.12rem; color: #536d71; font-variant-numeric: tabular-nums; }
 .md-typeset .group-paper-title { font-size: 0.77rem; line-height: 1.5; font-weight: 550; margin: 0; }
 .md-typeset .group-paper-title a { color: var(--md-default-fg-color); }
 .md-typeset .group-paper-title a:hover { color: var(--md-accent-fg-color); }
-.md-typeset .group-paper-authors { font-size: 0.62rem; color: var(--md-default-fg-color--light); margin: 0.28rem 0 0; line-height: 1.5; }
-.md-typeset .group-paper-journal { font-size: 0.6rem; margin: 0.2rem 0 0; color: var(--md-default-fg-color--light); line-height: 1.5; }
+.md-typeset .group-paper-authors { font-size: 0.69rem; color: #51686d; margin: 0.28rem 0 0; line-height: 1.5; }
+.md-typeset .group-paper-journal { font-size: 0.67rem; color: #51686d; margin: 0.2rem 0 0; line-height: 1.5; }
 .group-papers-footer { padding-top: 0.75rem; font-size: 0.56rem; color: var(--md-default-fg-color--light); }
 .group-pagination { gap: 0.55rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .md-typeset .group-papers-empty { padding: 2rem 0; font-size: 0.7rem; color: var(--md-default-fg-color--light); text-align: center; }
@@ -61,6 +63,7 @@
   .md-typeset .group-papers-header h2 { font-size: 0.88rem; }
   .group-papers-controls { flex-wrap: wrap; }
   .group-search-label { flex-basis: 100%; }
+  .group-papers input { font-size: 16px; }
   .group-paper { grid-template-columns: 2rem minmax(0, 1fr); gap: 0.35rem; }
   .group-papers-footer { flex-wrap: wrap; }
 }

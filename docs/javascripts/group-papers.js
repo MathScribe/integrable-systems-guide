@@ -1,6 +1,8 @@
 (() => {
   const PAGE_SIZE = 5;
   const CACHE_AGE = 15 * 60 * 1000;
+  const { fold, compileQuery } = typeof module !== "undefined" && module.exports
+    ? require("./paper-search.js") : window.paperSearch;
   const TOPICS = /integrab|soliton|schr[oö]|darboux|riemann|rogue|breather|korteweg|painlev|hirota|fokas|lenells|sasa.satsuma|kaup|newell|landau.lifshitz|short.pulse|boussinesq|sine.gordon|maxwell.bloch|akns|nonlinear wave|dispersive/i;
   const normalizeName = (value) => String(value || "").toLowerCase().replace(/[^a-z]/g, "");
   const orcidId = (value) => String(value || "").replace(/^https?:\/\/orcid.org\//, "").replace(/\/$/, "");
@@ -50,14 +52,37 @@
   }
 
   function filterWorks(papers, query, year) {
-    const words = query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
-    return papers.filter((paper) => (!year || paper.year === year) && words.every((word) => (
-      [paper.title, paper.journal, ...paper.authors].join(" ").toLocaleLowerCase().includes(word)
-    )));
+    const match = compileQuery(query);
+    return papers.filter((paper) => (!year || paper.year === year) && match({
+      search: fold([paper.title, paper.journal, ...paper.authors].join(" ")),
+      identifiers: [paper.doi],
+    }));
+  }
+
+  function validSnapshot(snapshot, orcid) {
+    return snapshot?.orcid === orcid && Number.isFinite(snapshot.time) &&
+      Array.isArray(snapshot.papers) && snapshot.papers.length > 0 &&
+      snapshot.papers.every((p) => p && typeof p.title === "string" && p.title &&
+        Array.isArray(p.authors) && /^10\.\d{4,9}\/\S+$/i.test(p.doi));
+  }
+
+  function freshest(snapshots, orcid) {
+    return snapshots.filter((s) => validSnapshot(s, orcid)).sort((a, b) => b.time - a.time)[0];
+  }
+
+  function resolveWorks(responses, name, orcid, saved) {
+    const results = responses.filter((r) => r.status === "fulfilled" && r.value.length);
+    const live = mergeWorks(results.map((r) => r.value), name, orcid);
+    if (!live.length) return { papers: saved?.papers || [], state: "offline" };
+    if (results.length === 2) return { papers: live, state: "live" };
+    // Never replace the last complete cache with a partial result.
+    const merged = new Map([...(saved?.papers || []), ...live].map((p) => [p.doi, p]));
+    const papers = [...merged.values()].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+    return { papers, state: "partial" };
   }
 
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { belongsToAuthor, normalizeWork, mergeWorks, filterWorks };
+    module.exports = { belongsToAuthor, normalizeWork, mergeWorks, filterWorks, validSnapshot, freshest, resolveWorks };
   }
   if (typeof document === "undefined") return;
 
@@ -93,10 +118,21 @@
     const next = root.querySelector("[data-paper-next]");
     const pageLabel = root.querySelector("[data-paper-page]");
     const retry = root.querySelector("[data-paper-retry]");
-    const cacheKey = `group-papers-v2:${orcid}`;
-    let papers = [];
+    const cacheKey = `group-papers-v3:${orcid}`;
+    let cached;
+    try { cached = JSON.parse(localStorage.getItem(cacheKey)); } catch (_) { /* Optional. */ }
+    const snapshot = JSON.parse(root.querySelector("#group-snapshot")?.textContent || "null");
+    let saved = freshest([cached, snapshot], orcid);
+    let papers = saved?.papers || [];
     let page = 0;
-    let partial = false;
+    let state = "loading";
+    function note() {
+      const date = saved && new Date(saved.time).toLocaleDateString("sv-SE", { timeZone: "Asia/Shanghai" });
+      if (state === "loading") return date ? `书目快照 ${date} · 正在更新` : "正在查询论文…";
+      if (state === "offline") return date ? `Crossref 暂不可用 · 书目快照 ${date}` : "暂时无法连接论文来源";
+      if (state === "partial") return date ? `部分更新 · 已合并 ${date} 书目快照` : "部分结果暂未加载";
+      return state === "cached" ? "来自近期缓存" : "已从 Crossref 更新";
+    }
 
     function element(tag, className, text) {
       const node = document.createElement(tag);
@@ -109,7 +145,7 @@
       const filtered = filterWorks(papers, input.value, year.value);
       const pages = Math.ceil(filtered.length / PAGE_SIZE);
       page = Math.min(page, Math.max(0, pages - 1));
-      status.textContent = `${filtered.length} 篇匹配论文${partial ? " · 部分结果暂未加载" : ""}`;
+      status.textContent = papers.length ? `${filtered.length} 篇 · ${note()}` : note();
       results.replaceChildren();
       filtered.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE).forEach((paper) => {
         const article = element("article", "group-paper");
@@ -126,11 +162,13 @@
         article.append(date, body);
         results.append(article);
       });
-      if (!filtered.length) results.append(element("p", "group-papers-empty", "没有找到匹配论文，试试其他关键词或年份。"));
+      if (papers.length && !filtered.length) results.append(element("p", "group-papers-empty", "没有找到匹配论文，试试其他关键词或年份。"));
+      if (!papers.length && state === "offline") results.append(element("p", "group-papers-empty", "请稍后重试，或使用下方的 Crossref 链接查询。"));
       pageLabel.textContent = pages ? `${page + 1} / ${pages}` : "0 / 0";
       previous.disabled = page === 0;
       next.disabled = page + 1 >= pages;
-      retry.hidden = !partial;
+      retry.hidden = state !== "offline" && state !== "partial";
+      input.disabled = year.disabled = !papers.length;
     }
 
     function populateYears() {
@@ -141,47 +179,34 @@
     }
 
     async function load(force = false) {
-      status.textContent = "正在查询论文…";
-      results.setAttribute("aria-busy", "true");
-      input.disabled = true;
-      year.disabled = true;
-      retry.hidden = true;
-      previous.disabled = true;
-      next.disabled = true;
-      try {
-        let cached;
-        if (!force) {
-          try { cached = JSON.parse(sessionStorage.getItem(cacheKey)); } catch (_) { /* storage is optional */ }
-        }
-        if (cached && Date.now() - cached.time < CACHE_AGE && Array.isArray(cached.papers)) {
-          papers = cached.papers;
-          partial = false;
-        } else {
-          const responses = await Promise.allSettled([
-            requestWorks({ filter: `orcid:https://orcid.org/${orcid},type:journal-article`, rows: "200" }),
-            requestWorks({ "query.author": name, filter: "type:journal-article", rows: "200" }),
-          ]);
-          const successful = responses.filter((response) => response.status === "fulfilled");
-          if (!successful.length) throw new Error("Sources unavailable");
-          partial = successful.length !== responses.length;
-          papers = mergeWorks(successful.map((response) => response.value), name, orcid);
-          if (!partial) {
-            try { sessionStorage.setItem(cacheKey, JSON.stringify({ time: Date.now(), papers })); } catch (_) { /* storage is optional */ }
-          }
-        }
+      if (!force && saved && saved === cached && Date.now() - saved.time < CACHE_AGE) {
+        state = "cached";
+        results.setAttribute("aria-busy", "false");
         populateYears();
-        page = 0;
         render();
+        return;
+      }
+      state = "loading";
+      results.setAttribute("aria-busy", String(!papers.length));
+      populateYears();
+      render();
+      try {
+        const responses = await Promise.allSettled([
+          requestWorks({ filter: `orcid:https://orcid.org/${orcid},type:journal-article`, rows: "200" }),
+          requestWorks({ "query.author": name, filter: "type:journal-article", rows: "200" }),
+        ]);
+        ({ papers, state } = resolveWorks(responses, name, orcid, saved));
+        if (state === "live") {
+          saved = { orcid, papers, time: Date.now() };
+          try { localStorage.setItem(cacheKey, JSON.stringify(saved)); } catch (_) { /* Optional. */ }
+        }
       } catch (_) {
-        papers = [];
-        status.textContent = "暂时无法连接论文来源";
-        results.replaceChildren(element("p", "group-papers-empty", "请稍后重试，或使用下方的 Crossref 链接查询。"));
-        pageLabel.textContent = "";
-        retry.hidden = false;
+        state = "offline";
+        papers = saved?.papers || [];
       } finally {
         results.setAttribute("aria-busy", "false");
-        input.disabled = !papers.length;
-        year.disabled = !papers.length;
+        populateYears();
+        render();
       }
     }
 

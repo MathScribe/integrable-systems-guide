@@ -1,0 +1,1036 @@
+{
+  "orcid": "0000-0002-3051-4366",
+  "time": 1797083439669,
+  "papers": [
+    {
+      "doi": "10.1016/j.jde.2026.114789",
+      "title": "Global well-posedness and inverse scattering transform for the two-component derivative nonlinear Schrödinger equation",
+      "authors": [
+        "Zixuan Deng",
+        "Yubin Huang",
+        "Liming Ling"
+      ],
+      "journal": "Journal of Differential Equations",
+      "year": "2027",
+      "date": "2027-01",
+      "volume": "487",
+      "locator": "114789"
+    },
+    {
+      "doi": "10.1016/j.jde.2026.114803",
+      "title": "Orbital stability of vector multi-solitons in coupled NLS and modified KdV equations",
+      "authors": [
+        "Liming Ling",
+        "Huajie Su"
+      ],
+      "journal": "Journal of Differential Equations",
+      "year": "2027",
+      "date": "2027-01",
+      "volume": "486",
+      "locator": "114803"
+    },
+    {
+      "doi": "10.1016/j.chaos.2026.118244",
+      "title": "Robustness of vector rogue waves induced by plane wave perturbation",
+      "authors": [
+        "Yan-Hong Qin",
+        "Liming Ling"
+      ],
+      "journal": "Chaos, Solitons & Fractals",
+      "year": "2026",
+      "date": "2026-07",
+      "volume": "208",
+      "locator": "118244"
+    },
+    {
+      "doi": "10.1016/j.aim.2026.110961",
+      "title": "Orbital stability of breathers for coupled nonlinear Schrödinger equations",
+      "authors": [
+        "Liming Ling",
+        "Dmitry E. Pelinovsky",
+        "Huajie Su"
+      ],
+      "journal": "Advances in Mathematics",
+      "year": "2026",
+      "date": "2026-06",
+      "volume": "495",
+      "locator": "110961"
+    },
+    {
+      "doi": "10.1016/j.physd.2026.135138",
+      "title": "Long-time asymptotics of the coupled nonlinear Schrödinger equation in a weighted Sobolev space",
+      "authors": [
+        "Yubin Huang",
+        "Liming Ling",
+        "Xiaoen Zhang"
+      ],
+      "journal": "Physica D: Nonlinear Phenomena",
+      "year": "2026",
+      "date": "2026-05",
+      "volume": "489",
+      "locator": "135138"
+    },
+    {
+      "doi": "10.1111/sapm.70176",
+      "title": "On the N ‐Elliptic Localized Wave Solutions to the Derivative Nonlinear Schrödinger Equation and Their Asymptotic Analysis",
+      "authors": [
+        "Liming Ling",
+        "Wang Tang"
+      ],
+      "journal": "Studies in Applied Mathematics",
+      "year": "2026",
+      "date": "2026-01",
+      "volume": "156",
+      "locator": "e70176"
+    },
+    {
+      "doi": "10.1007/s00332-025-10213-z",
+      "title": "On the Large-Order Asymptotics of Kuznetsov–Ma Breathers",
+      "authors": [
+        "Xiaoen Zhang",
+        "Liming Ling"
+      ],
+      "journal": "Journal of Nonlinear Science",
+      "year": "2025",
+      "date": "2025-12",
+      "volume": "35",
+      "locator": "116"
+    },
+    {
+      "doi": "10.1016/j.physd.2025.134890",
+      "title": "A modified Korteweg–de Vries equation soliton gas on a nonzero background",
+      "authors": [
+        "Xiaoen Zhang",
+        "Liming Ling"
+      ],
+      "journal": "Physica D: Nonlinear Phenomena",
+      "year": "2025",
+      "date": "2025-11",
+      "volume": "482",
+      "locator": "134890"
+    },
+    {
+      "doi": "10.1007/s10473-025-0607-7",
+      "title": "Vector rogue wave patterns of the multi-component nonlinear Schrödinger equation and generalized mixed Adler-Moser polynomials",
+      "authors": [
+        "Huian Lin",
+        "Liming Ling"
+      ],
+      "journal": "Acta Mathematica Scientia",
+      "year": "2025",
+      "date": "2025-11",
+      "volume": "45",
+      "locator": "2478-2509"
+    },
+    {
+      "doi": "10.1111/sapm.12782",
+      "title": "Rogue wave patterns associated with Adler–Moser polynomials featuring multiple roots in the nonlinear Schrödinger equation",
+      "authors": [
+        "Huian Lin",
+        "Liming Ling"
+      ],
+      "journal": "Studies in Applied Mathematics",
+      "year": "2025",
+      "date": "2025-01",
+      "volume": "154",
+      "locator": "e12782"
+    },
+    {
+      "doi": "10.1016/j.camwa.2024.06.012",
+      "title": "A failure-informed multi-stage training algorithm for three-component nonlinear Schrödinger equation",
+      "authors": [
+        "Yawen Wu",
+        "Liming Ling",
+        "Yubin Huang"
+      ],
+      "journal": "Computers & Mathematics with Applications",
+      "year": "2024",
+      "date": "2024-09",
+      "volume": "169",
+      "locator": "132-141"
+    },
+    {
+      "doi": "10.1103/physreve.109.064209",
+      "title": "Elliptic-rogue waves and modulational instability in nonlinear soliton equations",
+      "authors": [
+        "Liming Ling",
+        "Xuan Sun"
+      ],
+      "journal": "Physical Review E",
+      "year": "2024",
+      "date": "2024-06-17",
+      "volume": "109",
+      "locator": "064209"
+    },
+    {
+      "doi": "10.1016/j.physd.2024.134111",
+      "title": "Rogue waves and their patterns for the coupled Fokas–Lenells equations",
+      "authors": [
+        "Liming Ling",
+        "Huajie Su"
+      ],
+      "journal": "Physica D: Nonlinear Phenomena",
+      "year": "2024",
+      "date": "2024-05",
+      "volume": "461",
+      "locator": "134111"
+    },
+    {
+      "doi": "10.1007/s11071-024-09453-7",
+      "title": "The determinant representation of Ward soliton solutions and its dynamical behaviors",
+      "authors": [
+        "Liming Ling",
+        "Honghao Yang"
+      ],
+      "journal": "Nonlinear Dynamics",
+      "year": "2024",
+      "date": "2024-05",
+      "volume": "112",
+      "locator": "7417-7432"
+    },
+    {
+      "doi": "10.1111/sapm.12672",
+      "title": "The Riemann–Hilbert approach for the integrable fractional Fokas–Lenells equation",
+      "authors": [
+        "Ling An",
+        "Liming Ling"
+      ],
+      "journal": "Studies in Applied Mathematics",
+      "year": "2024",
+      "date": "2024-05",
+      "volume": "152",
+      "locator": "1177-1207"
+    },
+    {
+      "doi": "10.1063/5.0163821",
+      "title": "Large-time lump patterns of Kadomtsev-Petviashvili I equation in a plasma analyzed via vector one-constraint method",
+      "authors": [
+        "Huian Lin",
+        "Liming Ling"
+      ],
+      "journal": "Journal of Mathematical Physics",
+      "year": "2024",
+      "date": "2024-04-01",
+      "volume": "65",
+      "locator": "043505"
+    },
+    {
+      "doi": "10.1063/5.0192741",
+      "title": "Rogue wave pattern of multi-component derivative nonlinear Schrödinger equations",
+      "authors": [
+        "Huian Lin",
+        "Liming Ling"
+      ],
+      "journal": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+      "year": "2024",
+      "date": "2024-04-01",
+      "volume": "34",
+      "locator": "043126"
+    },
+    {
+      "doi": "10.1016/j.physd.2023.133888",
+      "title": "Inverse scattering transform for the integrable fractional derivative nonlinear Schrödinger equation",
+      "authors": [
+        "Ling An",
+        "Liming Ling",
+        "Xiaoen Zhang"
+      ],
+      "journal": "Physica D: Nonlinear Phenomena",
+      "year": "2024",
+      "date": "2024-02",
+      "volume": "458",
+      "locator": "133888"
+    },
+    {
+      "doi": "10.1016/j.aml.2023.108866",
+      "title": "Multi-elliptic-dark soliton solutions of the defocusing nonlinear Schrödinger equation",
+      "authors": [
+        "Liming Ling",
+        "Xuan Sun"
+      ],
+      "journal": "Applied Mathematics Letters",
+      "year": "2024",
+      "date": "2024-02",
+      "volume": "148",
+      "locator": "108866"
+    },
+    {
+      "doi": "10.1016/j.physd.2023.133981",
+      "title": "Large and infinite-order solitons of the coupled nonlinear Schrödinger equation",
+      "authors": [
+        "Liming Ling",
+        "Xiaoen Zhang"
+      ],
+      "journal": "Physica D: Nonlinear Phenomena",
+      "year": "2024",
+      "date": "2024-01",
+      "volume": "457",
+      "locator": "133981"
+    },
+    {
+      "doi": "10.1088/1572-9494/acf84a",
+      "title": "Asymptotic analysis of multi-valley dark soliton solutions in defocusing coupled Hirota equations",
+      "authors": [
+        "Ziwei Jiang",
+        "Liming Ling"
+      ],
+      "journal": "Communications in Theoretical Physics",
+      "year": "2023",
+      "date": "2023-11-01",
+      "volume": "75",
+      "locator": "115005"
+    },
+    {
+      "doi": "10.1103/physreva.108.023519",
+      "title": "Optical rogue-wave patterns in coupled defocusing systems",
+      "authors": [
+        "Yan-Hong Qin",
+        "Liming Ling",
+        "Li-Chen Zhao"
+      ],
+      "journal": "Physical Review A",
+      "year": "2023",
+      "date": "2023-08-21",
+      "volume": "108",
+      "locator": "023519"
+    },
+    {
+      "doi": "10.1088/1751-8121/acbb45",
+      "title": "Inverse scattering transforms for the nonlocal Hirota–Maxwell–Bloch system",
+      "authors": [
+        "Ling An",
+        "Yiren Chen",
+        "Liming Ling"
+      ],
+      "journal": "Journal of Physics A: Mathematical and Theoretical",
+      "year": "2023",
+      "date": "2023-03-17",
+      "volume": "56",
+      "locator": "115201"
+    },
+    {
+      "doi": "10.1016/j.physleta.2023.128629",
+      "title": "Nondegenerate solitons in the integrable fractional coupled Hirota equation",
+      "authors": [
+        "Ling An",
+        "Liming Ling",
+        "Xiaoen Zhang"
+      ],
+      "journal": "Physics Letters A",
+      "year": "2023",
+      "date": "2023-02",
+      "volume": "460",
+      "locator": "128629"
+    },
+    {
+      "doi": "10.1016/j.physd.2022.133597",
+      "title": "On the elliptic-localized solutions of the sine–Gordon equation",
+      "authors": [
+        "Liming Ling",
+        "Xuan Sun"
+      ],
+      "journal": "Physica D: Nonlinear Phenomena",
+      "year": "2023",
+      "date": "2023-02",
+      "volume": "444",
+      "locator": "133597"
+    },
+    {
+      "doi": "10.1111/sapm.12536",
+      "title": "The multi elliptic‐localized solutions and their asymptotic behaviors for the mKdV equation",
+      "authors": [
+        "Liming Ling",
+        "Xuan Sun"
+      ],
+      "journal": "Studies in Applied Mathematics",
+      "year": "2023",
+      "date": "2023-01",
+      "volume": "150",
+      "locator": "135-183"
+    },
+    {
+      "doi": "10.1016/j.physd.2022.133332",
+      "title": "Darboux transformation and solitonic solution to the coupled complex short pulse equation",
+      "authors": [
+        "Bao-Feng Feng",
+        "Liming Ling"
+      ],
+      "journal": "Physica D: Nonlinear Phenomena",
+      "year": "2022",
+      "date": "2022-09",
+      "volume": "437",
+      "locator": "133332"
+    },
+    {
+      "doi": "10.1103/physreve.106.024213",
+      "title": "Phase characters of optical dark solitons with third-order dispersion and delayed nonlinear response",
+      "authors": [
+        "Yan-Hong Qin",
+        "Xiaoman Zhang",
+        "Liming Ling",
+        "Li-Chen Zhao"
+      ],
+      "journal": "Physical Review E",
+      "year": "2022",
+      "date": "2022-08-25",
+      "volume": "106",
+      "locator": "024213"
+    },
+    {
+      "doi": "10.1016/j.padiff.2022.100342",
+      "title": "The stability of bright–dark solitons in defocusing coupled nonlinear Schrödinger equation",
+      "authors": [
+        "Liming Ling",
+        "Xuan Sun"
+      ],
+      "journal": "Partial Differential Equations in Applied Mathematics",
+      "year": "2022",
+      "date": "2022-06",
+      "volume": "5",
+      "locator": "100342"
+    },
+    {
+      "doi": "10.1103/physreve.105.054202",
+      "title": "Measuring the rogue wave pattern triggered from Gaussian perturbations by deep learning",
+      "authors": [
+        "Liwen Zou",
+        "XinHang Luo",
+        "Delu Zeng",
+        "Liming Ling",
+        "Li-Chen Zhao"
+      ],
+      "journal": "Physical Review E",
+      "year": "2022",
+      "date": "2022-05-02",
+      "volume": "105",
+      "locator": "054202"
+    },
+    {
+      "doi": "10.1016/j.physleta.2021.127739",
+      "title": "Data-driven vector soliton solutions of coupled nonlinear Schrödinger equation using a deep learning algorithm",
+      "authors": [
+        "Yifan Mo",
+        "Liming Ling",
+        "Delu Zeng"
+      ],
+      "journal": "Physics Letters A",
+      "year": "2022",
+      "date": "2022-01",
+      "volume": "421",
+      "locator": "127739"
+    },
+    {
+      "doi": "10.1016/j.physd.2021.132982",
+      "title": "Asymptotic analysis of high-order solitons for the Hirota equation",
+      "authors": [
+        "Xiaoen Zhang",
+        "Liming Ling"
+      ],
+      "journal": "Physica D: Nonlinear Phenomena",
+      "year": "2021",
+      "date": "2021-11",
+      "volume": "426",
+      "locator": "132982"
+    },
+    {
+      "doi": "10.1088/1572-9494/ac08fb",
+      "title": "Bounded multi-soliton solutions and their asymptotic analysis for the reversal-time nonlocal nonlinear Schrödinger equation",
+      "authors": [
+        "Wei-Jing Tang",
+        "Zhang-nan Hu",
+        "Liming Ling"
+      ],
+      "journal": "Communications in Theoretical Physics",
+      "year": "2021",
+      "date": "2021-10-01",
+      "volume": "73",
+      "locator": "105001"
+    },
+    {
+      "doi": "10.1016/j.cnsns.2021.105896",
+      "title": "A deep learning improved numerical method for the simulation of rogue waves of nonlinear Schrödinger equation",
+      "authors": [
+        "Rui-Qi Wang",
+        "Liming Ling",
+        "Delu Zeng",
+        "Bao-Feng Feng"
+      ],
+      "journal": "Communications in Nonlinear Science and Numerical Simulation",
+      "year": "2021",
+      "date": "2021-10",
+      "volume": "101",
+      "locator": "105896"
+    },
+    {
+      "doi": "10.1007/s00332-021-09735-z",
+      "title": "Multi-component Nonlinear Schrödinger Equations with Nonzero Boundary Conditions: Higher-Order Vector Peregrine Solitons and Asymptotic Estimates",
+      "authors": [
+        "Guoqiang Zhang",
+        "Liming Ling",
+        "Zhenya Yan"
+      ],
+      "journal": "Journal of Nonlinear Science",
+      "year": "2021",
+      "date": "2021-10",
+      "volume": "31",
+      "locator": "81"
+    },
+    {
+      "doi": "10.1103/physreve.104.014201",
+      "title": "Multivalley dark solitons in multicomponent Bose-Einstein condensates with repulsive interactions",
+      "authors": [
+        "Yan-Hong Qin",
+        "Li-Chen Zhao",
+        "Zeng-Qiang Yang",
+        "Liming Ling"
+      ],
+      "journal": "Physical Review E",
+      "year": "2021",
+      "date": "2021-07-02",
+      "volume": "104",
+      "locator": "014201"
+    },
+    {
+      "doi": "10.1063/5.0048922",
+      "title": "Parity-time-symmetric rational vector rogue waves of the n-component nonlinear Schrödinger equation",
+      "authors": [
+        "Guoqiang Zhang",
+        "Liming Ling",
+        "Zhenya Yan",
+        "Vladimir V. Konotop"
+      ],
+      "journal": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+      "year": "2021",
+      "date": "2021-06-01",
+      "volume": "31",
+      "locator": "063120"
+    },
+    {
+      "doi": "10.3390/sym13030512",
+      "title": "Inverse Scattering and Soliton Solutions of Nonlocal Complex Reverse-Spacetime Modified Korteweg-de Vries Hierarchies",
+      "authors": [
+        "Liming Ling",
+        "Wen-Xiu Ma"
+      ],
+      "journal": "Symmetry",
+      "year": "2021",
+      "date": "2021-03-21",
+      "volume": "13",
+      "locator": "512"
+    },
+    {
+      "doi": "10.1098/rspa.2020.0853",
+      "title": "A focusing and defocusing semi-discrete complex short-pulse equation and its various soliton solutions",
+      "authors": [
+        "Bao-Feng Feng",
+        "Liming Ling",
+        "Zuonong Zhu"
+      ],
+      "journal": "Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+      "year": "2021",
+      "date": "2021-03",
+      "volume": "477",
+      "locator": "20200853"
+    },
+    {
+      "doi": "10.1080/14029251.2013.868265",
+      "title": "Darboux transformation and novel solutions for the long wave-short wave model",
+      "authors": [
+        "Xin Huang",
+        "Boling Guo",
+        "Liming Ling"
+      ],
+      "journal": "Journal of Nonlinear Mathematical Physics",
+      "year": "2021",
+      "date": "2021",
+      "volume": "20",
+      "locator": "514"
+    },
+    {
+      "doi": "10.1016/j.aml.2020.106441",
+      "title": "Fokas–Lenells equation: Three types of Darboux transformation and multi-soliton solutions",
+      "authors": [
+        "Yao Wang",
+        "Zhi-Jin Xiong",
+        "Liming Ling"
+      ],
+      "journal": "Applied Mathematics Letters",
+      "year": "2020",
+      "date": "2020-09",
+      "volume": "107",
+      "locator": "106441"
+    },
+    {
+      "doi": "10.1215/00127094-2019-0066",
+      "title": "Extreme superposition: Rogue waves of infinite order and the Painlevé-III hierarchy",
+      "authors": [
+        "Deniz Bilman",
+        "Liming Ling",
+        "Peter D. Miller"
+      ],
+      "journal": "Duke Mathematical Journal",
+      "year": "2020",
+      "date": "2020-03-15",
+      "volume": "169",
+      "locator": "671-760"
+    },
+    {
+      "doi": "10.1111/sapm.12287",
+      "title": "Multi‐breather and high‐order rogue waves for the nonlinear Schrödinger equation on the elliptic function background",
+      "authors": [
+        "Bao‐Feng Feng",
+        "Liming Ling",
+        "Daisuke A. Takahashi"
+      ],
+      "journal": "Studies in Applied Mathematics",
+      "year": "2020",
+      "date": "2020-01",
+      "volume": "144",
+      "locator": "46-101"
+    },
+    {
+      "doi": "10.1088/1674-1056/ab50fc",
+      "title": "Dark and multi-dark solitons in the three-component nonlinear Schrödinger equations on the general nonzero background*",
+      "authors": [
+        "Zhi-Jin Xiong",
+        "Qing Xu",
+        "Liming Ling"
+      ],
+      "journal": "Chinese Physics B",
+      "year": "2019",
+      "date": "2019-11-01",
+      "volume": "28",
+      "locator": "120201"
+    },
+    {
+      "doi": "10.1103/physreve.100.022212",
+      "title": "Nondegenerate bound-state solitons in multicomponent Bose-Einstein condensates",
+      "authors": [
+        "Yan-Hong Qin",
+        "Li-Chen Zhao",
+        "Liming Ling"
+      ],
+      "journal": "Physical Review E",
+      "year": "2019",
+      "date": "2019-08-15",
+      "volume": "100",
+      "locator": "022212"
+    },
+    {
+      "doi": "10.1016/j.cnsns.2017.11.016",
+      "title": "New classes of solutions in the coupled PT symmetric nonlocal nonlinear Schrödinger equations with four wave mixing",
+      "authors": [
+        "P.S. Vinayagam",
+        "R. Radha",
+        "U. Al Khawaja",
+        "Liming Ling"
+      ],
+      "journal": "Communications in Nonlinear Science and Numerical Simulation",
+      "year": "2018",
+      "date": "2018-06",
+      "volume": "59",
+      "locator": "387-395"
+    },
+    {
+      "doi": "10.1016/j.nonrwa.2017.08.013",
+      "title": "General soliton solutions to a coupled Fokas–Lenells equation",
+      "authors": [
+        "Liming Ling",
+        "Bao-Feng Feng",
+        "Zuonong Zhu"
+      ],
+      "journal": "Nonlinear Analysis: Real World Applications",
+      "year": "2018",
+      "date": "2018-04",
+      "volume": "40",
+      "locator": "185-214"
+    },
+    {
+      "doi": "10.1103/physreve.97.022218",
+      "title": "Mechanism of Kuznetsov-Ma breathers",
+      "authors": [
+        "Li-Chen Zhao",
+        "Liming Ling",
+        "Zhan-Ying Yang"
+      ],
+      "journal": "Physical Review E",
+      "year": "2018",
+      "date": "2018-02-20",
+      "volume": "97",
+      "locator": "022218"
+    },
+    {
+      "doi": "10.1016/j.cnsns.2017.04.011",
+      "title": "Collisional dynamics of solitons in the coupled PT symmetric nonlocal nonlinear Schrödinger equations",
+      "authors": [
+        "P.S. Vinayagam",
+        "R. Radha",
+        "U. Al Khawaja",
+        "Liming Ling"
+      ],
+      "journal": "Communications in Nonlinear Science and Numerical Simulation",
+      "year": "2017",
+      "date": "2017-11",
+      "volume": "52",
+      "locator": "1-10"
+    },
+    {
+      "doi": "10.1103/physreve.96.022211",
+      "title": "Generation mechanisms of fundamental rogue wave spatial-temporal structure",
+      "authors": [
+        "Liming Ling",
+        "Li-Chen Zhao",
+        "Zhan-Ying Yang",
+        "Boling Guo"
+      ],
+      "journal": "Physical Review E",
+      "year": "2017",
+      "date": "2017-08-22",
+      "volume": "96",
+      "locator": "022211"
+    },
+    {
+      "doi": "10.1103/physreve.96.026202",
+      "title": "Reply to “Comment on ‘Defocusing complex short-pulse equation and its multi-dark-soliton solution’ ”",
+      "authors": [
+        "Bao-Feng Feng",
+        "Liming Ling",
+        "Zuonong Zhu"
+      ],
+      "journal": "Physical Review E",
+      "year": "2017",
+      "date": "2017-08-11",
+      "volume": "96",
+      "locator": "026202"
+    },
+    {
+      "doi": "10.1016/j.aml.2016.12.017",
+      "title": "Some novel solutions for the two-coupled nonlinear Schrödinger equations",
+      "authors": [
+        "Rui Xiang",
+        "Liming Ling",
+        "Xing Lü"
+      ],
+      "journal": "Applied Mathematics Letters",
+      "year": "2017",
+      "date": "2017-06",
+      "volume": "68",
+      "locator": "163-170"
+    },
+    {
+      "doi": "10.1007/s11071-017-3424-2",
+      "title": "Tunneling dynamics between atomic bright solitons",
+      "authors": [
+        "Li-Chen Zhao",
+        "Liming Ling",
+        "Zhan-Ying Yang",
+        "Wen-Li Yang"
+      ],
+      "journal": "Nonlinear Dynamics",
+      "year": "2017",
+      "date": "2017-06",
+      "volume": "88",
+      "locator": "2957-2967"
+    },
+    {
+      "doi": "10.1016/j.physd.2016.03.012",
+      "title": "Multi-soliton, multi-breather and higher order rogue wave solutions to the complex short pulse equation",
+      "authors": [
+        "Liming Ling",
+        "Bao-Feng Feng",
+        "Zuonong Zhu"
+      ],
+      "journal": "Physica D: Nonlinear Phenomena",
+      "year": "2016",
+      "date": "2016-07",
+      "volume": "327",
+      "locator": "13-29"
+    },
+    {
+      "doi": "10.1103/physreve.93.052227",
+      "title": "Defocusing complex short-pulse equation and its multi-dark-soliton solution",
+      "authors": [
+        "Bao-Feng Feng",
+        "Liming Ling",
+        "Zuonong Zhu"
+      ],
+      "journal": "Physical Review E",
+      "year": "2016",
+      "date": "2016-05-26",
+      "volume": "93",
+      "locator": "052227"
+    },
+    {
+      "doi": "10.1140/epjp/i2016-16148-9",
+      "title": "Soliton solutions for the nonlocal nonlinear Schrödinger equation",
+      "authors": [
+        "Xin Huang",
+        "Liming Ling"
+      ],
+      "journal": "The European Physical Journal Plus",
+      "year": "2016",
+      "date": "2016-05",
+      "volume": "131",
+      "locator": "148"
+    },
+    {
+      "doi": "10.1063/1.4947113",
+      "title": "High-order rogue wave solutions for the coupled nonlinear Schrödinger equations-II",
+      "authors": [
+        "Li-Chen Zhao",
+        "Boling Guo",
+        "Liming Ling"
+      ],
+      "journal": "Journal of Mathematical Physics",
+      "year": "2016",
+      "date": "2016-04-01",
+      "volume": "57",
+      "locator": "043508"
+    },
+    {
+      "doi": "10.1103/physreve.93.032215",
+      "title": "W-shaped solitons generated from a weak modulation in the Sasa-Satsuma equation",
+      "authors": [
+        "Li-Chen Zhao",
+        "Sheng-Chang Li",
+        "Liming Ling"
+      ],
+      "journal": "Physical Review E",
+      "year": "2016",
+      "date": "2016-03-14",
+      "volume": "93",
+      "locator": "032215"
+    },
+    {
+      "doi": "10.1007/s11071-015-2354-0",
+      "title": "Properties of the temporal–spatial interference pattern during soliton interaction",
+      "authors": [
+        "Li-Chen Zhao",
+        "Liming Ling",
+        "Zhan-Ying Yang",
+        "Jie Liu"
+      ],
+      "journal": "Nonlinear Dynamics",
+      "year": "2016",
+      "date": "2016-01",
+      "volume": "83",
+      "locator": "659-665"
+    },
+    {
+      "doi": "10.3934/dcdss.2016081",
+      "title": "The algebraic representation for high order solution of Sasa-Satsuma equation",
+      "authors": [
+        "Liming Ling"
+      ],
+      "journal": "Discrete and Continuous Dynamical Systems - S",
+      "year": "2016",
+      "date": "2016",
+      "volume": "9",
+      "locator": "1975-2010"
+    },
+    {
+      "doi": "10.1063/1.4936674",
+      "title": "Vector bright solitons associated with positive coherent coupling via Darboux transformation",
+      "authors": [
+        "Xing Lü",
+        "Liming Ling"
+      ],
+      "journal": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+      "year": "2015",
+      "date": "2015-12-01",
+      "volume": "25",
+      "locator": "123103"
+    },
+    {
+      "doi": "10.1088/0951-7715/28/9/3243",
+      "title": "Darboux transformation and multi-dark soliton for N -component nonlinear Schrödinger equations",
+      "authors": [
+        "Liming Ling",
+        "Li-Chen Zhao",
+        "Boling Guo"
+      ],
+      "journal": "Nonlinearity",
+      "year": "2015",
+      "date": "2015-09-01",
+      "volume": "28",
+      "locator": "3243-3261"
+    },
+    {
+      "doi": "10.1103/physreve.92.022924",
+      "title": "Integrable pair-transition-coupled nonlinear Schrödinger equations",
+      "authors": [
+        "Liming Ling",
+        "Li-Chen Zhao"
+      ],
+      "journal": "Physical Review E",
+      "year": "2015",
+      "date": "2015-08-25",
+      "volume": "92",
+      "locator": "022924"
+    },
+    {
+      "doi": "10.1016/j.cnsns.2014.10.031",
+      "title": "Pair-tunneling induced localized waves in a vector nonlinear Schrödinger equation",
+      "authors": [
+        "Li-Chen Zhao",
+        "Liming Ling",
+        "Zhan-Ying Yang",
+        "Jie Liu"
+      ],
+      "journal": "Communications in Nonlinear Science and Numerical Simulation",
+      "year": "2015",
+      "date": "2015-06",
+      "volume": "23",
+      "locator": "21-27"
+    },
+    {
+      "doi": "10.1088/0031-8949/90/2/025208",
+      "title": "Some properties for a new integrable soliton equation",
+      "authors": [
+        "Chaohong Pan",
+        "Liming Ling"
+      ],
+      "journal": "Physica Scripta",
+      "year": "2015",
+      "date": "2015-02-01",
+      "volume": "90",
+      "locator": "025208"
+    },
+    {
+      "doi": "10.1111/sapm.12051",
+      "title": "High‐Order Soliton Solution of Landau–Lifshitz Equation",
+      "authors": [
+        "Dongfen Bian",
+        "Boling Guo",
+        "Liming Ling"
+      ],
+      "journal": "Studies in Applied Mathematics",
+      "year": "2015",
+      "date": "2015-02",
+      "volume": "134",
+      "locator": "181-214"
+    },
+    {
+      "doi": "10.1088/0031-8949/89/10/105207",
+      "title": "A new integrable equation with cuspons and periodic cuspons",
+      "authors": [
+        "Chaohong Pan",
+        "Liming Ling",
+        "Zhengrong Liu"
+      ],
+      "journal": "Physica Scripta",
+      "year": "2014",
+      "date": "2014-10-01",
+      "volume": "89",
+      "locator": "105207"
+    },
+    {
+      "doi": "10.1103/physreve.89.041201",
+      "title": "High-order rogue waves in vector nonlinear Schrödinger equations",
+      "authors": [
+        "Liming Ling",
+        "Boling Guo",
+        "Li-Chen Zhao"
+      ],
+      "journal": "Physical Review E",
+      "year": "2014",
+      "date": "2014-04-10",
+      "volume": "89",
+      "locator": "041201"
+    },
+    {
+      "doi": "10.1103/physreve.89.023210",
+      "title": "Rational W-shaped solitons on a continuous-wave background in the Sasa-Satsuma equation",
+      "authors": [
+        "Li-Chen Zhao",
+        "Sheng-Chang Li",
+        "Liming Ling"
+      ],
+      "journal": "Physical Review E",
+      "year": "2014",
+      "date": "2014-02-28",
+      "volume": "89",
+      "locator": "023210"
+    },
+    {
+      "doi": "10.1103/physreve.88.043201",
+      "title": "Simple determinant representation for rogue waves of the nonlinear Schrödinger equation",
+      "authors": [
+        "Liming Ling",
+        "Li-Chen Zhao"
+      ],
+      "journal": "Physical Review E",
+      "year": "2013",
+      "date": "2013-10-02",
+      "volume": "88",
+      "locator": "043201"
+    },
+    {
+      "doi": "10.1111/j.1467-9590.2012.00568.x",
+      "title": "High‐Order Solutions and Generalized Darboux Transformations of Derivative Nonlinear Schrödinger Equations",
+      "authors": [
+        "Boling Guo",
+        "Liming Ling",
+        "Q. P. Liu"
+      ],
+      "journal": "Studies in Applied Mathematics",
+      "year": "2013",
+      "date": "2013-05",
+      "volume": "130",
+      "locator": "317-344"
+    },
+    {
+      "doi": "10.1063/1.4732464",
+      "title": "Riemann-Hilbert approach and N-soliton formula for coupled derivative Schrödinger equation",
+      "authors": [
+        "Boling Guo",
+        "Liming Ling"
+      ],
+      "journal": "Journal of Mathematical Physics",
+      "year": "2012",
+      "date": "2012-07-01",
+      "volume": "53",
+      "locator": "073506"
+    },
+    {
+      "doi": "10.1103/physreve.85.026607",
+      "title": "Nonlinear Schrödinger equation: Generalized Darboux transformation and rogue wave solutions",
+      "authors": [
+        "Boling Guo",
+        "Liming Ling",
+        "Q. P. Liu"
+      ],
+      "journal": "Physical Review E",
+      "year": "2012",
+      "date": "2012-02-27",
+      "volume": "85",
+      "locator": "026607"
+    },
+    {
+      "doi": "10.1063/1.3589285",
+      "title": "A long waves-short waves model: Darboux transformation and soliton solutions",
+      "authors": [
+        "Liming Ling",
+        "Q. P. Liu"
+      ],
+      "journal": "Journal of Mathematical Physics",
+      "year": "2011",
+      "date": "2011-05-01",
+      "volume": "52",
+      "locator": "053513"
+    },
+    {
+      "doi": "10.1088/1751-8113/43/43/434023",
+      "title": "Darboux transformation for a two-component derivative nonlinear Schrödinger equation",
+      "authors": [
+        "Liming Ling",
+        "Q P Liu"
+      ],
+      "journal": "Journal of Physics A: Mathematical and Theoretical",
+      "year": "2010",
+      "date": "2010-10-29",
+      "volume": "43",
+      "locator": "434023"
+    }
+  ]
+}

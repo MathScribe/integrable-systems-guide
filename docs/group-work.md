@@ -3,12 +3,13 @@
 查询凌黎明及合作者的可积系统相关论文。
 
 <section class="group-papers" data-group-papers data-author="Liming Ling" data-orcid="0000-0002-3051-4366">
+  <!-- group:snapshot -->
   <div class="group-papers-header">
     <div><p class="group-papers-eyebrow">PUBLICATIONS</p><h2>凌黎明 · Liming Ling</h2></div>
     <a class="group-profile-link" href="https://www2.scut.edu.cn/math/2017/1228/c14582a318350/page.htm" target="_blank" rel="noopener noreferrer">个人主页 ↗</a>
   </div>
   <div class="group-papers-controls">
-    <label class="group-search-label"><span class="group-visually-hidden">搜索论文标题、作者或期刊</span><input type="search" data-paper-query placeholder="搜索标题、作者或期刊" autocomplete="off"></label>
+    <label class="group-search-label"><span class="group-visually-hidden">搜索论文标题、作者、期刊或 DOI</span><input type="search" data-paper-query placeholder="搜索标题、作者、期刊或 DOI" autocomplete="off"></label>
     <label><span class="group-visually-hidden">发表年份</span><select data-paper-year aria-label="发表年份"><option value="">全部年份</option></select></label>
   </div>
   <div class="group-papers-toolbar"><span data-paper-status role="status" aria-live="polite">正在查询论文…</span><button type="button" data-paper-retry hidden>重新查询</button></div>

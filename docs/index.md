@@ -7,32 +7,35 @@ hide:
 <header class="radar-hero">
   <p class="radar-eyebrow">INTEGRABLE SYSTEMS <span>RESEARCH RADAR</span></p>
   <h1 id="research-radar">可积系统研究雷达<span class="radar-title-dot">.</span></h1>
-  <p class="radar-hero-intro">这里精选近期可积系统的研究进展，关注具体问题，也寻找新的研究方向。</p>
   <div class="radar-hero-bottom">
-    <p class="radar-collection-size">精选论文 · 持续更新</p>
-    <nav class="radar-hero-links" aria-label="探索网站"><a href="topics/">研究主题 <span>↗</span></a><a href="group-work/">课题组论文 <span>↗</span></a></nav>
+    <p class="radar-hero-intro">这里精选近期可积系统的研究进展，关注具体问题，也寻找新的研究方向。</p>
+    <nav class="radar-hero-links" aria-label="探索网站"><a href="topics/">公开问题 <span>↗</span></a><a href="group-work/">课题组论文 <span>↗</span></a></nav>
   </div>
 </header>
 
+<!-- radar:controls -->
 <div class="radar-browse-controls" data-default-period="all" data-total-count="765" data-earliest-date="2026-06-15">
-  <div class="radar-browse-heading"><h2>论文浏览</h2><span class="radar-search-count" role="status" aria-live="polite"></span></div>
+  <!-- radar:latest -->
+  <div class="radar-browse-heading"><h2>论文浏览</h2><span class="radar-coverage">当前收录：2026.06—2026.12</span></div>
   <div class="radar-filter-bar">
   <div class="radar-local-search" role="search">
     <label class="radar-visually-hidden" for="radar-paper-search">搜索论文</label>
-    <span class="radar-search-icon" aria-hidden="true">⌕</span>
-    <input id="radar-paper-search" type="search" placeholder="搜索论文、作者、方程或方法" autocomplete="off">
+    <svg class="radar-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+    <input id="radar-paper-search" type="search" placeholder="论文、作者、方法、arXiv / DOI" autocomplete="off" spellcheck="false" maxlength="300">
   </div>
-    <select id="radar-time-filter" aria-label="时间范围"><option value="all">全部已收录</option><option value="30">最近 30 天</option><option value="90">最近 3 个月</option><option value="custom">自定义时间</option></select>
+    <select id="radar-time-filter" aria-label="时间范围"><option value="all">全部时间</option><option value="30">最近 30 天</option><option value="90">最近 3 个月</option><option value="custom">自定义时间</option></select>
     <select id="radar-topic-filter" aria-label="研究方向"><option value="">全部方向</option><option value="spectral">散射与谱方法</option><option value="waves">非线性波与稳定性</option><option value="asymptotics">渐近与统计</option><option value="structures">可积结构</option></select>
   </div>
   <div class="radar-custom-dates" hidden><label>从 <input type="date" id="radar-date-from" value="2026-06-15"></label><label>至 <input type="date" id="radar-date-to"></label></div>
 </div>
 <div class="radar-filter-footer">
-    <span>当前收录：2026.06—2026.12</span>
+    <span class="radar-search-count" role="status" aria-live="polite">765 篇论文</span>
     <button type="button" data-radar-action="reset" hidden>清除筛选 ×</button>
-    <button type="button" class="radar-detail-toggle" hidden>展开</button>
+    <button type="button" class="radar-detail-toggle" hidden>展开本页</button>
 </div>
+<!-- radar:fallback -->
 <p class="radar-empty-state" hidden>没有找到匹配论文。试试其他关键词，或清除筛选。</p>
+<!-- radar:papers -->
 
 ### Global well-posedness and scattering for defocusing nonlinear Schrödinger equations on $\mathbb{R}^2$ at almost critical regularity {#paper-arxiv-2612-17276 .radar-search-heading}
 
@@ -12218,7 +12221,10 @@ hide:
   </details>
 </article>
 
+<!-- radar:pagination -->
 <nav class="radar-pagination" aria-label="论文分页"><span data-radar-page-info></span><div class="radar-page-controls"><button type="button" data-radar-action="previous" aria-keyshortcuts="ArrowLeft" title="上一页（← 键）" disabled>← 上一页</button><div class="radar-page-picker"><button type="button" id="radar-page-number" class="radar-page-trigger" aria-label="选择页码" aria-expanded="false" aria-controls="radar-page-panel"><strong data-radar-current-page>1</strong><span class="radar-page-total">/ <span data-radar-total-pages>1</span></span><svg class="radar-page-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div id="radar-page-panel" class="radar-page-panel" role="group" aria-label="选择页码" hidden><span class="radar-page-panel-title">跳转到页</span><div class="radar-page-grid"></div></div></div><button type="button" data-radar-action="next" aria-keyshortcuts="ArrowRight" title="下一页（→ 键）">下一页 →</button></div></nav>
+
+<!-- radar:end -->
 
 ## 站内导航
 
