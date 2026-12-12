@@ -4,9 +4,11 @@
 from __future__ import annotations
 
 import importlib.util
+from unittest.mock import patch
 from pathlib import Path
 
 import yaml
+import radar_assets
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location("render_radar", ROOT / "scripts" / "render_radar.py")
@@ -134,13 +136,13 @@ def test_component_contract() -> None:
     assert 'data-radar-action="next"' in home
     assert 'data-radar-action="reset"' in home
     assert 'id="radar-paper-search"' in home
-    assert "搜索论文、作者、方程或方法" in home
+    assert "论文、作者、方法、arXiv / DOI" in home
     assert "radar-week-overview" not in home
     assert "本周概览" not in home
     assert "data-radar-week-option" not in home
     assert 'data-earliest-date="2026-05-01"' in home
     assert "当前收录：2026.05—2026.07" in home
-    assert "全部已收录" in home
+    assert '<option value="all">全部时间</option>' in home
     assert 'value="spectral">散射与谱方法' in home
     assert 'value="asymptotics">渐近与统计' in home
     assert 'data-default-period="all"' in home
@@ -181,8 +183,10 @@ def test_component_contract() -> None:
     javascript = (ROOT / "docs" / "javascripts" / "radar.js").read_text(encoding="utf-8")
     assert 'window.addEventListener("hashchange", onHashChange)' in javascript
     assert 'window.addEventListener("popstate", onPopState)' in javascript
-    assert "card.dataset.radarDirections" in javascript
-    assert 'target.card.scrollIntoView({ block: "start" })' in javascript
+    assert 'root.querySelector("#radar-index")' in javascript
+    assert 'card.scrollIntoView({ block: "start" })' in javascript
+    for marker in ("controls", "latest", "fallback", "papers", "pagination", "end"):
+        assert home.count(f"<!-- radar:{marker} -->") == 1
 
     invalid = {**entry, "directions": ["spectral", "waves", "structures"]}
     try:
@@ -199,6 +203,30 @@ def test_component_contract() -> None:
         assert "withdrawn" in str(exc)
     else:
         raise AssertionError("a withdrawn paper must not remain publicly selected")
+
+
+def test_intake_boundaries() -> None:
+    old = {"id1": sample_entry("id1"), "id2": sample_entry("id2")}
+    old["id2"].update(signal_type="journal-publication")
+    current = {
+        "id1": {**old["id1"], "signal_type": "major-revision", "signal_date": "2026-12-10"},
+        "id2": {**old["id2"], "signal_date": "2026-12-10"},
+        "id3": {**old["id2"], "paper_id": "id3", "signal_date": "2026-12-07"},
+    }
+    expected = {"id1": "major-revision", "id3": "journal-publication"}
+    assert radar_assets.batch_changes(current, old) == expected
+    assert radar_assets.batch_changes(current, current) == {}
+    def dump(rows):
+        return yaml.safe_dump({"frontier": {"entries": list(rows.values())}}).encode()
+    history = b"a 2026-12-15T03:00:00+00:00\nb 2026-12-11T19:00:00+00:00\nc 2026-12-06T09:00:00+00:00"
+    corrected = {**current, "id2": {**current["id2"], "signal_date": "2026-12-11"}}
+    with patch("radar_assets.subprocess.check_output", side_effect=[history, dump(corrected), dump(current), dump(old)]):
+        stamp, changes = radar_assets.latest_update(corrected)
+    assert str(stamp) == "2026-12-12" and changes == expected
+    with patch("radar_assets.subprocess.check_output", return_value=b""):
+        assert radar_assets.latest_update(current) == (None, {})
+    assert radar_assets.update_controls(None, {}) == ""
+    assert "</script>" not in radar_assets.json_text({"title": "</script>"})
 
 
 def test_enabled_frontier() -> None:
@@ -304,6 +332,7 @@ def test_bibliographic_date_and_version_validation() -> None:
 
 def main() -> None:
     test_component_contract()
+    test_intake_boundaries()
     test_enabled_frontier()
     test_bibliographic_date_and_version_validation()
     test_bibliography_without_event_date()

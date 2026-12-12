@@ -1,4 +1,4 @@
-# Query configuration only; the widget retrieves papers from Crossref.
+# Author identity for both the live Crossref widget and its dated fallback.
 name: Liming Ling
 display_name: 凌黎明 · Liming Ling
 orcid: 0000-0002-3051-4366

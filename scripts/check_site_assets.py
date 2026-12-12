@@ -2,12 +2,15 @@
 
 from hashlib import sha256
 from html.parser import HTMLParser
+import json
 from pathlib import Path
+import re
 from unittest.mock import patch
 from urllib.parse import parse_qs, urlsplit
 import sys
 
 from version_assets import versioned_url
+from radar_assets import PAGE_SIZE
 
 
 class AssetLinks(HTMLParser):
@@ -68,6 +71,46 @@ class ProblemLinks(HTMLParser):
                 self.card = None
 
 
+def check_radar_data(site):
+    """Reassemble the default pages and compare against the accessible full list."""
+    home = (site / "index.html").read_text(encoding="utf-8")
+    static = (site / "radar-all.html").read_text(encoding="utf-8")
+    index = json.loads(re.search(r'<script id="radar-index" type="application/json">(.*?)</script>', home)[1])
+    rows = index["rows"]
+    anchors = [row[0] for row in rows]
+    assert len(set(anchors)) == len(rows) == int(re.search(r'data-total-count="(\d+)"', home)[1])
+    assert index["size"] == PAGE_SIZE and "radar-search-heading" not in home
+    assert home.count('href="radar-all.html"') == 2 and 'id="radar-index"' not in static
+    assert 'class="radar-load-error"' in home and 'data-radar-action="retry"' in home
+    assert "radar:papers" not in home
+
+    def asset(path):
+        data = (site / path).read_bytes()
+        assert path.endswith(sha256(data).hexdigest()[:16] + ".json"), path
+        return json.loads(data)
+
+    cards = re.findall(r'<article id="paper-.*?</article>', home, re.S)
+    assert len(cards) == min(PAGE_SIZE, len(rows))
+    assert home.count('href="#paper-') == len(cards), "Unexpected title links in the navigation drawer"
+    for chunk in index["pages"]:
+        page = asset(chunk)
+        assert len(page) == min(PAGE_SIZE, len(rows) - len(cards))
+        cards.extend(page)
+    assert cards == re.findall(r'<article id="paper-.*?</article>', static, re.S)
+    search = asset(index["search"])
+    assert len(search) == len(cards) == len(rows)
+    for anchor, card, (text, ids) in zip(anchors, cards, search):
+        assert card.startswith(f'<article id="{anchor}"') and f'href="#{anchor}"' in card and text
+        assert all(identifier in card.lower() for identifier in ids)
+    global_index = json.loads((site / "search/search_index.json").read_text(encoding="utf-8"))
+    indexed = {item["location"].split("#")[-1] for item in global_index["docs"] if "#paper-" in item["location"]}
+    assert set(anchors) == indexed, "Material search lost one or more paper targets"
+    group = (site / "group-work/index.html").read_text(encoding="utf-8")
+    snapshot = json.loads(re.search(r'<script type="application/json" id="group-snapshot">(.*?)</script>', group)[1])
+    assert snapshot["papers"] and f'data-orcid="{snapshot["orcid"]}"' in group
+    print(f"Validated {len(cards)} paper anchors, full-text search and {len(index['pages'])} deferred pages")
+
+
 def main():
     # A content change must invalidate cache; rebuilding must not append more v's.
     with patch.object(Path, "read_bytes", return_value=b"one\r\n"):
@@ -81,11 +124,12 @@ def main():
     assert versioned_url(remote, ".") == remote
 
     site = Path(sys.argv[1]).resolve()
+    check_radar_data(site)
     pages = list(site.rglob("*.html"))
     assert pages, "No built HTML pages to validate"
     expected = {"stylesheets/radar.css", "stylesheets/group-papers.css",
                 "javascripts/mathjax.js", "javascripts/goatcounter.js",
-                "javascripts/radar.js", "javascripts/group-papers.js",
+                "javascripts/paper-search.js", "javascripts/radar.js", "javascripts/group-papers.js",
                 "stylesheets/problems.css", "javascripts/problems.js"}
     checked = 0
     for page in pages:

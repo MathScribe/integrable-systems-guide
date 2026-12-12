@@ -20,6 +20,8 @@
 
 ## Courses and notes / 课程与讲义
 
+站内论文检索　[逆散射](index.md?paper=IST) · [Riemann–Hilbert 方法](index.md?paper=RHP) · [非线性薛定谔方程](index.md?paper=NLS) · [DNLS](index.md?paper=DNLS)
+
 - **Peter Perry** — [Inverse scattering lectures](https://www.ms.uky.edu/~perry/lectures.htm)
 - **Peter D. Miller** — [Integrable Systems and Riemann--Hilbert Problems](https://websites.umich.edu/~millerpd/CurrentCourses/651_Winter18.html) · [Teaching archive](https://websites.umich.edu/~millerpd/Teaching.html)
 - **Percy Deift** — [Riemann--Hilbert Problems](https://arxiv.org/abs/1903.08304)

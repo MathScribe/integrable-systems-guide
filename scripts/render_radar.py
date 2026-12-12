@@ -301,43 +301,50 @@ def render_frontier_home(data: dict[str, Any], papers: dict[str, dict[str, Any]]
         '<header class="radar-hero">',
         '  <p class="radar-eyebrow">INTEGRABLE SYSTEMS <span>RESEARCH RADAR</span></p>',
         '  <h1 id="research-radar">可积系统研究雷达<span class="radar-title-dot">.</span></h1>',
-        '  <p class="radar-hero-intro">这里精选近期可积系统的研究进展，关注具体问题，也寻找新的研究方向。</p>',
         '  <div class="radar-hero-bottom">',
-        '    <p class="radar-collection-size">精选论文 · 持续更新</p>',
-        '    <nav class="radar-hero-links" aria-label="探索网站"><a href="topics/">研究主题 <span>↗</span></a><a href="group-work/">课题组论文 <span>↗</span></a></nav>',
+        '    <p class="radar-hero-intro">这里精选近期可积系统的研究进展，关注具体问题，也寻找新的研究方向。</p>',
+        '    <nav class="radar-hero-links" aria-label="探索网站"><a href="topics/">公开问题 <span>↗</span></a><a href="group-work/">课题组论文 <span>↗</span></a></nav>',
         '  </div>',
         '</header>',
         "",
+        '<!-- radar:controls -->',
         '<div class="radar-browse-controls" data-default-period="all" '
         f'data-total-count="{len(entries)}" data-earliest-date="{earliest}">',
-        '  <div class="radar-browse-heading"><h2>论文浏览</h2><span class="radar-search-count" role="status" aria-live="polite"></span></div>',
+        '  <!-- radar:latest -->',
+        '  <div class="radar-browse-heading"><h2>论文浏览</h2>'
+        f'<span class="radar-coverage">当前收录：{coverage}</span></div>',
         '  <div class="radar-filter-bar">',
         '  <div class="radar-local-search" role="search">',
         '    <label class="radar-visually-hidden" for="radar-paper-search">搜索论文</label>',
-        '    <span class="radar-search-icon" aria-hidden="true">⌕</span>',
-        '    <input id="radar-paper-search" type="search" placeholder="搜索论文、作者、方程或方法" autocomplete="off">',
+        '    <svg class="radar-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>',
+        '    <input id="radar-paper-search" type="search" placeholder="论文、作者、方法、arXiv / DOI" autocomplete="off" spellcheck="false" maxlength="300">',
         '  </div>',
-        '    <select id="radar-time-filter" aria-label="时间范围"><option value="all">全部已收录</option><option value="30">最近 30 天</option><option value="90">最近 3 个月</option><option value="custom">自定义时间</option></select>',
+        '    <select id="radar-time-filter" aria-label="时间范围"><option value="all">全部时间</option><option value="30">最近 30 天</option><option value="90">最近 3 个月</option><option value="custom">自定义时间</option></select>',
         f'    <select id="radar-topic-filter" aria-label="研究方向"><option value="">全部方向</option>{direction_options}</select>',
         '  </div>',
         f'  <div class="radar-custom-dates" hidden><label>从 <input type="date" id="radar-date-from" value="{earliest}"></label><label>至 <input type="date" id="radar-date-to"></label></div>',
         '</div>',
         '<div class="radar-filter-footer">',
-        f'    <span>当前收录：{coverage}</span>',
+        f'    <span class="radar-search-count" role="status" aria-live="polite">{len(entries)} 篇论文</span>',
         '    <button type="button" data-radar-action="reset" hidden>清除筛选 ×</button>',
-        '    <button type="button" class="radar-detail-toggle" hidden>展开</button>',
+        '    <button type="button" class="radar-detail-toggle" hidden>展开本页</button>',
         "</div>",
+        '<!-- radar:fallback -->',
         '<p class="radar-empty-state" hidden>没有找到匹配论文。试试其他关键词，或清除筛选。</p>',
+        '<!-- radar:papers -->',
         "",
     ]
     for entry in entries:
         lines.extend([render_frontier_entry(papers[entry["paper_id"]], entry), ""])
     lines.extend([
+        '<!-- radar:pagination -->',
         '<nav class="radar-pagination" aria-label="论文分页"><span data-radar-page-info></span><div class="radar-page-controls"><button type="button" data-radar-action="previous" aria-keyshortcuts="ArrowLeft" title="上一页（← 键）" disabled>← 上一页</button><div class="radar-page-picker"><button type="button" id="radar-page-number" class="radar-page-trigger" aria-label="选择页码" aria-expanded="false" aria-controls="radar-page-panel"><strong data-radar-current-page>1</strong><span class="radar-page-total">/ <span data-radar-total-pages>1</span></span><svg class="radar-page-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div id="radar-page-panel" class="radar-page-panel" role="group" aria-label="选择页码" hidden><span class="radar-page-panel-title">跳转到页</span><div class="radar-page-grid"></div></div></div><button type="button" data-radar-action="next" aria-keyshortcuts="ArrowRight" title="下一页（→ 键）">下一页 →</button></div></nav>',
         "",
     ])
     lines.extend(
         [
+            "<!-- radar:end -->",
+            "",
             "## 站内导航",
             "",
             "- [Open problems / 公开问题](topics.md)：问题描述、文献来源与 AI 研究提示词。",
@@ -367,12 +374,13 @@ def render_group_work(group: dict[str, str]) -> str:
 查询凌黎明及合作者的可积系统相关论文。
 
 <section class="group-papers" data-group-papers data-author="{name}" data-orcid="{orcid}">
+  <!-- group:snapshot -->
   <div class="group-papers-header">
     <div><p class="group-papers-eyebrow">PUBLICATIONS</p><h2>{html.escape(group["display_name"])}</h2></div>
     <a class="group-profile-link" href="{html.escape(group["homepage"], quote=True)}" target="_blank" rel="noopener noreferrer">个人主页 ↗</a>
   </div>
   <div class="group-papers-controls">
-    <label class="group-search-label"><span class="group-visually-hidden">搜索论文标题、作者或期刊</span><input type="search" data-paper-query placeholder="搜索标题、作者或期刊" autocomplete="off"></label>
+    <label class="group-search-label"><span class="group-visually-hidden">搜索论文标题、作者、期刊或 DOI</span><input type="search" data-paper-query placeholder="搜索标题、作者、期刊或 DOI" autocomplete="off"></label>
     <label><span class="group-visually-hidden">发表年份</span><select data-paper-year aria-label="发表年份"><option value="">全部年份</option></select></label>
   </div>
   <div class="group-papers-toolbar"><span data-paper-status role="status" aria-live="polite">正在查询论文…</span><button type="button" data-paper-retry hidden>重新查询</button></div>
@@ -420,7 +428,7 @@ def render_sources() -> str:
 
 论文条目提供 arXiv 或 DOI 原文入口。排序区分预印本公告、重大修订与首次在线发表；DOI 注册日和期刊卷期不作为发表日期。尚未核实的候选留在维护队列，确认后再收录。
 
-课题组页面的查询组件直接读取 Crossref，展示相关期刊论文；查询结果受其收录和作者信息完整度影响，不等同于首页精选。
+课题组页面先显示带日期的书目快照，再从 Crossref 更新相关期刊论文。浏览器保留上次成功查询的书目，15 分钟内可直接复用。查询结果受数据库收录和作者信息完整度影响。
 
 [筛选方法](editorial-policy.md) · [返回首页](index.md)
 '''

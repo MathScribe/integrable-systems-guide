@@ -9,10 +9,9 @@ The radar is designed for researchers familiar with integrable PDEs, spectral me
 ## What the site provides
 
 - The homepage defaults to the complete collection, newest first, with 20 compact entries per page.
-- Readers can search across annotations and bibliography, filter by date or controlled structure tag, and select an ISO-week archive from the time filter.
-- Collapsed entries show only the title and bibliography. Abstract-style overviews, full authors, official categories, and controlled tags appear on expansion.
-- Expandable notes explain the research question and main results, the role of the integrable structure and methods, and the paper's specific advance over prior work.
-- Query parameters preserve filters and pagination; stable paper anchors reveal and expand the correct result. Session storage retains expanded entries and reading position when available.
+- Search the whole collection by title, author, method, note, arXiv ID or DOI. Paste an article URL or use an abbreviation such as RHP, IST, NLS or DNLS. Filter by time, research direction and the latest update.
+- Collapsed entries show the title and bibliography. Expand an entry for the full authors, findings, method and scope, then copy its permanent link.
+- Query parameters retain filters and pagination. Homepage bookmarks using `?q=` are upgraded to `?paper=` before the theme initializes its global search. Stable paper anchors reveal the correct result even after pagination changes. Session storage retains expanded entries and reading position when available.
 - New preprints, qualifying major revisions, and first formal journal publications are treated as distinct research events.
 
 The radar is checked daily, but publication is event-driven: there is no daily or weekly quota, and a completed screening pass may select no papers.
@@ -26,24 +25,43 @@ AI assists with candidate discovery, deduplication, metadata cleanup, initial sc
 ## Authoritative data
 
 - `data/papers.yml` stores one current bibliographic record per paper.
-- `data/editions.yml` stores the cumulative `frontier` events and weekly summaries. Superseded reading-chain editions remain available through Git history rather than the active data file.
-- `data/tags.yml` contains the controlled public structure-tag vocabulary.
-- `data/group-work.yml` configures the group publication widget's author identity and profile link; it is not a manually maintained paper list.
+- `data/editions.yml` stores the cumulative `frontier` events and reading notes.
+- `data/tags.yml` contains the four research directions.
+- `data/group-work.yml` configures the group widget. `data/group-papers.json` is a dated fallback built from the same public Crossref queries.
 - Generated Markdown in `docs/index.md`, `docs/group-work.md`, and `docs/sources.md` must not be edited by hand.
 
 The group widget queries Crossref directly from the browser (no API key or server required).
 It merges ORCID matches with a bounded, relevance-ranked author-name search (200
 records per query), rejects conflicting author IDs and unrelated namesakes, and
-offers local keyword/year filtering and pagination. Only complete responses are
-cached in session storage for 15 minutes. These are search results, not a claim
-of a complete publication list or a replacement for radar editorial selection.
+offers local keyword/year filtering and pagination. The first visit can use the
+bundled snapshot immediately. The browser saves the last complete response locally,
+reuses it for 15 minutes and keeps it available during outages. Partial results
+never replace the saved version. To refresh the bundled data independently, run
+`python scripts/refresh_group_papers.py` and review the changes. The group
+list is separate from the editorial selection.
 Operational coverage and evidence details remain in `maintenance/` and local audits.
 
 `maintenance/radar-state.yml` records independent source watermarks. Public
 event dates remain in `data/editions.yml`; a source watermark advances only
 after that source's bounded discovery pass completes successfully.
 
-One paper has one public frontier entry. When a selected preprint receives a qualifying major revision or its first formal journal publication, update its existing paper and frontier records rather than adding a duplicate card. Git history preserves the earlier state.
+One paper has one public frontier entry. Update the existing record for qualifying
+revisions. Routine journal metadata keeps the original preprint event.
+
+## Homepage build
+
+The renderer emits the full list once. After Material indexes the page, the
+`scripts/radar_assets.py` hook keeps 20 rows on the homepage and serves the
+other pages as content-addressed JSON under `radar-data/`. A compact manifest
+supports filtering and direct links. The text index loads on the first keyword
+search. The static `radar-all.html` fallback works without JavaScript.
+
+The latest update uses first-parent history of `data/editions.yml`. Newly selected
+IDs and qualifying major revisions count, even when publication dates overlap
+an earlier batch. Metadata-only corrections do not create a new batch. The
+displayed date is the commit day in Shanghai. Build from a full checkout as in
+CI. A source archive without history omits the update controls. An uncommitted
+preview can show a batch without a commit date.
 
 ## Maintenance workflow
 
@@ -76,10 +94,12 @@ On macOS or Linux, use the active environment's `python` executable instead.
 
 ```text
 data/papers.yml                 Bibliographic registry and deduplication identities
-data/editions.yml               Cumulative frontier entries and weekly summaries
-data/tags.yml                   Controlled public structure tags
+data/editions.yml               Cumulative frontier entries and reading notes
+data/tags.yml                   Controlled research directions
 
 scripts/render_radar.py         Deterministic page renderer
+scripts/radar_assets.py         Homepage pagination, search data and latest update
+scripts/refresh_group_papers.py Optional Crossref snapshot refresh
 scripts/validate_radar.py       Bibliographic identity validation
 scripts/validate_frontier_data.py
                                  Frontier text and controlled-tag validation
