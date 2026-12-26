@@ -802,16 +802,16 @@ frontier:
     signal_date: '2026-08-05'
     signal_type: journal-publication
   - paper_id: arxiv:2608.04850
-    signal_date: '2026-12-10'
+    signal_date: '2026-12-16'
     signal_type: major-revision
     directions:
     - structures
     - spectral
-    event_source: https://arxiv.org/catchup/quant-ph/2026-12-10?abs=False&page=1
+    event_source: https://arxiv.org/catchup/quant-ph/2026-12-16?abs=False&page=1
     reading_note:
-      lead: 二维 Toda 与 Arnoldi 递推的对应给出了非厄米 Krylov 子空间的几何量，修订稿进一步限制了深层递推系数可能的增长指数。
-      detail: 对循环初始向量作复指数变形后，对角和次对角系数满足二维 Toda 方程，次对角系数确定度量与 Berry 曲率。
-      method_scope: 对应关系从固定的有限维非厄米生成元出发。大深度下的指数约束还假设系数满足局部一致的幂律标度。
+      lead: 有限维非厄米生成元下，Arnoldi 矩阵的对角元与前向跃迁振幅随初始向量的复时间演化满足封闭的二维 Toda 方程。
+      detail: 在准周期 Hatano–Nelson 链和二维非厄米 Chern 绝缘体中，计算得到的 Krylov 熵峰分别指示局域化转变和无隙相的两条边界。
+      method_scope: Toda 的 tau 函数可直接给出 Krylov 复杂度，省去显式构造整组基向量的步骤。相变信号来自两个具体模型的分析。
   - paper_id: arxiv:2608.05146
     reading_note:
       lead: 机器学习可以提出 Lax 联络，但低平坦性损失不足以证明可积性，必须再检查是否等价于完整场方程。
@@ -1683,16 +1683,16 @@ frontier:
       detail: 3×3 矩阵 RHP 的离散谱经 Darboux 变换处理，随后分析连续谱余项，并从 Yang–Baxter 映射角度描述多孤子碰撞。
       method_scope: 加权 Sobolev 初值的逆散射分析。误差和稳定性结论在论文的谱与初值假设下成立。
   - paper_id: arxiv:2609.14423
-    signal_date: '2026-09-29'
+    signal_date: '2026-12-16'
     signal_type: major-revision
-    event_source: https://arxiv.org/catchup/hep-th/2026-09-29?abs=False&page=1
     directions:
     - spectral
     - structures
+    event_source: https://arxiv.org/catchup/hep-th/2026-12-16?abs=False&page=1
     reading_note:
-      lead: 用双非正则极点谱曲线的弱耦合退化联系双 Gelfand–Zeitlin 几何、Stokes 数据与微扰 Nekrasov 因子。
-      detail: 谱网络给出归一化因子之外的显式 Stokes 矩阵；修订将一般高秩 tau 微扰系数与 Nekrasov 因子的识别明确设为猜想，而保留已建立的谱几何与规范论构造。
-      method_scope: 指定谱曲线的拼接与退化。秩二情形与 Painlevé III 系数的一致性是检验；一般秩 tau 系数识别仍需规范化假设，并有周期因子歧义。
+      lead: 在两个二阶非正则极点的谱曲线退化中，作者分解正则化的非阿贝尔平行移动，用相邻 Stokes 元素中各个 Gelfand–Zeitlin 通道表示整个上三角部分。
+      detail: 退化后的可积系统对应双 Gelfand–Zeitlin 系统。等单值 tau 函数的 Fourier 求和在该系统的实极化中具有 Peter–Weyl 解释。
+      method_scope: 沿结点谱网络逐分量提升路径也能恢复这些表达式，这一路径依赖精确 WKB 猜想。
   - paper_id: arxiv:2609.12269
     signal_date: '2026-09-14'
     signal_type: new-preprint
@@ -3092,16 +3092,16 @@ frontier:
       method_scope: 平面波附近的松弛与色散竞争，稳定分析在调制空间 M_{∞,1}^k 中进行。
     event_source: https://arxiv.org/catchup/math.AP/2026-10-16?abs=False&page=1
   - paper_id: arxiv:2610.22072
-    signal_date: '2026-10-16'
-    signal_type: new-preprint
+    signal_date: '2026-12-22'
+    signal_type: major-revision
     directions:
     - structures
     - waves
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-22?abs=False&page=1
     reading_note:
-      lead: 为周期五次 NLS 构造满足 Diophantine 条件的 Fourier 乘子，但相应多项式衰减作用量附近仍不存在满维不变环面。
-      detail: 对 3<M<4κ+1/2 的作用量衰减指数，覆盖所有充分小的正扰动强度；结论允许环面频率任意选择。
-      method_scope: 针对构造的固定乘子及 H¹ 中具有完整流的环面，采用加权同调估计、共同相位变换与四个相邻 Fourier 模的正规形分析。
-    event_source: https://arxiv.org/catchup/math-ph/2026-10-16?abs=False&page=1
+      lead: 周期五次 NLS 中，给定 Fourier 作用量以 \(M>4\) 次幂衰减的环面，对均匀乘积测度下几乎处处的 Fourier 乘子，都有全维不变环面持续存在。
+      detail: 同一空间内却有特殊乘子，使任何向前整体的轨道都无法一直留在指定环面的固定相对作用量邻域内。
+      method_scope: 两种情形都可满足相同类型的 Bourgain 丢番图下界，结论适用于充分小的正扰动。存在情形的相对误差对所有模和相位一致趋零。
   - paper_id: arxiv:2610.26044
     signal_date: '2026-10-20'
     signal_type: new-preprint
@@ -4866,16 +4866,16 @@ frontier:
       detail: 作者从时间一致的高频阈值条件导出能量缺陷判据。
       method_scope: 沿强解流利用能量守恒传播这一判据，再结合强解的整体适定性得到弱解唯一性。
   - paper_id: arxiv:2611.11230
-    signal_date: '2026-11-10'
-    signal_type: new-preprint
-    event_source: https://arxiv.org/catchup/math.AP/2026-11-10?abs=False&page=1
+    signal_date: '2026-12-17'
+    signal_type: major-revision
     directions:
     - spectral
     - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
     reading_note:
-      lead: 构造无穷多个满足齐次 Robin 条件的半轴聚焦 NLS 显式解，它们在无穷远快速衰减，在边界处却可表现出不同的时间行为。
-      detail: 作者进一步分析了 Robin 数据发生小的非齐次扰动时出现类似现象的可能性。
-      method_scope: 这些例子指出，把统一变换推广到不可线性化 Robin 边界时，需要额外处理边界迹的信息。
+      lead: 半直线聚焦 NLS 的齐次 Robin 边界允许无穷多组显式局域解，其边界时间信号可以很不相同。
+      detail: 对多种小的衰减边界强迫，数值实验中双呼吸子的谱线结构仍保留，但频率发生偏移。部分正 Robin 参数的算例还在 \(q^2\) 附近出现新谱线。
+      method_scope: 齐次问题有显式构造。非齐次情形通过同网格对照和边界信号的 Fourier 分析研究，关于统一变换法适用范围的论证仍部分依赖数值证据。
   - paper_id: arxiv:2611.14390
     signal_date: '2026-11-11'
     signal_type: new-preprint
@@ -6302,16 +6302,16 @@ frontier:
       detail: 解的估计对浅水参数一致，底部可有大幅起伏但须位于水面以下。
       method_scope: 结论在充分高而有限的 Sobolev 正则性下给出。
   - paper_id: arxiv:2611.29024
-    signal_type: new-preprint
-    signal_date: '2026-11-24'
-    event_source: https://arxiv.org/catchup/math-ph/2026-11-24?abs=False&page=1
+    signal_date: '2026-12-15'
+    signal_type: major-revision
     directions:
-    - spectral
     - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-15?abs=False&page=1
     reading_note:
-      lead: 作者在 β²=8π 的临界耦合处从格点场构造二维 sine–Gordon 真空，并控制离开弱耦合尺度与质量隙的乘积。
-      detail: 在得到的局部相对论连续理论中，真空唯一，且有分离支集上的高阶连通关联非零。
-      method_scope: 构造从具有最近邻动能、正余弦活度和零 Dirichlet 数据的非紧实格点场出发。
+      lead: 在 \(\beta_*^2=8\pi\) 处，作者从实格点场构造二维 sine-Gordon 真空，并将物理质量与离开弱耦合区的长度倒数作双边比较。
+      detail: 通过约束实值高度和比较带电与中性部分，作者在物理真空表示中识别谱阈值，并推导裸耦合与质量的渐近关系。
+      method_scope: 构造以正余弦活度为条件，同时校准刚度和活度。场的构造及相关恒等式限于文中指定的顶点场和导数场。
   - paper_id: arxiv:2611.26632
     signal_type: new-preprint
     signal_date: '2026-11-23'
@@ -6389,8 +6389,8 @@ frontier:
       method_scope: 证明依赖 Cauchy 型奇异积分算子；结果面向多维传输问题。
   - paper_id: arxiv:2611.31074
     signal_type: journal-publication
-    signal_date: '2026-11-20'
-    event_source: https://doi.org/10.1103/s3lz-c1qf
+    signal_date: '2026-12-17'
+    event_source: https://api.crossref.org/works/10.1103/s3lz-c1qf
     directions:
     - waves
     reading_note:
@@ -6400,8 +6400,8 @@ frontier:
     added_on: '2026-11-27'
   - paper_id: arxiv:2611.28514
     signal_type: journal-publication
-    signal_date: '2026-11-20'
-    event_source: https://doi.org/10.1103/qfqj-6wsy
+    signal_date: '2026-12-10'
+    event_source: https://api.crossref.org/works/10.1103/qfqj-6wsy
     directions:
     - waves
     - spectral
@@ -6412,8 +6412,8 @@ frontier:
     added_on: '2026-11-27'
   - paper_id: arxiv:2604.27885
     signal_type: journal-publication
-    signal_date: '2026-11-20'
-    event_source: https://doi.org/10.1103/f8mx-vsfw
+    signal_date: '2026-12-14'
+    event_source: https://api.crossref.org/works/10.1103/f8mx-vsfw
     directions:
     - structures
     - waves
@@ -6617,16 +6617,16 @@ frontier:
       detail: 临界速度附近的首阶修正由 Painlevé XXXIV 描述，量级为 t⁻¹ᐟ³。振荡区的抛物柱函数修正为 t⁻¹ᐟ²，快衰减区的修正为指数小。
       method_scope: 初值在紧集外与背景一致。证明用 Riemann–Hilbert 表示和非线性最速下降，分别控制有界过渡窗和远离临界速度的紧区间。
   - paper_id: arxiv:2611.39360
-    signal_type: new-preprint
-    signal_date: '2026-12-01'
-    event_source: https://arxiv.org/catchup/math.DG/2026-12-01?abs=False&page=1
+    signal_date: '2026-12-25'
+    signal_type: major-revision
     directions:
     - structures
     - waves
+    event_source: https://arxiv.org/catchup/math.DG/2026-12-25?abs=False&page=1
     reading_note:
-      lead: 作者将三维 Sasakian 空间中闭合 Legendrian 曲线的 Hamilton 流与聚焦 mKdV 联系起来。
-      detail: 曲率在弧长平移下满足 mKdV；在 Heisenberg 群和双曲模型中，曲线闭合问题化为投影闭合和有向面积为零。
-      method_scope: 文章在 Heisenberg 群刻画由环境等距变换推动的闭合曲线，并在双曲模型中构造相应族。
+      lead: 在三维 Sasakian 空间形式的水平长度 Hamilton 流下，Tanaka–Webster 曲率经弧长平移后满足聚焦 mKdV。
+      detail: 在 Heisenberg 群中，沿零有向面积曲线族，每个曲率周期的转角从零严格增加到一周。因此每个介于零和一之间的有理转数都唯一确定一个归一化旋转轮廓，允许弧长平移。
+      method_scope: 相对平衡解的闭合要求投影闭合且有向面积为零。作者还给出特定旋转扫出嵌入环面所需转角的尖锐下界。
   - paper_id: arxiv:2611.39415
     signal_type: new-preprint
     signal_date: '2026-12-01'
@@ -7461,16 +7461,16 @@ frontier:
       detail: 当 \(m_0\in H^s\)、\(s>1/2\) 时，破裂当且仅当存在 \(a<b\) 使 \(m_0(a)>0>m_0(b)\)，无需另设动量可积。
       method_scope: 对速度初值属于 \(H^s\)、\(s>3/2\) 的情形，文章还给出沿演化判断的充要条件，即某时某点有 \(u_x<-\lvert u\rvert\)。
   - paper_id: arxiv:2612.10534
-    signal_date: '2026-12-08'
-    signal_type: new-preprint
+    signal_date: '2026-12-14'
+    signal_type: major-revision
     directions:
     - waves
     - asymptotics
-    event_source: https://arxiv.org/catchup/math.AP/2026-12-08?abs=False&page=1
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-14?abs=False&page=1
     reading_note:
-      lead: 实线上的散焦三次 NLS 可以在每个时刻都空间概周期，却在每个固定位置都不具时间概周期性。
-      detail: 同一组光滑极限周期初值同时实现所有空间点上的失效，给出 Deift 猜想的 NLS 类比的反例。
-      method_scope: 作者构造初始接近、后来时间平移彼此分离的周期解，再用 Baire 纲定理选出一组全局反例。
+      lead: Shuo Zhang 对 KdV 和散焦三次 NLS 分别构造出光滑极限周期初值。其整体解在每一时刻都空间概周期，却在每个固定空间点上都不时间概周期。
+      detail: KdV 反例否定了 Deift 提出的问题，并且在整个时空平面上也不具有 Stepanov 概周期性。
+      method_scope: 散焦 NLS 反例中，连解的模都不时间概周期，因而这种失效不能仅归结为复相位的演化。
   - paper_id: arxiv:2612.10797
     signal_date: '2026-12-08'
     signal_type: new-preprint
@@ -7986,3 +7986,1764 @@ frontier:
       lead: 二维散焦幂次 NLS 在任意严格高于尺度临界指标的 Sobolev 正则性下整体适定并散射。
       detail: 对非线性 \(\lvert u\rvert^{2\kappa}u\)，结论覆盖所有整数 \(\kappa\ge 2\) 和 \(s>1-1/\kappa\) 的 \(H^s\) 初值。
       method_scope: 修正能量法结合双线性维里估计和高频时空控制。处理极低频相互作用时，作者使用低频能量密度。
+  - paper_id: arxiv:2508.13883
+    signal_date: '2026-12-14'
+    signal_type: journal-publication
+    directions:
+    - structures
+    - spectral
+    event_source: https://api.crossref.org/works/10.21468/scipostphyscore.9.4.086
+    reading_note:
+      lead: 可积 XXZ 线路的时间转移矩阵虽然不可对角化，仍能嵌入一族两两交换的算子。
+      detail: 在自由费米子 XX 极限，额外的局部守恒量可用来分析 Jordan 块的维数与结构。作者还构造出从真空生成影响矩阵的准局部产生算子基底。
+      method_scope: 一般 XXZ 情形下，将影响矩阵写成特定 Bethe 波函数极限的表达仍是猜想，文中给出了候选 Bethe 根。
+  - paper_id: arxiv:2612.17822
+    signal_date: '2026-12-14'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - waves
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-14?abs=False&page=1
+    reading_note:
+      lead: 两分量 Camassa–Holm 方程的连续、半离散和全离散版本共享 Gram 行列式形式的任意多孤子解。
+      detail: 先从离散 KP 层级得到全离散系统，依次取时间和空间连续极限，分别恢复半离散系统和原方程。
+      method_scope: 作者把层级约化与离散倒易变换结合，并从离散 KP 的线性谱问题导出两种离散系统的 Lax 对。
+  - paper_id: arxiv:2612.18037
+    signal_date: '2026-12-14'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-14?abs=False&page=1
+    reading_note:
+      lead: 给定任意正整数个径向零点，带谐振子势的幂次 Schrödinger 方程恰有一个在原点取正值的径向束缚态。
+      detail: 射击法的关键困难是控制初值变分经过连续多个零点后如何变号，谐振子势使这一控制依赖空间位置。
+      method_scope: 考虑 \(n\ge2\) 和 Sobolev 次临界幂次 \(1<p<2^*-1\)，结论按正半轴上的节点数分类。
+  - paper_id: arxiv:2612.18076
+    signal_date: '2026-12-14'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-14?abs=False&page=1
+    reading_note:
+      lead: 一维周期拟线性 Schrödinger 方程的主色散系数若在参考轮廓上有简单零点，便会出现高正则性下的强不适定。
+      detail: 可以构造一列在 \(H^m\) 中收敛的光滑初值，使强解不存在，或使所有强解在趋短的时间区间内出现任意大的 \(H^m\) 范数。
+      method_scope: 结论取整数 \(m>3\)。对系数 \(1-\lvert u\rvert^2\)，简单零点对应强度横穿 1，无需描述全部零点。
+  - paper_id: arxiv:2612.18754
+    signal_date: '2026-12-14'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-14?abs=False&page=1
+    reading_note:
+      lead: 对由一个环和多条半直线组成的图，作者给出 Airy 方程与小数据 KdV 方程在相同指数下的能量衰减。
+      detail: 耗散既来自顶点处的函数值，也来自各边导数的不匹配。仅在半直线远端加阻尼，一般无法取代环上的阻尼。
+      method_scope: 指数估计要求特定的公共色散及输运系数、正的顶点振幅耗散，以及环上和每条半直线远端一致为正的阻尼。
+  - paper_id: arxiv:2612.18794
+    signal_date: '2026-12-14'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - structures
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-14?abs=False&page=1
+    reading_note:
+      lead: 一维周期 Zakharov 系统在任意给定的正有理声速下，都存在任意小的解析时间准周期解。
+      detail: 对任意有限整数 \(d\ge2\)，在合适的不变空间子格上构造出含 \(d\) 个有理无关频率的 Cantor 族，密度分量的频率秩为 \(d-1\)。
+      method_scope: 以 Schrödinger 分量的作用量为内部参数，结合有限阶正规形、混合算子的正则化和 Newton 迭代。
+  - paper_id: arxiv:2612.18816
+    signal_date: '2026-12-14'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.PS/2026-12-14?abs=False&page=1
+    reading_note:
+      lead: 格点几何会改变聚焦离散三次 NLS 基本驻波的稳定性分支。Lieb 格子上两个不等价的中心格点给出不同的变化路径。
+      detail: 在所考察的有限格子和参数范围内，中心取高配位格点的分支出现三处功率极值，并因额外的本征值穿越发生五次稳定性切换。
+      method_scope: 作者比较十种二维和三维格子。反连续极限附近有解析稳定性结果，远离该极限的分支由数值延拓与谱计算得到。
+  - paper_id: arxiv:2612.18992
+    signal_date: '2026-12-14'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/math.CO/2026-12-14?abs=False&page=1
+    reading_note:
+      lead: 周期平面二聚体模型的同一个 tau 函数，既能写成有限子图上的配分函数，也能写成谱曲线 Jacobian 上的 theta 函数。
+      detail: 相应双线性恒等式在组合表示中推广了 Kuo 图凝聚公式，在几何表示中则是 Fay 三割线恒等式。
+      method_scope: 从周期二分图的 Kasteleyn 矩阵和边界条件确定线丛，再取其上同调行列式中的典范元素。
+  - paper_id: arxiv:2612.18999
+    signal_date: '2026-12-14'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - asymptotics
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-14?abs=False&page=1
+    reading_note:
+      lead: KdV 色散激波渐近分析中，描述椭圆波慢变参数的两分量常微分方程组可以化为线性超几何方程。
+      detail: 作者得到带两个本质常数的局部通解和两个函数独立的第一积分，并找出与 Kudashev 方程局部等价的不变曲面。
+      method_scope: 约化使用定义波形的三次多项式的根和第二类 Abel 积分，退化解曲线单独讨论。
+  - paper_id: doi:10.1016/j.optcom.2026.134052
+    signal_date: '2026-12-14'
+    signal_type: journal-publication
+    directions:
+    - waves
+    - spectral
+    event_source: https://www.sciencedirect.com/science/article/pii/S0030401826011922
+    reading_note:
+      lead: 二维纯 Kerr 莫尔晶格中，保持四阶衍射的角平均强度不变，调节混合导数项依然可以重塑完整带隙，并改变多极孤子的稳定性。
+      detail: 单峰、对角偶极和涡旋四极分支存在稳定区间。轴向偶极与无涡旋四极分支在所考察的代表点不稳定。
+      method_scope: 作者结合 Bogoliubov–de Gennes 谱计算与含噪声扰动的直接传播模拟，比较偶极取向和四极相位绕转的作用。结论限于所研究的带隙和参数范围。
+  - paper_id: arxiv:2410.01764
+    signal_date: '2026-12-15'
+    signal_type: major-revision
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/cond-mat.stat-mech/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 一维矩阵随机热方程有显式不变测度，其弱噪声问题可借助虚时间矩阵 NLS 的逆散射研究短时大偏差。
+      detail: 作者还计算矩阵随机热方程的二阶矩和矩阵 log-Gamma 聚合物平稳轮廓的精确 Lyapunov 指数，并展开从离散模型到连续方程的极限。
+      method_scope: 对连续、半离散和离散的矩阵模型，文中分别构造弱噪声 Lax 对，配合动力学作用量上的涨落耗散变换确定不变测度。
+  - paper_id: arxiv:2508.19216
+    signal_date: '2026-12-15'
+    signal_type: major-revision
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 一维散焦 Gross–Pitaevskii 系统在亮分量质量充分小且满足文中能量条件时，存在固定动量与质量的暗亮孤子。
+      detail: 行波以次音速传播，分量的模具有对称性和径向单调性。亮分量的质量上界依赖暗分量的修正动量与耦合参数。
+      method_scope: 作者在固定亮分量质量和暗分量修正动量的双重约束下求能量极小，利用对称递减重排和集中紧性控制极小化序列。
+  - paper_id: arxiv:2605.10309
+    signal_date: '2026-12-15'
+    signal_type: major-revision
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 在空间齐次乘性噪声下，一类随机 NLS 解的 \(L^2\) 质量沿几乎每条样本路径指数衰减，而每个有限时刻的期望质量保持不变。
+      detail: 连续平方可积鞅的二次变差密度允许随机并依赖时间。该密度具有一致正下界时，可保证确定的衰减率严格为正。
+      method_scope: 作者将方程重标度成带时间依赖势的随机方程，证明整体存在唯一性。逐路径长期衰减仍容许短时间放大。
+  - paper_id: arxiv:2605.18651
+    signal_date: '2026-12-15'
+    signal_type: major-revision
+    directions:
+    - spectral
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 作者从有限密度背景上的多暗孤子极限构造任意亏格暗孤子气，给出势的 Fredholm 行列式表示及相应的 Riemann–Hilbert 问题。
+      detail: 亏格 \(N\) 的气体在 \(x\to-\infty\) 时趋向同亏格有限带解，在 \(x\to+\infty\) 时趋向单位背景。
+      method_scope: 利用 Deift–Zhou 非线性最速下降法研究长时间行为。随 \(x/t\) 增大，解经历非调制区和调制区，亏格逐级降低，最终进入平面波区。
+  - paper_id: arxiv:2607.17613
+    signal_date: '2026-12-15'
+    signal_type: major-revision
+    directions:
+    - spectral
+    - structures
+    event_source: https://arxiv.org/catchup/hep-th/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 在平面 \(\mathcal N=4\) 超 Yang–Mills 理论的奇共形自旋扇区，BFKL 本征值在前两圈成立的厄米可分性于三圈失效。
+      detail: 关键要求是同一组亚纯函数同时适用于所有奇自旋。作者比较相邻奇自旋处的极点，排除三圈源项的相应有限乘积和表示。
+      method_scope: 通过自旋与标度维数组成的波动方程，作者把源项的障碍传给本征值，为可积性是否足以推出这种可分性给出反例。
+  - paper_id: arxiv:2609.28034
+    signal_date: '2026-12-15'
+    signal_type: major-revision
+    directions:
+    - waves
+    - structures
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 周期双分量 Camassa–Holm 系统的局部能量平衡含有速度与密度混合增量产生的缺陷项。
+      detail: 在基本能量界外，若 \(u_x,\rho\in L^p_t L^q_x\)，其中 \(1/p+2/q=1\)、\(3\le q\le\infty\)，则可得能量守恒。
+      method_scope: 作者在分布意义下计算缺陷，再将满足条件的弱解与周期守恒演化对应，由此得到指定正则性类别内的唯一性充分条件。
+  - paper_id: arxiv:2609.39891
+    signal_date: '2026-12-15'
+    signal_type: major-revision
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 对毛细重力 Boussinesq 系统，在二维 \(\epsilon\sim\mu\) 的尺度下，即使不加非空化条件也能得到 \(\epsilon^{-1}\) 阶的存在时间。
+      detail: 加入非空化条件后，寿命下界的指数可任意接近 \(3/2\)。在四维及以上，作者给出不依赖波长参数 \(\mu\) 的 \(\epsilon^{-2}\) 阶下界。
+      method_scope: 对充分正则的初值，证明结合能量估计和波型或 Schrödinger 型色散衰减估计，允许振幅参数与波长参数相互独立。
+  - paper_id: arxiv:2610.39146
+    signal_date: '2026-12-15'
+    signal_type: major-revision
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 色散符号为 \(\log\lvert\xi\rvert^2\) 的 NLS 在文中幂次范围内有双向散射解，其质量可预先指定，临界 Besov 范数任意大，能量任意低。
+      detail: 构造把相互分离的散射波包作非线性叠加，说明该色散下仅凭负能量不足以推出有限时爆破。
+      method_scope: 散射构造要求小波包满足相应的临界空间估计。对散焦方程，作者另以紧性得到任意有限幂次 \(p>1\) 下的整体弱解，并在 Sobolev 理论适用时证明弱强唯一性。
+  - paper_id: arxiv:2612.19162
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - structures
+    event_source: https://arxiv.org/catchup/cond-mat.stat-mech/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 零磁场、无能隙 XXZ 链中，一段长区间内自旋全部向上的稀有涨落具有显式的时空流体力学描述。
+      detail: 作者求出向下自旋的密度和虚时间流，并确定完全极化的冻结区边界。瞬子作用量恢复了已知的空串概率首阶衰减率。
+      method_scope: 这一构造将原本用于 Galilei 不变流体的计算推广到不具该对称性的相互作用自旋链。
+  - paper_id: arxiv:2612.19601
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - spectral
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 含时正弦核行列式在临界射线附近的相变阶数取决于耦合参数，过渡行为由 Painlevé IV 的特殊解描述。
+      detail: 固定 \(0<\lvert\gamma\rvert<1\) 时，在 \(x=\pm2t\) 处出现二阶相变。取 \(\gamma=\pm1\) 时，对应的 \(x=\mp2t\) 处出现四阶相变。
+      method_scope: 通过 Riemann–Hilbert 问题和非线性最速下降法，作者证明所需的 \(\sigma\) 形式解在相关直线上无极点，并给出渐近与连接公式。
+  - paper_id: arxiv:2612.19700
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/cond-mat.mes-hall/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 双轴反铁磁体中，外场下九十度畴壁的静态轮廓可由逐点求解的三次方程描述。
+      detail: 这一表示给出畴壁边界、中心饱和场和宽度的解析公式，并把宽度与自旋波谱联系起来。
+      method_scope: 作者从受迫 sine-Gordon 方程出发，用原子尺度模拟检验预测，参数范围延伸到临界鞍结分岔附近。
+  - paper_id: arxiv:2612.20087
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - waves
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 椭圆孤子的负阶色散关系可由离散 AKP 方程的斜向连续极限导出。
+      detail: 关键是把全离散二维 Toda 方程写成离散 AKP 的斜向形变，从而辨认负阶时间的作用。
+      method_scope: 推导同时考察离散方程和相应椭圆孤子的极限。
+  - paper_id: arxiv:2612.20393
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - waves
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 对于两大类 Hirota 双线性符号，整个色散簇上的三孤子条件已经蕴含所有 \(N\ge3\) 的多孤子条件。
+      detail: 一类是任意维数的不可约多项式，另一类是没有一次因子的二元多项式。后一类中，三孤子条件还排除了重因子。
+      method_scope: 结论要求符号为非常数偶多项式，且条件在完整色散簇上成立。在单个不可约分支上检验的问题另行处理。
+  - paper_id: arxiv:2612.20705
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - asymptotics
+    event_source: https://arxiv.org/catchup/cond-mat.stat-mech/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 弱非对称零程过程中，初始粒子团向释放点右侧输运的质量比例具有可显式求出的累积量生成函数和大偏差率函数。
+      detail: 宏观涨落方程组成可积 Levi 系统，逆散射给出完整统计量。所得生成函数具有 Poisson 二项型结构。
+      method_scope: 初始 \(N\) 个粒子集中在单一格点，微观非对称参数取 \(1/N\) 量级，研究大粒子数和长观测时间下的涨落。
+  - paper_id: arxiv:2612.21373
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 对 \(b>1\) 的 b 族方程，初始动量为与峰子同号的有限测度时，峰子在 \(H^1\cap L^1\) 中轨道稳定。
+      detail: 若扰动还不增加动量的总变差，只要求初始 \(H^1\) 距离充分小便可得到相同结论。
+      method_scope: 证明估计单侧矩，允许通过平移跟踪峰的位置。结论对实线上相应的整体解成立。
+  - paper_id: arxiv:2612.21411
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - structures
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 对共享同一空间谱问题的 AKNS 等谱流，作者把量子正散射、谱相位演化和离散 GLM 方程求解结合起来。
+      detail: 在固定空间区间上，中点 Strang 分裂给出二阶正散射传播。数值算例覆盖无反射孤子及有连续辐射的 mKdV 解。
+      method_scope: 取快速衰减初值和紧约化。离散散射数据仍由经典算法处理，GLM 系统也先在经典端组装。误差比较使用理想态矢模拟。
+  - paper_id: arxiv:2612.21426
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - structures
+    event_source: https://arxiv.org/catchup/quant-ph/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 一类可化为标准 KdV 的变系数方程可以在散射域直接推进时间，再映回原来的物理变量。
+      detail: 作者分别用量子奇异值变换求解正问题的 Lippmann–Schwinger 方程和反问题中求导后的 Marchenko 方程。
+      method_scope: 文章给出有限网格误差界和计算复杂度估计，数值检验从小规模线路扩展到较大网格模拟。
+  - paper_id: arxiv:2612.21559
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - waves
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 作者给出三类 DNLS 椭圆波的完整稳定性谱，并判定了每个正整数 \(P\) 所对应的次谐波稳定性。
+      detail: A 型谱稳定。B 型对同周期扰动稳定，周期倍数充分大时失稳。C 型在一类参数下对所有倍周期都失稳，另一类则有显式的稳定倍数上界。
+      method_scope: 从亏格一 Kaup–Newell 谱曲线出发，用平方本征函数和 Floquet 乘子求谱。这里考察线性化谱，允许的扰动周期为基波周期的 \(P\) 倍。
+  - paper_id: arxiv:2612.21901
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 对带移动杂质的一维散焦 Gross–Pitaevskii 方程，当亚声速速度充分接近声速时，不存在所研究的定态解。
+      detail: 这一结论来自解的模的尖锐先验下界。在另一个存在性条件下，作者得到局部极小解和山路型解两支。
+      method_scope: 杂质可由有限正 Borel 测度描述，存在性论证无需限定其支集。边界条件取无穷远处非零。
+  - paper_id: arxiv:2612.21993
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - spectral
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 可微初始轮廓下的 KPZ 不动点分布有新的 Fredholm 行列式公式，截断核的级数可获得超指数小的误差。
+      detail: 新核围绕平坦初值，按初始斜率展开为有序积分，并可表示为秩一算子的积分。
+      method_scope: 对单侧初始轮廓，作者证明该级数正是 Brownian 散射核的 Dyson 展开，推导使用沿轮廓图像迭代的镜像法。
+  - paper_id: arxiv:2612.22005
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 从窄楔初值演化得到的一个 KPZ 不动点，就能可测地确定整个上半平面上的有向景观。
+      detail: 在任意时间带上，只需知道这个随机函数在带内的增量。独立双边 Brownian 初值也具有相应的重构性质。
+      method_scope: 作者研究随机变分公式在特定初值下的可逆性。结论描述信息能否确定整个随机场。
+  - paper_id: arxiv:2612.22176
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 实线上聚焦 Calogero–Moser 型 DNLS 在 Hardy 空间 \(L^2_+\) 中的尖锐散射质量阈值为 \(2\pi\)。
+      detail: 低于阈值的解双向散射。恰在阈值时，双向散射等价于初始 Lax 算子无本征值，有本征值时解为行进或静止孤波。
+      method_scope: 作者显式给出散射算子。阈值以下，初值到入射态和出射态的映射均为实解析微分同胚。恰在阈值的散射解，其入射态与出射态正交。
+  - paper_id: arxiv:2612.22253
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 在单位背景、零载频下，聚焦 Calogero–Moser 型 DNLS 有初始密度相同、传播方向相反的反暗波，两支的轨道稳定性不同。
+      detail: 左行支稳定，右行支不稳定。作者构造保持相对背景的 \(L^2\) 范数、在 \(H^2\) 中任意小的扰动，消去右行支对应的嵌入本征值。
+      method_scope: 稳定性分析限定在文中的手性初值类。另对有界且导数平方可积的行波，作者证明两端极限相同，并刻画非零背景下的单极点有理轮廓。
+  - paper_id: arxiv:2612.22410
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 一维散焦 NLS 在非线性次数严格介于 \(13/5\) 与 3 之间时，具有唯一渐近轮廓的 \(L^2\) 修正散射结论。
+      detail: 初值可以有零点，无需对其模施加多项式下界，也无需空间导数。
+      method_scope: 小性条件放在带二次空间权的 \(L^2\) 范数上，长期行为包含长程非线性导致的相位修正。
+  - paper_id: arxiv:2612.22571
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - structures
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: Kawahara 方程从零解分岔出的小振幅空间准周期行波，可以在指定两个波数的条件下严格构造。
+      detail: 作者还计算了从非零振幅周期行波分出的另一类准周期波，并针对小除数导致的各向异性设计 Fourier 谱方法。
+      method_scope: 存在性证明使用带参数的 KAM 定理，取波数 1 和满足 Diophantine 条件的 \(k>1\)。第二类分支由数值计算研究。
+  - paper_id: arxiv:2612.22830
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 对任意 \(d\ge2\)，双幂 NLS 正解的质量在整个存在区间内随 Lagrange 乘子严格单调，覆盖质量临界端点。
+      detail: 结果给出 Lewin–Rota Nodari 猜想第一部分的证明，并包含 Thomas–Fermi–Dirac–von Weizsäcker 模型的相应指数。
+      method_scope: 结论要求 \(1<q<p\) 且 \(q\le1+4/d\)，讨论的是正解族的质量曲线。
+  - paper_id: arxiv:2612.22858
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 半空间 KPZ 的起终点远离边界时，作者给出重标度后的随机场收敛到全空间有向景观的尖锐条件。
+      detail: 在吸引边界参数与距离同步增长的临界尺度，单点涨落可从 GUE Tracy–Widom 分布转为高斯分布。
+      method_scope: 研究取窄楔初值与 Neumann 边界，证明结合平移不变性和路径交叉不等式。
+  - paper_id: arxiv:2612.22922
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 从固定空间尺度观察一维聚焦 NLS 的无限体积极限，孤子凝聚前后会出现参数不同的 Ornstein–Uhlenbeck 测度。
+      detail: 高于临界耦合强度后，正比例的质量集中到单个孤子中，而孤子移向空间无穷远。局部极限因而刻画剩余的辐射背景。
+      method_scope: 考虑带质量截断的 Gibbs 测度，非线性为 \(\lvert u\rvert^{p-2}u\)，其中 \(2<p<6\)。结论描述临界标度下的统计极限。
+  - paper_id: arxiv:2608.12983
+    signal_date: '2026-12-16'
+    signal_type: major-revision
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 三分量二次耦合 NLS 有带两个频率参数的孤波基态，可取频率的条件依赖系统的共振结构。
+      detail: 作者用双频驻波给出混合 Sobolev 空间中的整体适定性阈值，其中一个分量只要求齐次一阶正则性，另两个分量取非齐次一阶空间。
+      method_scope: 文中还改进振荡初值的整体适定性结果，并在速度参数足够小时证明基态集合的轨道稳定性。
+  - paper_id: arxiv:2612.23113
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 在单位圆周的大尺度描述中，一维聚焦三次 NLS 与聚焦 mKdV 的 Gibbs 测度在显式耦合阈值两侧有不同极限。
+      detail: 低于阈值时得到白噪声。高于阈值时，部分质量凝聚为单个孤子，极限为方差较小的白噪声与独立随机 Dirac 项之和。
+      method_scope: 作者在质量截断和参数临界标度下分析配分函数。对三次 NLS，所得极限提供了新的候选不变状态。
+  - paper_id: arxiv:2612.23157
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/hep-th/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 四维 Chern–Simons 理论的一类轨形约化同时产生边界反射矩阵和体内散射矩阵，反射对谱参数的作用取决于旋转阶数的奇偶。
+      detail: 偶数阶产生非平凡对合，奇数阶保持谱参数不变。阶数大于二时，体内 R 矩阵也受到修正。
+      method_scope: 偶数阶的微扰计算检验到 \(\hbar^2\) 阶。在李代数和表示满足额外滤过条件时，经典矩阵的指数化给出精确解。
+  - paper_id: arxiv:2612.23334
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AG/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 具有奇数阶零点的一类补全二次 Masur–Veech 体积，其生成级数是 KdV 层级某个 tau 函数的对数。
+      detail: 作者据此求得补全和通常两种体积的大亏格极限，处理相应的 ADGZZ 猜想。
+      method_scope: 通过把体积与最高阶 Chiodo 类联系起来，文章还导出辅助参数的单项式性质及跨墙公式。
+  - paper_id: arxiv:2612.23425
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 二维 \(\phi^4\) 平面扭结受到适当的小扰动后，内模的总能量趋于零，完整扰动在能量空间中散射到线性化解。
+      detail: 内模对应沿畴壁传播的宽度振荡。在线性化演化中它的能量守恒，衰减来自非线性动力学。
+      method_scope: 扰动需有有限能量且关于畴壁横向为奇函数。内模沿壁的一维色散是证明需要处理的困难。
+  - paper_id: arxiv:2612.23493
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 散焦广义 KdV 方程中，连接双阱势相邻零点的扭结在一个显式正性条件下具有能量空间渐近稳定性。
+      detail: 判据覆盖幂次 \(p\ge3\)、任意正波速的幂型非线性，也可用于部分三次与五次混合模型。
+      method_scope: 对势函数 \(W\)，要求在两个零点之间有 \(3(W')^2/(2W)-2W''>0\)。
+  - paper_id: arxiv:2612.23660
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - structures
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 作者从 Airy 线系综占据测度的大偏差原理导出 KP-II 零色散极限，同时确定解和解的平方的弱极限。
+      detail: 平方的极限与极限的平方之差为非负缺陷测度。对抛物型激波，作者确定了这一差值为正的区域。
+      method_scope: KP-II 部分取光滑紧支撑初值。对 KdV，相应结论覆盖全部实值 \(L^2\) 初值，并在有界紧支撑条件下给出谱表示。
+  - paper_id: arxiv:2612.24146
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - waves
+    event_source: https://arxiv.org/catchup/cond-mat.dis-nn/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 有噪声的光纤孤子列可使群速度匹配的探测脉冲在时间方向发生 Anderson 局域化。
+      detail: 弱无序时，局域长度按噪声振幅的负二次方变化。相同相对振幅下，定时抖动比能量噪声引起更强的局域化。
+      method_scope: 作者把探测波方程化为带孤子势垒阵列的 Schrödinger 问题，计算 Bloch 能带和 Lyapunov 指数，再以分步传播模拟检验。
+  - paper_id: arxiv:2612.24196
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - waves
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 二维空间的 Estévez–Prada 方程有适用于任意正整数 \(N\) 的多孤子表示，三个 tau 函数同时满足全部双线性方程。
+      detail: 作者用 Sylvester 方程中的 Cauchy 矩阵统一构造各阶解，给出实值和光滑性的参数条件。
+      method_scope: 在相应实参数条件下，所得表达式处处光滑。代回原方程还要求 \(u_z\neq0\)。
+  - paper_id: arxiv:2612.24236
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 在由谱结构约束传播的波导中，导模之间的散射数据能确定包含扰动的条带以外的预解式。
+      detail: 作者构造带对数阻尼的高能波包，把进一步恢复介质扰动的问题转化为射线变换求逆。
+      method_scope: 数据需要覆盖无界的能量集合，并要求未扰动算子满足模态完备性和成对可观测条件。
+  - paper_id: arxiv:2612.24456
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 一类退化 Painlevé 层级的全部 Hamilton 量都能从同一个有理函数的 Laurent 系数恢复。
+      detail: 消去标量与仿射形变方向后，独立形变参数的数目和正则变量的对数都等于一般谱曲线的亏格 \(g\)。
+      method_scope: 考虑球面上的二阶有理联络，无穷远处有任意阶分歧不规则极点，有限极点不分歧。重构使用表观奇点处的插值。
+  - paper_id: arxiv:2612.24459
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - structures
+    event_source: https://arxiv.org/catchup/hep-th/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 任意长度 \(L\) 的周期自旋 1/2 XYZ 链，其 Q 系统可写成 \(L-1\) 个未知数的 \(L-1\) 个多项式方程。
+      detail: 一个椭圆曲线或其双覆盖上的 Wronskian 条件给出方程组，能量和动量的计算无需 theta 函数。
+      method_scope: 一般耦合下作者给出代数计数和完备性论证提纲，数值核对到 \(L=20\)。椭圆单位根处的补充关系仍属提议。
+  - paper_id: arxiv:2612.24577
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 作者把可积核 Fredholm 行列式所满足的辅助微分方程的推导归结为两种非交换算子重写规则。
+      detail: 在圆酉系综的体区极限和 Laguerre 酉系综的硬边极限中，算法分别算出前三个有限尺寸修正项。
+      method_scope: 计算采用非交换算子代数，文章附有 SageMath 实现。
+  - paper_id: arxiv:2612.24610
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - waves
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 二维和三维环面上，具有吸引二体相互作用的巨正则玻色 Gibbs 态在高温极限下导出聚焦 Hartree Gibbs 测度。
+      detail: 作者同时证明相对配分函数以及任意固定阶约化密度矩阵的收敛。
+      method_scope: 研究处理吸引相互作用下量子粒子数的重标度及其高维发散问题。
+  - paper_id: arxiv:2612.24769
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 半离散双曲方程若已知若干广义对称，求 Lax 对时的一组非线性微分差分方程可改为线性代数方程。
+      detail: 待求量是线性化方程的 Laplace 序列约化系数，这一步决定了能否从线性化系统构造谱问题。
+      method_scope: 作者在 Garifullin 分类的 S1 和 S14 两个方程上构造了 Lax 对及连续、离散两个方向的递推算子。
+  - paper_id: arxiv:2612.24938
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 这份研究公告给出方形环面上散焦三次 NLS 的光滑解构造，其所有 \(s>1\) 的 \(H^s\) 范数都随时间趋于无穷。
+      detail: 存在与 \(s\) 无关的同一时间序列，使范数的对数增长指数达到 \(s-1\)。作者还给出任意光滑解对应的多项式增长上界。
+      method_scope: 公告列出定理和论证思路，完整证明另见文中引用的长稿。尖锐增长率是在该时间序列上取得的。
+  - paper_id: arxiv:2612.24996
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 在有限深无旋重力水波的光滑 Stokes 分支上，作者证明了任意振幅范围内的一般性谱不稳定。
+      detail: 高频近似本征值交叉由伪微分方法定位，交叉附近能否失稳由依赖背景波的解析指标刻画。
+      method_scope: 结论允许例外参数。对一般小振幅波，作者进一步证明无穷多个由相反 Krein 符号碰撞产生的不稳定区可以同时出现。
+  - paper_id: arxiv:2612.25003
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/physics.flu-dyn/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 深水交叉波列的两类调制不稳定性中，有一类允许把单列波的包络动力学精确约化为标量 NLS。
+      detail: 在该约化下，另一包络的作用可由相位变换消去，最大增长率与交叉角无关。
+      method_scope: 结论限于耦合 NLS 中第二包络模长时空恒定的 Ib 类解。与 Euler、Zakharov 方程比较时，波陡增大会放大定量差异。
+  - paper_id: arxiv:2603.26493
+    signal_date: '2026-12-17'
+    signal_type: major-revision
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 当幂次对二阶色散为质量超临界、对四阶色散为质量次临界时，临界质量的能量基态可用混合 Gagliardo–Nirenberg 不等式的最优函数刻画。
+      detail: 其中一个充要判据同时要求最优函数具有临界质量，并满足一阶与二阶导数范数之间的比例约束。
+      method_scope: 幂次范围为 \(2+4/N<p<2+8/N\)。作者还给出一个使作用量基态与临界质量能量基态重合的频率。
+  - paper_id: arxiv:2612.25680
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/hep-th/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 作者证明已有的 Pfaffian 解对任意阶数都满足全部四个双线性 Ernst 方程。
+      detail: 证明给出任意阶 Hirota 导数的统一生成公式，还建立射影 Ernst 场与双线性提升之间的局部对应。
+      method_scope: 生成公式来自 Pfaffian 解的 Grassmann 表示。局部提升要求射影场满足微分相容条件。
+  - paper_id: arxiv:2612.25846
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 周期 Degasperis–Procesi 峰子对动量非负的整体弱解具有定量轨道稳定性。
+      detail: 作者先由守恒的动量总量固定比较峰子的振幅，再把轮廓能量不等式与二次能量守恒结合。
+      method_scope: 动量需为非负有限 Radon 测度。定量估计采用等价于周期 \(L^2\) 范数的度量，文中也给出 \(H^1\) 轨道稳定性。
+  - paper_id: arxiv:2612.26125
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 二维聚焦三次 Gross–Pitaevskii 方程在谐振阱和带正四次修正的势阱中，正驻波的质量对频率导数严格为正。
+      detail: 整个允许频率区间与从零到自由临界质量的开区间之间形成 \(C^1\) 微分同胚。
+      method_scope: 对 \(V(r)=r^2+\varepsilon r^4\)，允许区间左端由线性算子最低本征值的相反数确定，结果包括固定的任意 \(\varepsilon>0\)。
+  - paper_id: arxiv:2612.26427
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: Novikov 方程光滑孤波的轨道稳定性获得了完整的解析证明。
+      detail: 已有论证中依赖数值检验的两个条件，分别涉及 Hessian 的谱和一个参数积分的单调性。作者逐一给出解析验证。
+      method_scope: 谱分析使用动力系统方法，Vakhitov–Kolokolov 判据所涉及的积分可显式计算。结论针对光滑孤波。
+  - paper_id: arxiv:2612.26440
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: KdV–Burgers 振荡激波在大扰动下的 \(L^2\) 收缩参数区间由 \((1/4,1/2)\) 扩大到 \((1/4,5/2)\)，还得到渐近稳定性和代数收敛率。
+      detail: 分界参数由色散、黏性以及激波两端状态的落差共同决定，比较时允许随时间变化的平移。
+      method_scope: 新的加权 Poincaré 不等式利用最右下降段的形状，并一次性控制整个振荡尾部的贡献。
+  - paper_id: arxiv:2612.26475
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - spectral
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 对 \(\beta=2n\)、\(n\ge3\)，作者用矩阵 Painlevé II 方程给出 Tracy–Widom 分布的积分表示和双侧尾渐近。
+      detail: 在物理耦合 \(\rho=1/n\) 下，相应 \(2n\) 阶矩阵 Riemann–Hilbert 问题对所有实参数唯一可解。左尾公式还包括常数项。
+      method_scope: 作者通过改变耦合参数求粒子与 Hamilton 量的渐近，并给出使用 Hastings–McLeod 解和辅助线性系统的另一种表示。
+  - paper_id: arxiv:2612.26476
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 当一维三次 NLS 的非线性耦合由时间白噪声给出时，质量临界空间中的小初值具有整体时空估计和散射性质。
+      detail: 随机性进入非线性项的系数，方程仍保持质量临界的尺度结构。
+      method_scope: 作者采用实 Brownian 运动驱动的 Stratonovich 方程，初值在实线 \(L^2\) 中充分小。
+  - paper_id: arxiv:2612.26509
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - structures
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 通过初值 Lax 算子与移位构造的等距算子，可以区分圆周上三种可积方程的奇性机制。
+      detail: 其酉部分在 Benjamin–Ono 和散焦 Calogero–Sutherland 情形是平凡的，在聚焦 Calogero–Sutherland 情形为有限维，在 Burgers 情形则为绝对连续谱。
+      method_scope: 除了比较已有显式解公式，作者还证明一般的维数估计，用等距算子与下半有界自伴算子的交换子控制酉子空间维数。
+  - paper_id: arxiv:2612.26626
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 深水 Stokes 波接近极限高度时，最快纵向扰动的增长率经过重标度后趋于同一个正常数，与 Floquet 指数无关。
+      detail: 这解释了计算中最快的同周期和反周期扰动增长率接近的现象，并将比较推广到所有 Floquet 指数。
+      method_scope: 证明研究极限算子在右半平面的离散谱，用其谱界确定增长率首项，并对 Floquet 参数给出一致控制。
+  - paper_id: arxiv:2612.26677
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 二维环面上的三次 NLS 对任意光滑乘法势和任意 \(s>0\)、\(s\ne1\)，都可构造 \(H^s\) 范数增长指定倍数的解。
+      detail: 在 \(0<s<1\) 时，范数还能从任意小增长到任意大。
+      method_scope: 作者给出实现增长所需的时间估计，构造针对预先给定的增长目标。
+  - paper_id: arxiv:2612.26708
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 矩形格上有一般可积反射端的有理六顶点模型，其配分函数可写成几种不同的行列式。
+      detail: 改变基底分别得到 Kostov 型、Tsuchiya 型和修正的 Tsuchiya 型表示。
+      method_scope: 修正的代数 Bethe 拟设给出齐次线性方程组。左端对偶反射矩阵为秩一，上下边界态取自反射矩阵的本征向量。
+  - paper_id: arxiv:2612.26723
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/physics.optics/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 两台电泵浦量子点激光器的倏逝耦合可以同时产生反常色散窗口和选择脉冲间距的失稳机制。
+      detail: 在例外点附近，有限模数处的参量增益最大值决定孤子晶体的间距，重复频率和中心波长可电调。
+      method_scope: 作者在耦合 Fabry–Pérot 和环形激光器中观察到暗孤子及最高六阶孤子晶体，报告的梳齿间距为 24 至 428 GHz。
+  - paper_id: arxiv:2612.26818
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 一维离散 NLS 在随机势和准周期势下都有超多项式长时间的动力学局域化结果。
+      detail: 对局域初值，解的空间二阶矩在这一时间窗中保持一致有界。
+      method_scope: 结论针对弱非线性区间，时间尺度相对于非线性强度倒数增长得比任意固定幂更快。
+  - paper_id: arxiv:2612.26825
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 实线 Airy 方程的后向 Euler 离散核对每个固定步数都可积，但其 \(L^1\) 范数随步数按 \(n^{1/4}\) 增长。
+      detail: 在 \(p>4\) 时，核的 \(L^p\) 范数与时刻 \(nh\) 的连续核渐近等价。在临界点 \(p=4\) 处，四次方主项为 \(\log n/(24\pi^2 hn)\)。
+      method_scope: 作者给出各区间的显式常数。格式在 \(L^2\) 中具有压缩性，在 \(L^1\) 中迭代算子的范数却没有一致上界。
+  - paper_id: arxiv:2612.27129
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/math.AG/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 对一类 \(q\)-Painlevé 曲面，亏格零对数 Gromov–Witten 生成级数和镜像代数的 theta 基结构常数都绝对收敛。
+      detail: 镜像代数给出以光滑椭圆曲线为边界的平坦射影族。适当归一化后，级数的补全满足全纯反常方程和 Jacobi 变换律。
+      method_scope: 曲面上的反典范结点环 \(D\) 自交为零且数值有效，收敛条件为 \(0<\lvert\chi(D)\rvert<1\)。
+  - paper_id: arxiv:2612.27138
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - asymptotics
+    event_source: https://arxiv.org/catchup/cond-mat.stat-mech/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 确定性的 Floquet-PXP 模型可以用坐标 Bethe 拟设对角化，畴壁之间的成对散射还能导出热力学 Bethe 方程。
+      detail: 作者先引入保持可积性且使准粒子产生色散的扰动，再为扰动模型构造 Bethe 态。
+      method_scope: 分析考虑 Rydberg 约束扇区，三个真空态循环切换，连接它们的畴壁充当相互作用的准粒子。
+  - paper_id: arxiv:2612.27183
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - waves
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: NLS 的一种局域约化和三种非局域约化可以从同一复化弦模型的离散对称性导出。
+      detail: 在大自旋极限，四个不动点集给出 AKNS 层级的四类约化。第三个弦流还产生 KdV 以及局域和非局域 mKdV。
+      method_scope: 构造结合世界面反射、复共轭与转置。对同一模型作 Pohlmeyer 约化，还得到复 sine-Gordon 方程的八种约化。
+  - paper_id: arxiv:2612.27723
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 对广义 Degasperis–Procesi 方程，作者给出五组波破裂充分条件和显式寿命上界。
+      detail: 当非线性系数 \(1\le m\le4\) 时，只需一点满足 \(u'_0(x_0)<-\beta_0(m)\lvert u_0(x_0)\rvert\)。在 \(m=4\) 时系数恰为 1。
+      method_scope: 证明沿特征线控制振幅及斜率。单点条件无需全局范数，初值取在实线上的 \(H^s\)，其中 \(s>3/2\)。
+  - paper_id: arxiv:2612.27938
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 三维排斥型 Schrödinger–Poisson 系统在正常数密度平衡态附近的一类小局域扰动整体存在，并散射到线性化流。
+      detail: 低频线性衰减较慢，且二次相互作用的乘子在二维时空共振球面上不消失。
+      method_scope: 经 Madelung 变换转为拟线性流体系统，分别用带权高阶能量估计和适应共振几何的双线性估计控制导数项与共振项。
+  - paper_id: arxiv:2612.28064
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 三维聚焦三次五次 NLS 有径向解恰好在预先指定的 \(m\) 个环上爆破。
+      detail: 这些爆破环遵循双对数律，构造允许同时指定多个环。
+      method_scope: 方程的三次和五次项均为聚焦型。结论给出特定爆破解的存在性。
+  - paper_id: arxiv:2612.28363
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.PS/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 二维共振驱动的散焦耗散 NLS 在双稳区内有随驱动移动的亮局域波。它们对方位角扰动稳定，却有一个径向不稳定模。
+      detail: 随峰值密度接近均匀高密度态，径向模的增长率变小，因而可观察到长寿命亚稳结构。
+      method_scope: 作者以 Bogoliubov–de Gennes 谱计算、二维直接模拟和参数延拓研究稳定性，并演示了通道中绕流激发的过程。
+  - paper_id: arxiv:2612.28668
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 可积的良性 KBK 系统中，音速孤子在一类受限扰动下轨道稳定，但存在任意接近它且会在有限正时间爆破的光滑初值。
+      detail: 构造出的初值与孤子具有完全相同的能量和动量。该孤子也并非固定动量下能量的局部极小点。
+      method_scope: 音速端点只有代数衰减，通常的 Grillakis–Shatah–Strauss 判据在此退化。稳定结论还要求扰动属于文中规定的类别。
+  - paper_id: arxiv:2612.28709
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 圆酉系综中特征多项式及其一阶导数的联合矩所对应的 Painlevé III′ tau 函数满足 Toda 格子方程。
+      detail: 对每个实参数 \(s>-1/2\)，递推沿 \(s\) 的单位正向平移成立。在非负整数处，由两个初值可恢复 Bessel 行列式公式。
+      method_scope: 作者从极限 Riemann–Hilbert 问题直接推导递推，并明确给出其变形 tau 函数与 Bertola–Mo 等单值 tau 函数的关系。
+  - paper_id: arxiv:2612.28779
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 对多种浅水波模型，色散估计能在合适的参数范围内把存在时间延长到双曲时间尺度之外。
+      detail: 一批一维标量模型的寿命下界达到 \(\mu^{1/3}\epsilon^{-4/3}\)，其中 \(\mu\) 刻画浅水程度，\(\epsilon\) 刻画非线性强度。
+      method_scope: 作者结合能量估计和 Strichartz 估计，还分别处理二维完全对称的 \(abcd\) 系统及经典 Boussinesq 系统。
+  - paper_id: arxiv:2612.28919
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 质量临界的格点 NLS 在边长趋零时，要让一族正的归一化山路解收敛到指定频率的连续正解，质量也必须随网格变化。
+      detail: 适当选取解后，强收敛的充要条件为 \((\mu_*-\mu)/\sigma^2\to c_d\omega\)，其中 \(\sigma\) 是重标度边长，\(\omega>0\) 是目标频率。
+      method_scope: 作者用有限维约化算出常数 \(c_d>0\)。固定质量时，相应延拓无法在 \(H^1\) 中强收敛到该正解。
+  - paper_id: arxiv:2612.29027
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - waves
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 作者用负定各向同性子空间的最大维数估计 Hamilton 算子的不稳定谱，并由此给出参数驱动阻尼 NLS 的显式谱稳定区。
+      detail: 无阻尼时，越过首次失稳阈值便有一组四个单本征值离开实轴和虚轴。
+      method_scope: 几何上界使用有限负 Morse 指数和本质正性。自伴算子束给出变分刻画，应用中的稳定区覆盖 \(1\le\kappa<2\) 和任意非负阻尼。
+  - paper_id: arxiv:2612.29030
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 一阶 Ferapontov 型 Hamilton 算子与二阶或三阶齐次算子的相容性，可在射影倒易变换下保持。
+      detail: 作者给出二阶情形的相容条件和度量结构公式，并在三阶情形辨认出一个冗余条件和一个独立条件。
+      method_scope: 证明追踪弱非局部双向量的变分 Schouten 括号。保持 Ferapontov 型结构所用的变换密度须由尾项对应的流守恒。
+  - paper_id: arxiv:2609.26424
+    signal_date: '2026-12-21'
+    signal_type: major-revision
+    directions:
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-21?abs=False&page=1
+    reading_note:
+      lead: KPZ 上尾场减去条件点高度后，其非负时间部分的有限维分布等同于从布朗楔形初值出发的 KPZ 不动点。
+      detail: 含负时间的联合分布可由同一演化作显式指数倾斜得到。按终端高度倾斜后，在终点重新居中的空间轮廓又服从布朗楔形分布。
+      method_scope: 证明结合有向景观的变分公式和布朗比较估计。沿峰后内侧交界 \(x=-t\) 再次缩放，出现左半线支撑的半布朗初值。
+  - paper_id: arxiv:2612.29791
+    signal_date: '2026-12-21'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-21?abs=False&page=1
+    reading_note:
+      lead: 椭圆边界 KZ 联络的每个解经过标量归一化后，都满足相互作用陀螺模型的非定态 Schrödinger 方程。
+      detail: 构造还把 Calogero–Inozemtsev 系统的矩阵值 Lax 对推广到量子和非自治情形，后者描述多粒子 Painlevé VI 系统。
+      method_scope: 作者使用 BC 型结合 Yang–Baxter 方程，并将椭圆 r 矩阵与变换后的边界 K 矩阵配对。
+  - paper_id: arxiv:2612.30116
+    signal_date: '2026-12-21'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-21?abs=False&page=1
+    reading_note:
+      lead: 二维 KPZ 临界窗中的非高斯极限场对一类非二次增长律仍然适用，四次项只将临界参数平移 \(8\pi\kappa_*\)。
+      detail: 作者还在每个固定点构造关联聚合物的随机端点分布，用它刻画极限高度对初始曲面的响应。
+      method_scope: 增长律须光滑、偶、一致凸且 Hessian 有界。四次项的 Hessian 在归一化平稳高斯斜率下的均值须为 \(\kappa_* I\)。
+  - paper_id: arxiv:2612.30150
+    signal_date: '2026-12-21'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - asymptotics
+    event_source: https://arxiv.org/catchup/cond-mat.stat-mech/2026-12-21?abs=False&page=1
+    reading_note:
+      lead: 一维对称简单排斥过程的局部时间大偏差函数可由逆散射精确求出。
+      detail: 局部时间约束引入奇异源后，控制方程仍保持可积性。一个标度关系将完整统计的计算归结为观测点的终时密度。
+      method_scope: 结论针对从均匀平衡态出发的长时间极限，计算时无需重构最优演化的整个时空轨迹。
+  - paper_id: arxiv:2612.30810
+    signal_date: '2026-12-21'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-21?abs=False&page=1
+    reading_note:
+      lead: 半直线五次 gKdV 的解减去同初边值的线性解后，余项在空间及时间迹上均有额外光滑性。
+      detail: 对 \(0<s<3/2\) 且 \(s\ne1/2\)，可增益任意 \(0<\alpha<\min\{4s,1/2,3/2-s\}\) 阶正则性。
+      method_scope: 右半线给 Dirichlet 数据，左半线给 Dirichlet 与 Neumann 数据。作者在 \(b>1/2\) 的 Bourgain 空间中估计边界强迫算子。
+  - paper_id: arxiv:2612.30967
+    signal_date: '2026-12-21'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-21?abs=False&page=1
+    reading_note:
+      lead: 椭圆自旋 Calogero–Inozemtsev 模型的经典动力学 r 矩阵可以显式构造。
+      detail: 秩一约化给出含五个任意常数的无自旋 Lax 矩阵所对应的椭圆 r 矩阵。
+      method_scope: 作者也从四点椭圆 Gaudin 系统的二阶对称约化导出自旋模型的 Lax 矩阵，给出相应的 Hitchin 描述。
+  - paper_id: arxiv:2612.31035
+    signal_date: '2026-12-21'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-21?abs=False&page=1
+    reading_note:
+      lead: 一维等温离子 Euler–Poisson 系统的小振幅孤波具有线性渐近稳定性，辐射部分同时出现 Airy 型与高斯型轮廓。
+      detail: 两项分别为 \(t^{-1/3}\) 和 \(t^{-1/2}\) 阶，余项在 \(L^\infty\) 中为 \(O(t^{-2/3})\)。
+      method_scope: 零本征值嵌入本质谱。作者分离广义本征模，再为剩余演化构造畸变 Fourier 变换，估计只需初值具有多项式权。
+  - paper_id: arxiv:2612.31120
+    signal_date: '2026-12-21'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-21?abs=False&page=1
+    reading_note:
+      lead: 实线半波映射方程在整个能量空间对任意大小的初值整体适定。对在空间无穷远有极限的有限能量初值，作者还证明双向孤子分解。
+      detail: 分解中没有辐射项。对非有理初值，渐近展开包含无穷多个行进孤波。每个有限能量行波都有光滑有理轮廓。
+      method_scope: 目标空间为复 Grassmann 流形，包括二维球面。证明利用向量值 Hardy 空间上的显式公式、收缩半群的强稳定性和 Toeplitz 算子的谱。
+  - paper_id: arxiv:2612.31297
+    signal_date: '2026-12-21'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-21?abs=False&page=1
+    reading_note:
+      lead: 有界连通 Lipschitz 域上，对任意指定的正质量，Dirichlet 边界条件下的 NLS 有无穷多对变号驻波。
+      detail: 沿文中构造的序列，频率、能量和约束 Morse 指数分别渐近于 \(\lambda_k\)、\(c\lambda_k/2\) 和 \(k\)。\(\lambda_k\) 为第 \(k\) 个 Dirichlet 本征值，\(c\) 为指定质量。
+      method_scope: 非线性写作 \(\lvert u\rvert^{p-2}u\)，其中 \(p\ge2+4/N\)。在三维及以上还要求 \(p\le 2N/(N-2)\)。
+  - paper_id: doi:10.1063/5.0358514
+    signal_date: '2026-12-21'
+    signal_type: journal-publication
+    directions:
+    - waves
+    - structures
+    event_source: https://api.crossref.org/works/10.1063/5.0358514
+    reading_note:
+      lead: 在 Jacobi 椭圆函数 \(\mathrm{sn}\) 的周期背景上，作者显式构造了描述暗孤子与背景波相互作用的暗呼吸子。
+      detail: 从闭式表达式中可以求出传播速度、局域宽度，以及孤波相对于周期背景的位移。
+      method_scope: 先对散焦耦合可积无色散方程作 Darboux 变换，再利用倒易变换得到散焦短脉冲方程的暗呼吸子。
+  - paper_id: arxiv:2605.30657
+    signal_date: '2026-12-22'
+    signal_type: major-revision
+    directions:
+    - waves
+    - structures
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 周期中间非线性薛定谔方程对 \(s\ge1/2\) 的 \(H^s\) 大初值局部适定，初值 \(L^2\) 范数足够小时可延拓为整体适定。
+      detail: 利用连续 Calogero–Moser 方程的完全可积性，作者将相应先验控制推进到 \(s\ge1/4\)。这个指数对应先验界，局部适定性使用的指数仍为 \(1/2\)。
+      method_scope: 局部理论使用规范变换。文中还给出能量空间中的无条件适定性，以及水深趋于无穷时到连续 Calogero–Moser 解的收敛。
+  - paper_id: arxiv:2607.29332
+    signal_date: '2026-12-22'
+    signal_type: major-revision
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 对非紧度量图上的质量超临界 NLS，每个正质量都存在乘子为正、Morse 指数至多为二的正山路解，当且仅当至少一条半直线上没有非零平方可积的零能解。
+      detail: 如果每条半直线都存在零能束缚态，小质量时仍有此类解，大质量时则不存在 Morse 指数至多为二的正解。
+      method_scope: 非线性只作用于紧核，幂次 \(p>6\)，顶点满足 Kirchhoff 条件，势有界非负并在无穷远趋于零。
+  - paper_id: arxiv:2612.31819
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 带次线性阻尼的随机 NLS 在一维和二维紧致无边流形上具有整体适定性，解在 \(H^1\) 中均方指数衰减并几乎必然于有限时间消失。
+      detail: 在所给参数条件下，二维结论适用于任意 \(H^1\) 初值，无需小质量。次线性阻尼参数足够小时还包含部分质量超临界幂次。
+      method_scope: 证明用 Strichartz 估计处理二维问题中的非 Lipschitz 阻尼，避免对初值额外要求二阶正则性。
+  - paper_id: arxiv:2612.32145
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 二维无旋深水小振幅 Stokes 波具有局部实解析的强稳定和强不稳定流形。
+      detail: 取阈值 \(3\epsilon^2/10\) 时，在合适的周期域上两个流形各为实二维，在直线的局域扰动空间里各为无穷维。
+      method_scope: 固定相位后，作者用预解式估计补回不变性方程损失的导数，并用随时间变化的能量控制偏离流形的部分。阈值可以落在 Bloch 谱带内部。
+  - paper_id: arxiv:2612.33004
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/cond-mat.stat-mech/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 可积自旋链中，局部闭微分形式的外积期望值在非简并本征态上满足因子分解，由此得到相关函数的 Pfaffian 公式。
+      detail: 除了守恒荷密度与流组成的闭一形式，对耦合常数求导还产生闭二形式，扩充了原有的行列式表示。
+      method_scope: 作者用与对易守恒荷的交换子定义外微分，在自旋 1/2 XXZ 链中给出从 Bethe 根计算期望值的方法。
+  - paper_id: arxiv:2612.33021
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 三维散焦幂次 NLS 在临界正则性 \(3/4<s_c<1\) 时，只要解的临界齐次 Sobolev 范数一致有界，就能整体延拓并双向散射。
+      detail: 结论把同一指数区间的散射准则从径向初值推广到一般初值。
+      method_scope: 这里 \(s_c=3/2-2/p\)，非线性项为 \(\lvert u\rvert^p u\)。范数控制须在解的整个最大存在区间上成立。
+  - paper_id: arxiv:2612.33045
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - structures
+    event_source: https://arxiv.org/catchup/math.AG/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 线性 \(q\) 差分方程的一种 Riemann–Hilbert 对应，把 Laurent 多项式环上的差分模等价地描述为椭圆曲线上带两组滤过的全纯向量丛。
+      detail: 两组滤过分别记录解在零点和无穷远处的行为，各商因子是斜率严格递增的半稳定丛。
+      method_scope: 对 \(0<\lvert q\rvert<1\)，底曲线为 \(\mathbb C^*/q^{\mathbb Z}\)。作者证明了 Kontsevich 和 Soibelman 提出的这一对应。
+  - paper_id: arxiv:2612.33071
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 环面上的三次 NLS 即使控制只作用于局部区域，也能实现小时间全局可控性。
+      detail: 通过相位诱导的输运和局部阻尼，作者构造快速衰减的参考轨道，并在离散时刻实现所需的有效动力学。
+      method_scope: 证明结合高频返回法与 WKB 展开，以正规形和非线性光滑效应控制每轮演化，再用线性化系统的可观测性完成控制。
+  - paper_id: arxiv:2612.33077
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - waves
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 作者为两端具有不同振荡背景的 NLS 正散射问题设计了算法，能计算反射系数、非嵌入离散本征值、谱奇点及相应的归一化常数。
+      detail: 通过 Wronskian 搜索零点，再用局部辐角原理核对位置和重数。对传播过程求导可得到散射矩阵的导数。
+      method_scope: 在四个具有已知散射数据的算例中，无交换子 Magnus 方法表现出四阶收敛，Chebyshev 配点在光滑传播区间呈现谱收敛。
+  - paper_id: arxiv:2612.33384
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 实线上的超弹性杆方程在 \(\gamma>1\) 时，每个非零 \(H^s\) 初值都导致有限时间波破裂。
+      detail: 参数分界是尖锐的。在每个 \(\gamma\le1\) 下，方程都存在非平凡整体光滑解。
+      method_scope: 初值满足 \(s>3/2\)。作者把两条局部守恒律与一个卷积估计结合，得到波破裂的充要条件。
+  - paper_id: arxiv:2612.33464
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 对动力学标度下的随机初值，作者控制了一维 Benjamin–Ono 非线性演化与线性流之间的均方误差，时间达到动力学尺度并带对数修正。
+      detail: 估计不要求预先固定空间区域大小与非线性强度的比例，因而能比较不同的联合极限。
+      method_scope: 证明从 Gérard 的显式解公式出发，结合迭代积分的几何分析与随机矩阵方法处理一维共振。
+  - paper_id: arxiv:2612.33481
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/math.RT/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 作者在泛包络代数对 Joseph 理想的商中，构造了极小幂零轨道上 Tu 可积系统的两两交换量子 Hamilton 量。
+      detail: 各类型中次数至多为三的 Hamilton 量均可用 PBW 对称化提升，除 \(E_7\) 和 \(E_8\) 外这已给出完整的量子可积系统。
+      method_scope: 对两个例外类型，作者以反复 Poisson 括号恢复经典 Hamilton 量，再构造从 Yangian 到该商代数的满同态证明交换性。
+  - paper_id: arxiv:2612.33524
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 二维和三维原点带点相互作用的 NLS 在低频区存在无穷多个径向弱驻波，其中有一个在所有非平凡径向弱解中使能量最小。
+      detail: 以 \(-\omega_\alpha\) 表示点相互作用 Laplace 算子的负本征值。频率低于 \(\omega_\alpha\) 时二次型不定，等于它时二次型具有非平凡核。
+      method_scope: 结果针对一类聚焦非线性和 \(0<\omega\le\omega_\alpha\)。所得解在原点均有奇性。
+  - paper_id: arxiv:2612.33739
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    event_source: https://arxiv.org/catchup/math.OC/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 从二次谐波频率分辨光学门控迹线反演超短脉冲，可转化为复对称矩阵上的凸恢复问题。
+      detail: 作者给出保证精确恢复的对偶证书条件，并识别半频带调制及抽取部分延迟后出现的符号歧义。
+      method_scope: 理论保证有带宽和证书条件。完整迹线与稀疏延迟下的成功率来自包含初始化、凸优化和局部精修的数值实验。
+  - paper_id: arxiv:2612.33905
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 将有限树引入自旋状态空间，可构造满足星三角关系的方格可积边模型，树的几何结构还会显著改变热输运。
+      detail: 统一无穷温下每格点的能量方差后，热 Drude 权重高温展开的首项系数在平衡树上按 \((\log N)/N\) 缩放，在路径上按 \(N^{-4}\) 缩放。
+      method_scope: 作者显式给出 Boltzmann 权重，再对相应量子自旋链计算高温系数。\(N\) 表示自旋状态数。
+  - paper_id: arxiv:2612.34052
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 沿一条非负涡量的隆起孤立波分岔支，分支参数趋于无穷时总能提取收敛到非平凡极限孤立波的子列。
+      detail: 极限自由面为对称的全局图像，唯一驻点在波峰。作者排除了水平切线，证明波峰内角恰为 \(120^\circ\)。
+      method_scope: 显式流力恒等式给出波幅和 Froude 数的一致界，极限保留远场无量纲剪切流。
+  - paper_id: arxiv:2612.34581
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 作者证明了有限水深极限 Stokes 波的凸性猜想。
+      detail: 证明将波峰处的局部几何与其余区域的椭圆方程估计联系起来。
+      method_scope: 核心工具是对特选辅助函数应用椭圆极大值原理，并在波峰附近作局部渐近分析。
+  - paper_id: arxiv:2612.34753
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 在任意维实空间上，散焦质量次临界 NLS 的带权散射范围可以延伸到 Strauss 指数以下。
+      detail: 初值在 Fourier 不变的带权 Sobolev 空间 \(\Sigma_n\) 中可以任意大，可容许的非线性幂次范围显式依赖初值大小。
+      method_scope: 作者建立单时刻判据，由此得到 Galilei 生成元的一致控制和 \(\Sigma_n\) 中的散射。
+  - paper_id: arxiv:2612.35198
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 对每个大于 4 的偶整数 \(k\)，聚焦 gKdV 在基态阈值以下的一类初值具有 \(H^1\) 散射。
+      detail: 判据同时限制质量与能量、质量与动能的组合，容许超出小数据范围的初值。
+      method_scope: 作者在附加约束下，将散焦方程的定量单调性公式推广到聚焦情形。
+  - paper_id: arxiv:2612.35221
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/math.RA/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 作者把零曲率方程、Tu 格式和迹恒等式推广到带颜色分次的李代数，构造可积 Hamilton 层级。
+      detail: 齐次不变型把分次二次 Casimir 元、环代数中心扩张和迹恒等式联系起来。
+      method_scope: 多个显式分次扩张给出六场及八场系统和局部 Hamilton 密度，展示这一构造如何落实到具体方程。
+  - paper_id: arxiv:2612.35359
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - spectral
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 截断 Wiener–Hopf 算子的 Fredholm 行列式所给出的 Painlevé VI 解族，其大长度连接数据决定沿整条轨道的经典作用量有限部分。
+      detail: 截断破坏了一对核在算子层面的二次恒等式，但按二次 Landen 同源改变长度后，行列式仍保留对应关系。
+      method_scope: 分析针对双曲符号的两参数族。双零点形成时的双重标度极限中，连接常数仍决定自治求积的起点。
+  - paper_id: arxiv:2612.35379
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    event_source: https://arxiv.org/catchup/cond-mat.quant-gas/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 从玻色凝聚态突然开启硬棒相互作用后，稳态准粒子服从 Cauchy 分布，静态密度结构因子可显式计算。
+      detail: 淬火参数越过临界值时，密度关联的空间衰减从非振荡转为振荡，关联长度在转变处最短。
+      method_scope: 作者用淬火作用量方法描述这一维气体的非平衡演化及其稳态。
+  - paper_id: arxiv:2612.35495
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: Camassa–Holm 多峰子能否提升为实且无极点的修正系统解，取决于峰子矩阵的最大本征值。
+      detail: 当参数 \(\lambda\) 小于最大本征值时无提升，等于时恰有一个，大于时由闭区间参数化。每个空间提升都有唯一的全时间延拓。
+      method_scope: 分类要求峰振幅为正且 \(\lambda>0\)。作者还通过 Hamilton 去奇异化研究含单个跳跃的行波和尖点轮廓。
+  - paper_id: arxiv:2506.05724
+    signal_date: '2026-12-23'
+    signal_type: major-revision
+    directions:
+    - asymptotics
+    - structures
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 第二 \(q\)-Painlevé 方程在 \(q\to1\) 时的主阶近似由代数曲线上的平移给出，能量标记对应的水平曲线。
+      detail: 沿自治轨道的一个周期，原方程能量的一阶改变量与水平曲线上的起点无关。
+      method_scope: 对正实参数与正初值，无需周期性。在 \(q\downarrow1\) 且 \(n=O((q-1)^{-1})\) 时，对数坐标下水平曲线包围面积的变化一致为 \(O(q-1)\)。
+  - paper_id: arxiv:2605.05321
+    signal_date: '2026-12-23'
+    signal_type: major-revision
+    directions:
+    - spectral
+    - structures
+    event_source: https://arxiv.org/catchup/quant-ph/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 广义量子信号处理的旋转角可以从 Laurent 双正交多项式对应的线性泛函求出，并与逆非线性 Fourier 变换给出的角度公式对应。
+      detail: 作者证明多项式方法所得的角度表达与 Riemann–Hilbert–Weiss 方法的结果一致。
+      method_scope: 构造从可实现多项式基底的正交或双正交条件出发，还给出 Hermite、Jacobi 和 Rogers–Szegő 等多项式族的显式角度公式。
+  - paper_id: arxiv:2612.35611
+    signal_date: '2026-12-23'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - structures
+    event_source: https://arxiv.org/catchup/hep-th/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 一类在给定正能量处全方向透明的二维 Grinevich 势，在所有能量上还具有二次可积性，当且仅当谱数据对应同一焦距。
+      detail: 满足共焦条件时，Schrödinger 方程可以在共焦椭圆坐标中分离变量。
+      method_scope: 给定焦距和谱对数目，作者借助折叠双曲 Calogero 模型的唯一平衡点构造可积配置。
+  - paper_id: arxiv:2612.35928
+    signal_date: '2026-12-23'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 聚焦 NLS 的一般无穷阶怪波属于 \(L^2\) 却不属于 \(L^1\)，其谱信息可以通过扰动行列式精确描述。
+      detail: 在文中的归一化下，上半平面的行列式为 \(\exp(-4i\beta/\lambda)\)，只含谱原点处 Dirac 质量产生的奇异内因子。除质量外，聚焦 AKNS 层级的相应 Hamilton 量全部为零。
+      method_scope: 作者对平方可积势使用非自伴 Zakharov–Shabat 算子，并给出一类 Schwartz 势在 \(L^2\) 收敛及附加散射条件下产生这种行列式的充分条件。
+  - paper_id: arxiv:2612.35938
+    signal_date: '2026-12-23'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - structures
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 带双端可积边界的有限 q 玻色子模型与开放 q 差分 Toda 链，共享一套可证明正交的 Bethe 本征基构造。
+      detail: 作者把环面上的正交积分改写成 Bethe 根上的有限和，得到本征函数平方范数的 Gaudin 型行列式。
+      method_scope: 两类模型经分拆共轭相联系，结果覆盖所有排斥参数值及格点数。
+  - paper_id: arxiv:2612.36338
+    signal_date: '2026-12-23'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - waves
+    event_source: https://arxiv.org/catchup/cond-mat.dis-nn/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 二维随机热方程的弱噪声分析把高度上尾与 Townes 孤子的质量联系起来。
+      detail: 对平坦初值，作者证明树图速率函数在 \(H\to+\infty\) 时为 \(c_{\rm gd}H+O(\log H)\)，其中 \(c_{\rm gd}\) 是 Townes 孤子的质量。
+      method_scope: 树图速率函数由虚时间二维 NLS 系统描述。从重求和得到完整大偏差形式的部分是图展开论证，下尾上界的尖锐性仍是猜想。
+  - paper_id: arxiv:2612.36370
+    signal_date: '2026-12-23'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.PS/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 反空间非局域 NLS 的呼吸子与怪波可呈现单分量频谱不对称，同时组合谱幅仍保持偶对称。
+      detail: 作者用复极点解释频谱的指数衰减尺度，用归一化场奇偶部分的干涉解释不对称，并区分不同空间尾部造成的低波数行为。
+      method_scope: 在聚焦情形，利用满足约化的 Darboux 变换与留数计算求出 Akhmediev 呼吸子的离散谱线、类 Kuznetsov–Ma 波及两类一阶怪波的连续傅里叶谱。
+  - paper_id: arxiv:2612.37202
+    signal_date: '2026-12-23'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/math.AG/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 射影直线相对两点的 Gromov–Witten 理论所对应的双分歧层级，可约化到二维 Toda 层级。
+      detail: 约化后，负接触阶插入的正规坐标由两个 Lax 算子幂的留数经平移和缩放得到。
+      method_scope: 作者利用前两个主流的线性项、一个非线性方程及流的交换性逐次确定高阶项，进而得到任意带符号接触阶下稳定亏格零主不变量的闭式公式。
+  - paper_id: arxiv:2612.37310
+    signal_date: '2026-12-23'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 散焦 mKdV 阶跃初值产生的色散激波在两端有不同的过渡机制，一侧出现 Painlevé IV 振荡修正，另一侧形成渐近孤子列。
+      detail: 作者分别给出两个过渡区内一致的长时间渐近公式，并推导所需 Painlevé IV 解的大参数渐近。
+      method_scope: 使用 Deift–Zhou 非线性最速下降法，在右背景一侧以 Laguerre 模型构造局部解，并用数值模拟检验渐近公式。
+  - paper_id: arxiv:2612.37563
+    signal_date: '2026-12-23'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 四维聚焦三次波方程有一类光滑初值，其演化中两列行波一边碰撞一边同时收缩，形成有限时间的 II 型爆破。
+      detail: 收缩尺度接近自相似尺度，其指数修正依赖相对符号及速度。扣去两列行波后，余项在能量空间收敛。
+      method_scope: 作者用投影谱问题构造近似解，再按球谐次数拆分余项。同号情形速度参数取 \(0<l<1\)，异号情形还要求 \(2l^2>\sqrt5-1\)。
+  - paper_id: arxiv:2612.37728
+    signal_date: '2026-12-23'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - waves
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-23?abs=False&page=1
+    reading_note:
+      lead: 四维 Chern–Simons 理论的离散对称性可以导出 NLS 的非局域约化，并限制 AKNS 正流所允许的时空反射。
+      detail: 奇异背景把反射与谱参数变换相联系，极点阶数同时决定 Lax 对和允许的反射类型。
+      method_scope: 在谱平面的双覆盖上施加等变条件还产生 Hirota–Satsuma 系统及交换约化。文章另分析谱极点趋于正则点时弦的辛形式极限。
+  - paper_id: arxiv:2612.37833
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/cond-mat.quant-gas/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 二维双组分液滴随组分粒子数失衡增大，可连续过渡到液滴与气体共存的复合态。
+      detail: 线性谱计算中考察的状态均稳定，但减小原子数会使部分集体模越过粒子发射阈值，从能量上允许自蒸发。
+      method_scope: 模型保留 Lee–Huang–Yang 修正。作者还模拟了撤去陷阱和弱相互作用骤变后的演化，观察到液滴边缘产生反向传播的波前。
+  - paper_id: arxiv:2612.38164
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 在低振幅处质量临界、高振幅处饱和的一类聚焦 NLS 中，作者构造了具有基态质量、零能量的径向整体解，向过去演化时既不散射也不保持空间局域。
+      detail: 沿一列趋向负无穷的时刻，解重标度后趋向基态。其自由散射分量为零，全部质量由以次线性尺度扩展的部分携带。
+      method_scope: 构造分别处理二维及更高维。沿所有充分大的负时间扩展的结论还需渐近完备性假设。
+  - paper_id: arxiv:2612.38185
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - spectral
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 以 Airy 方程为例，作者用摄动重整化群从指数相位的构造一直推到跨越 Stokes 层的统一近似。
+      detail: 最优截断的余项给出 Stokes 系数的耦合振幅方程。主角向耦合产生包含各代数阶的积分轮廓，并恢复 Berry 的误差函数平滑。
+      method_scope: 固定截断阶后，作者再逐阶重求和不同模态的反馈，得到向 Borel 求和解收敛的近似。
+  - paper_id: arxiv:2612.38266
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 在二维和三维，对任意指定的正波数和入射方向，单个平面波的远场不能唯一确定一般的声软障碍物。
+      detail: 作者构造 \(M\cup K\) 和 \(M\cup O\)，其中 \(K\) 严格包含在 \(O\) 内，两者都严格凸。去掉共同反射体 \(M\) 后，同一入射波可以区分它们。
+      method_scope: 两组障碍物的外部连通且边界实解析。关键是让第一组的总场同时在第二组外边界上消失，以匹配内外法向导数。
+  - paper_id: arxiv:2612.38270
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 二维和三维中，即使材料参数已知，一个固定频率平面波的远场也可能无法区分两个严格凸的均匀可穿透介质。
+      detail: 两区域严格嵌套且不相似，边界实解析，共同的远场在所有方向均非零。两介质的形状相差还可任意显著。
+      method_scope: 先固定入射波、正传输系数和所需的包含比例，再取充分大的折射率。构造还给出一族共享远场随参数变化的反例。
+  - paper_id: arxiv:2612.38282
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 聚焦质量临界 NLS 的每个负能量 \(H^1(\mathbb R^d)\) 解都在正、负两个时间方向上有限时爆破。
+      detail: 初值无需具有径向对称性，也无需具有有限方差。
+      method_scope: 结论针对欧氏空间上的质量临界聚焦方程，能量条件为严格负值。
+  - paper_id: arxiv:2612.38499
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 混合色散驻波方程在 \(\beta^2\ge4\gamma\omega\) 时，正 \(H^2\) 解除平移外唯一，且非退化、Morse 指数为一。
+      detail: 作者直接对每个正轮廓证明径向强制性，无需预设它是极小解。径向对数斜率产生的比较函数对给出严格的径向谱隙。
+      method_scope: 线性部分为 \(\gamma\Delta^2-\beta\Delta+\omega\)。三参数为正，维数至少为二，幂次大于一且为 \(H^2\) 次临界。
+  - paper_id: arxiv:2612.38616
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - asymptotics
+    event_source: https://arxiv.org/catchup/cond-mat.stat-mech/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 对一维扩散格子气体的退火局部时间问题，维里关系和时间反演关系可以推广到一般扩散率与迁移率。
+      detail: 维里关系把作用量计算归结为观测点的终时密度。在 KMP 模型中，局部时间约束产生可积点缺陷。
+      method_scope: 一般关系来自宏观涨落理论。KMP 大偏差函数的逆散射解假设最优路径具有镜面对称性。
+  - paper_id: arxiv:2612.38813
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 带平方反比势的 NLS 在容许参数范围内，对每个非负整数 \(k\) 都有恰含 \(k\) 个节点的径向束缚态，除整体符号外唯一。
+      detail: 作者同时证明径向非退化性，确定径向 Morse 指数，并给出节点数趋于无穷时打靶系数的精确增长规律。
+      method_scope: 对 \(n\ge3\) 和势 \(-\lambda/\lvert x\rvert^2\)，存在的充要条件为 \(1<p<(n+2)/(n-2)\) 且 \(\lambda<(n-2)^2/4\)。
+  - paper_id: arxiv:2612.38846
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 实线聚焦五次 gKdV 的实值 \(L^2\) 解在基态质量以下整体存在并双向散射。恰在基态质量时，除对称变换外，双向散射的例外只有孤波 \(Q(x-t)\) 和最小质量爆破解 \(S\)。
+      detail: 作者还证明 \(S\) 沿正时间散射。低于任意固定的严格次阈值质量上界时，散射范数有一致估计。
+      method_scope: 新构造的非线性维里权把质量和修正能量的累积分布耦合起来，用于排除模平移、伸缩后几乎周期的非零解。
+  - paper_id: arxiv:2612.39039
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 作者系统求解十四族可积自旋 1/2 链的边界反射方程，包括八类 XYZ 型和六类非 XYZ 型模型。
+      detail: 把一个谱参数取零后，先求齐次线性系统的全部核，再依次施加初值相容条件与完整反射方程。
+      method_scope: 搜索不预设边界 K 矩阵正则或可逆，并考察体参数落在特殊集合时的分支。
+  - paper_id: arxiv:2612.39312
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 作者把超椭圆 Jacobian 泛空间上的一组动力系统与 KdV 层级直接联系起来。
+      detail: 这通过辨认两种构造下的多项式动力系统实现，使已有的几何流可以在 KdV 变量中描述。
+      method_scope: 文章给出用所选坐标计算对应超椭圆曲线系数的显式公式。
+  - paper_id: arxiv:2612.39573
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 带高阶分歧点的 Bouchard–Eynard 拓扑递推，在可容许的 \((r,s)\) 谱曲线上产生 \(r\)-KdV 的 tau 函数。
+      detail: 交换 \(x,y\) 后的递推在相差符号的意义下等价于 \((r-s,s)\) 曲线上的递推。
+      method_scope: 作者将适用于普通分歧点的对偶关系推广到高阶情形，再对 \(r\) 归纳证明生成函数的可积性。
+  - paper_id: arxiv:2612.39696
+    signal_date: '2026-12-24'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-24?abs=False&page=1
+    reading_note:
+      lead: 在周期一致有界的条件下，作者刻画了一类非线性 Klein–Gordon 方程的小能量呼吸子序列，并应用到 \(\phi^4\) 方程常值解附近。
+      detail: 当非线性系数决定的参数为正且振幅与能量之比不趋于零时，可沿子列分离出有限个小能量 sine-Gordon 呼吸子轮廓。参数非正时，该比值必趋于零。
+      method_scope: 分析从给定的呼吸子序列出发，描述其可能的渐近形态。\(\phi^4\) 方程在常值解附近是否存在这类呼吸子仍需另行判断。
+  - paper_id: arxiv:2612.40259
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.PS/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: 向量 LPD 方程中，退化 Akhmediev 呼吸子的分量边带具有镜像对称性，非退化分支打破这一对应。
+      detail: 四阶项通过有效时间因子改变谱演化速度。接近临界参数时，特征峰值时间按有效演化速率的倒数增长。
+      method_scope: 分析以聚焦模型的 Darboux 解和显式 Fourier 谱为基础。重标度时间后，不同四阶系数对应的谱曲线可重合。
+  - paper_id: arxiv:2612.40306
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: 二维零能量 Novikov–Veselov 方程的逆散射解有两种不同的整体衰减律，区别来自初始 Schrödinger 算子的临界性。
+      detail: 非零临界初值下，\(t\lVert q\rVert_\infty\) 趋于依赖初值的正常数。次临界初值下，\(\lVert q\rVert_\infty\) 渐近于普适常数乘 \(t^{-2/3}/\log t\)。
+      method_scope: 假定初值实值、充分光滑且衰减，初始算子非负。临界情形还要看加权偶极矩是否消失，它决定中心区能否贡献首项。
+  - paper_id: arxiv:2612.40439
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - waves
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: 周期背景上的修正 KP 孤子可由实 Grassmann 流形上的点标记，全非负性给出解正则的充分条件。
+      detail: 孤子参数逼近背景参数时，线孤子先形成平顶结构，极限成为连接两个周期波的扭结。两端周期波的 Miura 像只相差平移。
+      method_scope: 作者用 Lamé 函数构造 Wronskian，并分析线孤子与扭结的共振以及明暗线孤子的交叉。
+  - paper_id: arxiv:2612.40466
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - asymptotics
+    event_source: https://arxiv.org/catchup/cond-mat.quant-gas/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: 在线性陷阱 \(V=F\lvert x\rvert\) 内，云团外指数小的尾部差别向中心传播时被放大，决定了暗孤子结构和化学势。
+      detail: 固定粒子数时，基态的化学势首项修正为 \(\hbar^2\) 阶，每个暗孤子贡献相同的 \(\hbar\) 阶增量。
+      method_scope: 驻态方程约化为 Painlevé II。作者用中心边界条件与 Stokes 乘子确定超越级数的参数，二阶修正系数在孤子数不超过二时解析求出，三至五个时由数值求得。
+  - paper_id: arxiv:2612.40485
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: 在畴壁边界的六顶点模型中，作者证明了权重满足 \(a,b\le c\) 时的北极曲线现象。
+      detail: 这一结果把冰点 \(a=b=c\) 的严格切线法论证推广到更大的权重范围，并恢复已有的曲线预测。
+      method_scope: 证明把六顶点 Gibbs 测度的单调性同单点边界关联函数的渐近分析结合起来。
+  - paper_id: arxiv:2612.40866
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/quant-ph/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: 两类可积量子线路在连续时间极限中的行为不同。一类对应自由费米子，各步长下的守恒律可与连续模型配对。
+      detail: 另一类在每个量子位上多出一次半转，产生的相位在相邻线路层之间抵消。数值结果提示对应的连续时间动力学具有混沌特征。
+      method_scope: 作者用 Jordan–Wigner 变换识别自由费米子结构，并区分线路中的精确可积性与连续模型混沌的数值证据。
+  - paper_id: arxiv:2612.41013
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.PS/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: 在零边界 DNLS 的同步孤子碰撞中，较宽的傅里叶谱可以伴随较弱的空间强度集中。
+      detail: 固定离散本征值后，单点同步条件和多点相容判据给出不同碰撞构型。谱方差可分解为振幅梯度与空间相位变化两项。
+      method_scope: 在文中的数值比较中，相位项可以占主导。同步核心与有理怪波的吻合是在拟合振幅、对齐相位后观察到的局部现象。
+  - paper_id: arxiv:2612.41173
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: Felder 的椭圆动力学 r 矩阵可由椭圆曲线上伴随丛的 Dolbeault 复形收缩得到。
+      detail: 投影到上同调解释了经典动力学 Yang–Baxter 方程中的三个导数项。加入余伴随轨道场后，作者辨认出约化前指定留数的障碍。
+      method_scope: 在四维 Chern–Simons 理论中用同伦转移构造 Lax 联络，并导出约化矩阵的 Maillet 括号和解释非超局域性的留数公式。
+  - paper_id: arxiv:2612.41256
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: 实线 Benjamin–Ono 方程只要求初值实值且平方可积，就能建立正、逆散射变换。
+      detail: 作者构造 Jost 解及 Lax 算子的畸变 Fourier 变换，并对任意 \(s\ge0\) 的实值 \(H^s\) 初值给出修正孤子分解。
+      method_scope: 孤子部分取具有相同离散散射数据的无反射解。辐射部分的修正体现在正频分量上，需乘以由初值确定、与时间无关的相位因子。
+  - paper_id: arxiv:2612.18748
+    signal_date: '2026-12-14'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - spectral
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-14?abs=False&page=1
+    reading_note:
+      lead: 平面径向零质量 Chern–Simons–Schrödinger 方程在纯幂 \(p=4\) 时，非平凡有限能量解只有 Jackiw–Pi 自对偶孤子。
+      detail: 这些孤子的常数倍还穷尽了相应尖锐 \(L^4\) 不等式的极值函数。在 \(p>4\) 时则存在无穷多个解，其中包括正基态。
+      method_scope: 方程缺少对 \(L^2\) 范数的控制。作者在 Dirichlet 能量与 Chern–Simons 能量均有限的径向函数空间中建立变分理论。
+  - paper_id: arxiv:2612.22774
+    signal_date: '2026-12-15'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - spectral
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-15?abs=False&page=1
+    reading_note:
+      lead: 区间上平稳 KPZ 高度的联合指数矩可以写成二维 JT 引力边界振幅的比值，对所有边界参数成立。
+      detail: 作者给出开放 ASEP 的有限尺寸积分公式和连续公式，证明前者收敛到后者，同时得到转移算子与边界向量各自的极限。
+      method_scope: 借助 Liouville 量子力学和边界参数的解析延拓，文章由精确公式确定平稳开放 ASEP 到开放 KPZ 的极限。
+  - paper_id: arxiv:2612.24334
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - structures
+    event_source: https://arxiv.org/catchup/math.PR/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 给定格点区域两条边界上各自独立同分布的增量律，作者构造保持相应乘积测度的递推，涵盖末通时间渗流与可解有向聚合物。
+      detail: 部分分布选择给出 \(O(N^{1/4})\) 涨落界。若平均局部更新非仿射且满足文中附加假设，则可得 \(O(N^{1/3})\) 上界。
+      method_scope: 作者推广固定环境下的聚合物路径概念、耦合法和 Rains–EJS 恒等式，统一处理正温、零温以及未定义温度的模型。所得是尺度上界。
+  - paper_id: arxiv:2612.24682
+    signal_date: '2026-12-16'
+    signal_type: new-preprint
+    directions:
+    - waves
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-16?abs=False&page=1
+    reading_note:
+      lead: 带平方反比势、非线性为 \(\mu\lvert u\rvert^p\) 的 NLS 在 \(H^s\) 临界或次临界情形具有大初值爆破结果，超临界时甚至存在没有局部弱解的初值。
+      detail: 对超临界幂次，作者给出 \(f\in H^s\)，使初值 \(\lambda f\) 一旦容许局部弱解就必须满足 \(\lambda=0\)。
+      method_scope: 正则性取 \(0\le s\le1\)，所考察的分界为 \(1+4/(d-2s)\)。势系数须高于相应的 Hardy 下界。
+  - paper_id: arxiv:2612.26122
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - structures
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 无限散焦 Ablowitz–Ladik 格点中，即使初始时只有一个格点的模超过一，也会出现有限时爆破、整体存在但无界和渐近趋于单位圆上驻态等不同演化。
+      detail: 作者在其余格点初值的模都严格小于一的条件下，划分出导向这些动力学情形的四类初始数据。
+      method_scope: 所有格点起初都避开单位圆上的驻态，因此构造保留了相邻格点之间的非线性耦合。
+  - paper_id: arxiv:2612.26354
+    signal_date: '2026-12-17'
+    signal_type: new-preprint
+    directions:
+    - asymptotics
+    - spectral
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-17?abs=False&page=1
+    reading_note:
+      lead: 对有单个非退化鞍点的广义正弦核，作者研究 Fredholm 行列式的大距离渐近，并求出不可穿透气体动力学关联函数的振幅。
+      detail: 玻色气体的动力学场关联 Fredholm 级数绝对收敛，当且仅当填充分布具有有限一阶绝对矩。附加条带全纯、有界和实轴上小于一半等条件后，相对误差为 \(O(t^{-1}\log^2 t)\)。
+      method_scope: 方法保持曲率不变地平移鞍点，再以半线上单调相位的静态估计确定常数。对电子气体，作者还给出极点与鞍点合并时包含复振幅的一致过渡公式。
+  - paper_id: arxiv:2612.27415
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - structures
+    event_source: https://arxiv.org/catchup/math.DS/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 作者对六族 Painlevé 方程及其退化情形进行分类，证明横向非本原性恰好对应于存在非常数有理首次积分。
+      detail: 文章给出两个判别障碍，用于排除相空间有限代数覆盖上存在嵌套的代数叶状结构。
+      method_scope: 第一种方法沿代数解考察向量场的最低阶非线性齐次项，第二种利用特定形式解上的 Laurent 系数。
+  - paper_id: arxiv:2612.27469
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 对破坏 \(U(1)\) 对称性的反周期 XXZ 链和周期 XYZ 链，作者给出由边界因子与行列式比值组成的有限尺寸交叠公式。
+      detail: 在反周期 XXZ 链中，转移矩阵本征值的反射对称性允许将 Bethe 范数行列式分成奇偶两块，无需预设 Bethe 根成对。
+      method_scope: 对奇数长度周期 XYZ 链，作者结合变量分离和 \(T\)-\(Q\) 方程，从转移矩阵本征值求出正则孤立二重态两种自旋宇称下的单格点交叠权重。
+  - paper_id: arxiv:2612.28272
+    signal_date: '2026-12-18'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - structures
+    event_source: https://arxiv.org/catchup/nlin.SI/2026-12-18?abs=False&page=1
+    reading_note:
+      lead: 对共享空间相位的广义 massive Thirring 双分量波，时间局域的指数型暗孤子存在，当且仅当平面波具有零波数增益的调制不稳定性。
+      detail: 作者还给出失稳阈值处代数型暗孤子存在的充要条件。重构可穿过转向点和孤立的振幅零点，容许一个分量的初始振幅为零。
+      method_scope: 在带自相位调制的模型中，作者借助总强度和 Hamilton 量守恒，将问题化为强度差的二阶标量方程，再按多项式能量曲线的根分类。
+  - paper_id: arxiv:2612.31189
+    signal_date: '2026-12-21'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/hep-th/2026-12-21?abs=False&page=1
+    reading_note:
+      lead: 在一类由全纯 Chern–Simons 理论得到的四维场论中，作者从 Takiff 流代数导出四维 Maillet 括号的对应形式，并建立 Cauchy 输运算子的 Poisson 代数。
+      detail: 降维后，空间辅助线性问题的基本解回到通常的输运算子，相应 Lax 括号化为二维 Maillet 括号。
+      method_scope: 作者利用 Dolbeault 结构以 Born 级数定义输运算子。重叠算子在端点重合时的高维 RTT 关系采用点分裂作形式推导。
+  - paper_id: arxiv:2612.33141
+    signal_date: '2026-12-22'
+    signal_type: new-preprint
+    directions:
+    - waves
+    - asymptotics
+    event_source: https://arxiv.org/catchup/math.AP/2026-12-22?abs=False&page=1
+    reading_note:
+      lead: 对两个分量分别固定质量的分数阶 Schrödinger 系统，在充分小的正耦合下存在两支正径向归一化解，一支是局部约束极小基态，另一支为山路解。
+      detail: 当耦合强度趋于零时，所构造的对称基态在 \(H^s\times H^s\) 中强收敛到两个解耦标量方程的正径向基态。
+      method_scope: 阶数满足 \(1/2<s<1\)、\(N>2s\)。两个自作用项都为质量次临界，耦合项总幂次恰为分数阶 Sobolev 临界指数。
+  - paper_id: arxiv:2612.40850
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - structures
+    - spectral
+    event_source: https://arxiv.org/catchup/quant-ph/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: 在混入第二条更新规则的 Goldilocks 量子线路中，平移对称性可以使一部分电流谱之间的跃迁在任意扰动强度下都被禁止。
+      detail: 对环长 \(N\) 和偶数跳跃距离 \(d\)，当 \(N/\gcd(N,d)\) 是奇素数的幂时，准动量扇区可分组，使各组电流谱互不相交。
+      method_scope: 精确的分组结论来自两格平移对称性。对一阶时间尺度上费米子宇称破缺项影响的观察则来自至多 16 个量子位的数值计算。
+  - paper_id: arxiv:2612.41235
+    signal_date: '2026-12-25'
+    signal_type: new-preprint
+    directions:
+    - spectral
+    - structures
+    event_source: https://arxiv.org/catchup/math-ph/2026-12-25?abs=False&page=1
+    reading_note:
+      lead: 作者刻画良性 Boussinesq 方程的三阶非自伴 Lax 算子的 Floquet 乘子曲面，给出三张叶的连接方式和支割结构。
+      detail: 对充分小的实系数，作者定位乘子判别式零点及三点边值谱，并说明原点附近两个零点的构型如何依赖系数 \(p\) 的均值。
+      method_scope: 曲面的完整刻画需要额外的正则性和均值条件。零均值时，高能渐近主项可用 \(ip'/\sqrt3+q\) 的 Fourier 系数表示，并有一致余项估计。

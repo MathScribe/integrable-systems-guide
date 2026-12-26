@@ -2,82 +2,82 @@ schema_version: 2
 sources:
   arxiv_nlin_si:
     kind: arxiv-announcement
-    announced_through: '2026-12-12'
+    announced_through: '2026-12-26'
     last_status: complete
-    coverage_note: 'Dec 8–12: all 75 dated pages for 15 categories validated, plus three primary-category checks. Dec 12 empty. Bounded screen of
-      3,507 distinct dated listings with primary abstracts for plausible papers.'
+    coverage_note: 'Dec 13–26: validated 210 dated pages in 15 categories. All Dec 26 lists were empty. Screened 10,164 distinct dated listings
+      and checked ten supplemental primary-category pages.'
     replacements:
       last_status: complete
-      checked_through: '2026-12-12'
+      checked_through: '2026-12-26'
       open_gaps: []
-      coverage_note: Screened replacements separately. Compared adjacent PDFs for the 12 selected revisions and checked five registered v5+ histories.
-        Catchup omits post-v5 and journal-reference-only changes.
-    checked_at: '2026-12-12T02:09:09.033876Z'
+      coverage_note: Screened replacements separately and compared full versions for all selected revisions. Checked five registered v5+ histories.
+        Catchup omits replacements after v5 and journal-reference-only changes.
+    checked_at: '2026-12-26T12:11:13.111544Z'
   arxiv_nlin_ps:
     kind: arxiv-announcement
-    announced_through: '2026-12-12'
+    announced_through: '2026-12-26'
     last_status: complete
-    coverage_note: 'Dec 8–12: all 75 dated pages for 15 categories validated, plus three primary-category checks. Dec 12 empty. Bounded screen of
-      3,507 distinct dated listings with primary abstracts for plausible papers.'
+    coverage_note: 'Dec 13–26: validated 210 dated pages in 15 categories. All Dec 26 lists were empty. Screened 10,164 distinct dated listings
+      and checked ten supplemental primary-category pages.'
     replacements:
       last_status: complete
-      checked_through: '2026-12-12'
+      checked_through: '2026-12-26'
       open_gaps: []
-      coverage_note: Screened replacements separately. Compared adjacent PDFs for the 12 selected revisions and checked five registered v5+ histories.
-        Catchup omits post-v5 and journal-reference-only changes.
-    checked_at: '2026-12-12T02:09:09.033876Z'
+      coverage_note: Screened replacements separately and compared full versions for all selected revisions. Checked five registered v5+ histories.
+        Catchup omits replacements after v5 and journal-reference-only changes.
+    checked_at: '2026-12-26T12:11:13.111544Z'
   arxiv_cross_category:
     kind: arxiv-announcement
-    announced_through: '2026-12-12'
+    announced_through: '2026-12-26'
     last_status: complete
-    coverage_note: 'Dec 8–12: all 75 dated pages for 15 categories validated, plus three primary-category checks. Dec 12 empty. Bounded screen of
-      3,507 distinct dated listings with primary abstracts for plausible papers.'
+    coverage_note: 'Dec 13–26: validated 210 dated pages in 15 categories. All Dec 26 lists were empty. Screened 10,164 distinct dated listings
+      and checked ten supplemental primary-category pages.'
     replacements:
       last_status: complete
-      checked_through: '2026-12-12'
+      checked_through: '2026-12-26'
       open_gaps: []
-      coverage_note: Screened replacements separately. Compared adjacent PDFs for the 12 selected revisions and checked five registered v5+ histories.
-        Catchup omits post-v5 and journal-reference-only changes.
-    checked_at: '2026-12-12T02:09:09.033876Z'
+      coverage_note: Screened replacements separately and compared full versions for all selected revisions. Checked five registered v5+ histories.
+        Catchup omits replacements after v5 and journal-reference-only changes.
+    checked_at: '2026-12-26T12:11:13.111544Z'
     additional_category_window:
       category: cond-mat.quant-gas
       from: '2026-09-14'
-      through: '2026-12-12'
-      note: Validated the December 8–12 cond-mat.quant-gas pages.
+      through: '2026-12-26'
+      note: Validated the December 13–26 cond-mat.quant-gas pages.
   crossref:
     kind: ranked-title-backstop
-    reconciliation_checked_at: '2026-12-12T02:37:22Z'
+    reconciliation_checked_at: '2026-12-26T12:51:47Z'
     reconciliation_cadence: weekly
-    reconciliation_note: 112 title and first-author queries including the outstanding Fang search, all completed after four rate-limit retries.
-      Two exact journal matches.
+    reconciliation_note: Completed title and first-author queries for 286 records, including retries and a check of the full PDF title for the Thirring paper. Nine exact matches, including accepted articles and previously
+      registered works.
     overlap_days: 3
-    title_query_note: 'Dec 5–12 overlap: 16 ranked first-online queries, 527 raw records and nine exact phrase matches. Two Dec 7 deposits arrived
-      after the previous run.'
-    online_query_through: '2026-12-12'
+    title_query_note: Weekly runs for Dec 4–14 and Dec 11–21 plus the Dec 19–26 extension. The 48 first-online queries returned 1,601 rows and 29
+      phrase matches, yielding 26 candidates after deduplication within each window. The windows overlap.
+    online_query_through: '2026-12-26'
     online_status: complete
-    registration_query_through: '2026-12-12'
+    registration_query_through: '2026-12-26'
     registration_status: complete
-    registration_note: Five independent DOI-created queries returned 196 raw records and five exact phrase matches. Publication dates came from
-      the journal or an explicit online date in the deposit.
-    reconciliation_last_attempt_at: '2026-12-12T02:37:22Z'
+    registration_note: The 15 DOI-created queries across the three overlapping windows returned 576 rows and 15 exact phrase hits. Registration
+      dates were used for discovery only.
+    reconciliation_last_attempt_at: '2026-12-26T12:51:47Z'
     reconciliation_last_status: complete
     reconciliation_open_queries: []
   zbmath:
     kind: mathematical-index-backstop
     cadence: biweekly
     checked_at: '2026-12-12T02:15:34Z'
-    last_status: complete
-    coverage_note: Aug 28–Dec 12 datestamps. The spaced year range returned HTTP 404. Explicit year and MSC alternatives for the configured 2026–2027
-      scope retrieved all 778 distinct records in eight pages, 209 within the overlapping datestamp window. No historical backfill.
+    last_status: partial
+    coverage_note: Nov 12–Dec 26 overlapping datestamps. The weekly run timed out. The configured eight-page cap returned 800 of 812 distinct MSC
+      records, including 70 in the datestamp window. Twelve records remain outside the bounded check. Retained the Dec 12 successful watermark.
     publication_years:
     - 2026
     - 2027
-    last_attempt_at: '2026-12-12T02:17:05.102168Z'
-    last_attempt_status: complete
+    last_attempt_at: '2026-12-26T12:07:03.518664Z'
+    last_attempt_status: partial
   publisher_verification:
     kind: candidate-verification
-    checked_at: '2026-12-12T02:37:22Z'
+    checked_at: '2026-12-26T12:51:47Z'
     last_status: candidate-only
-    coverage_note: Checked eight journal citations. ScienceDirect confirms Dec 8 for fractional KdV despite the November issue. APS confirms Dec
-      8 for the final Ising article. AIMS confirms Nov 30 and article 105576 for complex mKdV. IOP lists a Dec 9 accepted manuscript only. No publisher-wide
-      coverage.
+    coverage_note: Verified 15 journal citations. Publisher PDFs confirm Dec 9 for the modified KP-I lump solutions and Dec 14 for the quartic moiré
+      lattice. The AIMS article was first online Nov 13. Updated three APS articles and one IOP record to final publication details. Candidate checks
+      only.

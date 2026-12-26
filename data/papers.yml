@@ -1512,20 +1512,33 @@
   - nlin.SI
   version: v2
 - id: arxiv:2606.30717
-  title: 'The auxiliary-deformed Breitenlohner--Maison model: duality frames and higher-dimensional origin'
+  title: 'The auxiliary-deformed Breitenlohner-Maison model: duality frames and higher-dimensional origin'
   authors:
   - Daniele Bielli
   - Mattia Cesàro
   url: https://arxiv.org/abs/2606.30717
   arxiv_id: '2606.30717'
-  doi: null
-  metadata_checked_at: '2026-10-15'
+  doi: 10.1007/jhep12(2026)008
+  metadata_checked_at: '2026-12-26'
   keywords:
   - The auxiliary-deformed Breitenlohner--Maison
   submitted: '2026-06-29'
   submitted_at: '2026-06-29T18:00:01Z'
-  updated: '2026-07-01'
-  version: v2
+  updated: '2026-12-11'
+  version: v3
+  arxiv_categories:
+  - hep-th
+  - nlin.SI
+  journal: Journal of High Energy Physics
+  year: 2026
+  volume: '2026'
+  issue: '12'
+  article_number: '8'
+  published: '2026-12-02'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1007/jhep12(2026)008
+    date: '2026-12-02'
+    statement: published-online.date-parts = [2026, 12, 2]
 - id: arxiv:2607.01493
   title: 'Learning Lax Pairs: Revisiting the Classical Paradigm'
   authors:
@@ -1709,7 +1722,7 @@
   url: https://arxiv.org/abs/2607.06980
   arxiv_id: '2607.06980'
   doi: 10.1088/1751-8121/aecc7a
-  metadata_checked_at: '2026-12-12'
+  metadata_checked_at: '2026-12-26'
   keywords:
   - Lax pair
   - Painlevé
@@ -1723,16 +1736,14 @@
   - math.DS
   journal: 'Journal of Physics A: Mathematical and Theoretical'
   year: 2026
-  published: '2026-12-09'
+  published: '2026-12-17'
   first_online_evidence:
     url: https://iopscience.iop.org/article/10.1088/1751-8121/aecc7a
-    date: '2026-12-09'
-    statement: Accepted Manuscript online 9 December 2026
-    unassigned:
-    - volume
-    - issue
-    - locator
-  metadata_note: IOP lists the accepted manuscript online on 9 December 2026. No volume, issue or article number has been assigned.
+    date: '2026-12-17'
+    statement: Published 17 December 2026
+  volume: '59'
+  issue: '50'
+  article_number: '505202'
 - id: arxiv:2607.07345
   title: Spin-current-controlled anisotropic deformation of magnetic lump solitons
   authors:
@@ -2482,20 +2493,33 @@
   - math-ph
   version: v1
 - id: arxiv:2607.15237
-  title: '"Goldfish'''' equations for infinitely many particles'
+  title: '"Goldfish" equations for infinitely many particles'
   authors:
   - Francois Leyvraz
   url: https://arxiv.org/abs/2607.15237
   arxiv_id: '2607.15237'
-  doi: null
+  doi: 10.46298/ocnmp.18789
   submitted: '2026-07-16'
-  updated: '2026-07-16'
-  metadata_checked_at: '2026-10-15'
+  updated: '2026-12-16'
+  metadata_checked_at: '2026-12-26'
   keywords:
   - Hamiltonian structure
   arxiv_categories:
   - math-ph
-  version: v1
+  version: v3
+  submitted_at: '2026-07-16T17:35:21Z'
+  journal: Open Communications in Nonlinear Mathematical Physics
+  year: 2026
+  volume: '6'
+  article_number: '18789'
+  pages: 189-200
+  published: '2026-12-17'
+  first_online_evidence:
+    url: https://ocnmp.episciences.org/18789
+    date: '2026-12-17'
+    statement: 'Published on: December 17, 2026'
+    unassigned:
+    - issue
 - id: arxiv:2607.17749
   title: Asymptotic Equivalence Between Quasi-Grammian and Quasi-Wronskian $N$-Soliton Solutions of the Anti-Self-Dual Yang-Mills Equation
   authors:
@@ -2640,22 +2664,31 @@
   submitted_at: '2026-07-20T16:14:58Z'
   metadata_note: v3 explicitly conditions the general conformal-block construction on analytic existence with prescribed properties and clarifies k-tau terminology. v2/v3 full texts compared; scope note corrected and original event retained.
 - id: arxiv:2607.17613
-  title: 'The next-to-next-to-leading order BFKL eigenvalue at odd conformal spin in planar N=4 super Yang-Mills: closed form, coefficient structure, and arithmetic'
+  title: Violation of hermitian separability in the three-loop BFKL eigenvalue at odd conformal spin
   authors:
   - Alex Prygarin
+  - Karam Shekh Yusuf
   - Claudelle Capasia Madjuogang Sandeu
   url: https://arxiv.org/abs/2607.17613
   arxiv_id: '2607.17613'
   doi: null
   submitted: '2026-07-20'
-  updated: '2026-09-02'
-  version: v3
-  metadata_checked_at: '2026-10-15'
+  submitted_at: '2026-07-20T07:02:49Z'
+  updated: '2026-12-12'
+  version: v4
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - hep-th
   keywords:
   - BFKL eigenvalue
   - Quantum Spectral Curve
   - harmonic sums
   - planar N=4 super Yang--Mills
+  - BFKL
+  - 可积性
+  - 厄米可分性
+  - 共形自旋
+  - 谱参数
 - id: doi:10.1088/1742-5468/ae80b5
   title: Integrability of Multispecies Long-Range Swap Models with Species-Dependent Interpolation
   authors:
@@ -3266,22 +3299,33 @@
   - math-ph
   - math.CA
 - id: arxiv:2608.04850
-  title: Non-Hermitian Krylov geometry and complexity from the two-dimensional Toda-Arnoldi correspondence
+  title: Non-Hermitian Krylov geometry and complexity from the two-dimensional Toda–Arnoldi correspondence
   authors:
   - Urei Miura
   url: https://arxiv.org/abs/2608.04850
   arxiv_id: '2608.04850'
-  doi: null
+  doi: 10.1093/ptep/ptag216
   submitted: '2026-08-05'
   submitted_at: '2026-08-05T13:41:47Z'
-  updated: '2026-12-09'
-  version: v4
-  metadata_checked_at: '2026-12-12'
+  updated: '2026-12-15'
+  version: v5
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - quant-ph
   - cond-mat.stat-mech
   - math-ph
   - nlin.SI
+  journal: Progress of Theoretical and Experimental Physics
+  year: 2026
+  article_number: ptag216
+  published: '2026-12-22'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1093/ptep/ptag216
+    date: '2026-12-22'
+    statement: published-online.date-parts = [2026, 12, 22]
+    unassigned:
+    - volume
+    - issue
   keywords:
   - two-dimensional Toda lattice
   - Arnoldi reduction
@@ -3295,6 +3339,10 @@
   - Krylov complexity
   - 非厄米
   - Berry curvature
+  - Hatano–Nelson
+  - 非厄米 Chern 绝缘体
+  - Krylov 熵
+  - 局域化
 - id: arxiv:2608.05146
   title: Machine-Learning Search for Lax Connections
   authors:
@@ -6301,9 +6349,9 @@
   doi: null
   submitted: '2026-09-13'
   submitted_at: '2026-09-13T10:46:06Z'
-  updated: '2026-09-28'
-  version: v2
-  metadata_checked_at: '2026-10-02'
+  updated: '2026-12-15'
+  version: v4
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - hep-th
   - math-ph
@@ -6313,6 +6361,11 @@
   - Stokes matrix
   - isomonodromic tau
   - Painlevé III
+  - Stokes 矩阵
+  - 双 Gelfand–Zeitlin
+  - 平行移动
+  - 精确 WKB
+  - 等单值变形
 - id: arxiv:2609.12269
   title: Inverse reconstruction of dissipative Kerr soliton interactions
   authors:
@@ -7514,27 +7567,31 @@
   - center-stable manifold
   - one-pass theorem
 - id: arxiv:2609.39891
-  title: Improved existence time for a Boussinesq system
+  title: Improved existence time for a capillary-gravity Boussinesq system
   authors:
-  - Achenef Tesfahun
   - Sigmund Selberg
+  - Achenef Tesfahun
   url: https://arxiv.org/abs/2609.39891
   arxiv_id: '2609.39891'
   doi: null
   submitted: '2026-09-30'
   submitted_at: '2026-09-30T14:58:39Z'
-  updated: '2026-10-02'
-  version: v2
-  metadata_checked_at: '2026-10-05'
+  updated: '2026-12-15'
+  version: v4
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - math.AP
+  metadata_note: The v2 withdrawal is historical. The authors posted the expanded manuscript in v3 (Dec 15 replacement listing). The active v4 corrects the abstract and affiliations.
   keywords:
   - Boussinesq system
   - lifespan
   - Strichartz estimates
   - non-cavitation
-  status: withdrawn
-  metadata_note: 'Author withdrawal verified on arXiv v2 and the Oct5 replacement listing: this version was submitted before both authors approved the final manuscript. Bibliographic record retained; public recommendation removed.'
+  - 毛细重力波
+  - Boussinesq
+  - 非空化条件
+  - 存在时间
+  - 浅水波
 - id: arxiv:2510.24407
   title: Nonlinear Schrödinger equation on a unit ball in one and two dimensions
   authors:
@@ -9290,27 +9347,31 @@
   - modulation space
   - nonlinear stability
 - id: arxiv:2610.22072
-  title: Nonpersistence of full-dimensional tori with polynomial decay in nonlinear Schrödinger equations
+  title: What is the fate of full-dimensional tori with polynomial decay in nonlinear Schrödinger equations?
   authors:
   - Zhicheng Tong
   - Yong Li
   url: https://arxiv.org/abs/2610.22072
   arxiv_id: '2610.22072'
+  doi: null
   submitted: '2026-10-15'
   submitted_at: '2026-10-15T15:31:04Z'
-  updated: '2026-10-15'
-  version: v1
-  metadata_checked_at: '2026-10-20'
-  doi: null
+  updated: '2026-12-20'
+  version: v4
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
+  - math.DS
   - math-ph
   - math.AP
-  - math.DS
   keywords:
   - nonlinear Schrödinger
   - KAM
   - invariant torus
   - polynomial decay
+  - 周期五次 NLS
+  - 全维不变环面
+  - Diophantine 条件
+  - 作用量
 - id: arxiv:2610.26044
   title: Lagrangian invariant tori for completely resonant nonlinear Schrödinger equations
   authors:
@@ -9378,10 +9439,10 @@
   arxiv_id: '2610.26348'
   submitted: '2026-10-19'
   submitted_at: '2026-10-19T13:14:17Z'
-  updated: '2026-10-19'
-  version: v1
-  metadata_checked_at: '2026-10-20'
-  doi: null
+  updated: '2026-12-11'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  doi: 10.46298/ocnmp.19766
   arxiv_categories:
   - nlin.SI
   keywords:
@@ -9389,6 +9450,18 @@
   - Kummer system
   - Lambert W
   - Darboux-Halphen
+  journal: Open Communications in Nonlinear Mathematical Physics
+  year: 2026
+  volume: '6'
+  article_number: '19766'
+  pages: 155-188
+  published: '2026-12-14'
+  first_online_evidence:
+    url: https://ocnmp.episciences.org/19766
+    date: '2026-12-14'
+    statement: 'Published on: December 14, 2026'
+    unassigned:
+    - issue
 - id: arxiv:2610.19749
   title: Global well-posedness of the energy-critical nonlinear Schrödinger equation on the three-dimensional torus with additive Lévy noise
   authors:
@@ -12670,12 +12743,12 @@
   - Soma Yoshida
   url: https://arxiv.org/abs/2611.15072
   arxiv_id: '2611.15072'
-  doi: null
+  doi: 10.1088/1751-8121/aec5a6
   submitted: '2026-11-11'
   submitted_at: '2026-11-11T05:47:00Z'
-  updated: '2026-11-11'
-  version: v1
-  metadata_checked_at: '2026-11-13'
+  updated: '2026-12-14'
+  version: v2
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - hep-th
   - math-ph
@@ -12684,6 +12757,16 @@
   - intermediate long wave equation
   - tau functions
   - residue sources
+  journal: 'Journal of Physics A: Mathematical and Theoretical'
+  year: 2026
+  volume: '59'
+  issue: '48'
+  article_number: '485204'
+  published: '2026-12-02'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1088/1751-8121/aec5a6
+    date: '2026-12-02'
+    statement: published-online.date-parts = [2026, 12, 2]
 - id: arxiv:2611.14404
   title: Bi-Hamiltonian structure and conserved quantities of the Yajima-Oikawa-Newell system
   authors:
@@ -12815,7 +12898,7 @@
   - weak uniqueness
   - energy-critical
 - id: arxiv:2611.11230
-  title: An elementary observation on the Robin problem for NLS
+  title: On the Unified Transform Method for the NLS Robin problem
   authors:
   - Dimitra C. Antonopoulou
   - Andreas Chatziafratis
@@ -12825,9 +12908,9 @@
   doi: null
   submitted: '2026-11-08'
   submitted_at: '2026-11-08T08:24:37Z'
-  updated: '2026-11-08'
-  version: v1
-  metadata_checked_at: '2026-11-13'
+  updated: '2026-12-16'
+  version: v2
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - math.AP
   - math-ph
@@ -12835,6 +12918,11 @@
   - focusing NLS
   - Robin boundary condition
   - half-line
+  - 半直线 NLS
+  - 统一变换法
+  - Robin 边界
+  - 呼吸子
+  - 频移
 - id: arxiv:2611.14390
   title: Pseudoconformal characterizations of scattering in weighted Sobolev spaces for non-scaling-invariant mass-subcritical NLS
   authors:
@@ -14271,18 +14359,18 @@
   - KdV–KdV
   - boundary stabilization
 - id: arxiv:2608.16296
-  title: Novel lump solutions of the modified Kadomtsev--Petviashvili-I equation
+  title: Novel lump solutions of the modified Kadomtsev–Petviashvili-I equation
   authors:
   - Tianwei Qiu
   - Zhen Wang
   url: https://arxiv.org/abs/2608.16296
   arxiv_id: '2608.16296'
-  doi: null
+  doi: 10.1016/j.physleta.2026.132437
   submitted: '2026-08-17'
   submitted_at: '2026-08-17T09:10:15Z'
-  updated: '2026-11-13'
-  version: v2
-  metadata_checked_at: '2026-11-20'
+  updated: '2026-12-17'
+  version: v3
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - nlin.SI
   - math-ph
@@ -14291,6 +14379,17 @@
   - modified KP-I
   - degenerate lumps
   - anomalous scattering
+  journal: Physics Letters A
+  year: 2027
+  volume: '604'
+  article_number: '132437'
+  published: '2026-12-09'
+  first_online_evidence:
+    url: https://www.sciencedirect.com/science/article/pii/S0375960126011060
+    date: '2026-12-09'
+    statement: Available online 9 December 2026
+    unassigned:
+    - issue
 - id: arxiv:2611.21061
   title: Segregated normalized solutions for a nonlinear Schrödinger system with two mass constraints
   authors:
@@ -15636,23 +15735,28 @@
   - shallow water
   - long-time existence
 - id: arxiv:2611.29024
-  arxiv_id: '2611.29024'
-  url: https://arxiv.org/abs/2611.29024
   title: The marginal sine-Gordon field theory
   authors:
   - Dyuman Bhattacharya
+  url: https://arxiv.org/abs/2611.29024
+  arxiv_id: '2611.29024'
+  doi: null
   submitted: '2026-11-21'
   submitted_at: '2026-11-21T20:14:52Z'
-  updated: '2026-11-21'
-  version: v1
-  metadata_checked_at: '2026-11-27'
+  updated: '2026-12-13'
+  version: v2
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - math-ph
-  doi: null
   keywords:
   - sine–Gordon
   - continuum limit
   - mass gap
+  - sine-Gordon
+  - 临界耦合
+  - 质量隙
+  - 屏蔽
+  - 格点场
 - id: arxiv:2611.26632
   arxiv_id: '2611.26632'
   url: https://arxiv.org/abs/2611.26632
@@ -15807,7 +15911,7 @@
 - id: arxiv:2611.31074
   arxiv_id: '2611.31074'
   url: https://arxiv.org/abs/2611.31074
-  title: Fifth-order KdV solitary waves in a nonlinear electrical transmission line
+  title: Fifth-order Korteweg–de Vries solitary waves in a nonlinear electrical transmission line
   authors:
   - Loïc Fache
   - Filip Novkoski
@@ -15816,26 +15920,25 @@
   submitted_at: '2026-11-23T17:27:58Z'
   updated: '2026-11-23'
   version: v1
-  metadata_checked_at: '2026-11-27'
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - nlin.PS
   - physics.flu-dyn
   doi: 10.1103/s3lz-c1qf
   journal: Physical Review Research
   year: 2026
-  published: '2026-11-20'
+  published: '2026-12-17'
   first_online_evidence:
     url: https://api.crossref.org/works/10.1103/s3lz-c1qf
-    date: '2026-11-20'
-    statement: Publisher-deposited published-online.date-parts = [2026, 11, 20]
-    unassigned:
-    - volume
-    - issue
-    - locator
+    date: '2026-12-17'
+    statement: published-online.date-parts = [2026, 12, 17]
   keywords:
   - fifth-order KdV
   - electrical transmission line
   - solitary waves
+  volume: '8'
+  issue: '4'
+  article_number: '043264'
 - id: arxiv:2611.28514
   arxiv_id: '2611.28514'
   url: https://arxiv.org/abs/2611.28514
@@ -15848,26 +15951,25 @@
   submitted_at: '2026-11-21T03:03:11Z'
   updated: '2026-11-21'
   version: v1
-  metadata_checked_at: '2026-11-27'
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - cond-mat.quant-gas
   - nlin.PS
   doi: 10.1103/qfqj-6wsy
   journal: Physical Review E
   year: 2026
-  published: '2026-11-20'
+  published: '2026-12-10'
   first_online_evidence:
     url: https://api.crossref.org/works/10.1103/qfqj-6wsy
-    date: '2026-11-20'
-    statement: Publisher-deposited published-online.date-parts = [2026, 11, 20]
-    unassigned:
-    - volume
-    - issue
-    - locator
+    date: '2026-12-10'
+    statement: published-online.date-parts = [2026, 12, 10]
   keywords:
   - spin–orbit coupling
   - modulation instability
   - breather
+  volume: '114'
+  issue: '6'
+  article_number: '064213'
 - id: arxiv:2604.27885
   arxiv_id: '2604.27885'
   url: https://arxiv.org/abs/2604.27885
@@ -15879,26 +15981,25 @@
   submitted_at: '2026-04-30T14:03:27Z'
   updated: '2026-11-24'
   version: v3
-  metadata_checked_at: '2026-11-27'
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - cond-mat.quant-gas
   - hep-th
   doi: 10.1103/f8mx-vsfw
   journal: Physical Review Research
   year: 2026
-  published: '2026-11-20'
+  published: '2026-12-14'
   first_online_evidence:
     url: https://api.crossref.org/works/10.1103/f8mx-vsfw
-    date: '2026-11-20'
-    statement: Publisher-deposited published-online.date-parts = [2026, 11, 20]
-    unassigned:
-    - volume
-    - issue
-    - locator
+    date: '2026-12-14'
+    statement: published-online.date-parts = [2026, 12, 14]
   keywords:
   - matrix NLS
   - spinor Bose gas
   - Bethe ansatz
+  volume: '8'
+  issue: '4'
+  article_number: '043252'
 - id: arxiv:2606.11146
   arxiv_id: '2606.11146'
   url: https://arxiv.org/abs/2606.11146
@@ -16306,17 +16407,17 @@
   - Painlevé XXXIV
   - Riemann–Hilbert problem
 - id: arxiv:2611.39360
-  arxiv_id: '2611.39360'
-  url: https://arxiv.org/abs/2611.39360
   title: 'Hamiltonian Legendrian Curve Flows in Sasakian 3-Space Forms: mKdV equations and pseudo-Hermitian Geometry'
   authors:
   - Shimpei Kobayashi
+  url: https://arxiv.org/abs/2611.39360
+  arxiv_id: '2611.39360'
   doi: null
   submitted: '2026-11-29'
   submitted_at: '2026-11-29T05:37:21Z'
-  updated: '2026-11-29'
-  version: v1
-  metadata_checked_at: '2026-12-01'
+  updated: '2026-12-24'
+  version: v2
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - math.DG
   keywords:
@@ -16324,6 +16425,11 @@
   - Legendrian curves
   - Sasakian geometry
   - periodic wave profiles
+  - 聚焦 mKdV
+  - Legendrian 曲线
+  - Heisenberg 群
+  - 闭合条件
+  - 有理转数
 - id: arxiv:2611.39415
   arxiv_id: '2611.39415'
   url: https://arxiv.org/abs/2611.39415
@@ -18100,7 +18206,7 @@
   - 波破裂
   - 初始动量
 - id: arxiv:2612.10534
-  title: Failure of time almost periodicity for the defocusing cubic NLS with smooth limit-periodic initial data
+  title: Failure of time almost periodicity for KdV and the defocusing cubic NLS with smooth limit-periodic initial data
   authors:
   - Shuo Zhang
   url: https://arxiv.org/abs/2612.10534
@@ -18108,9 +18214,9 @@
   doi: null
   submitted: '2026-12-07'
   submitted_at: '2026-12-07T07:47:42Z'
-  updated: '2026-12-07'
-  version: v1
-  metadata_checked_at: '2026-12-12'
+  updated: '2026-12-11'
+  version: v2
+  metadata_checked_at: '2026-12-26'
   arxiv_categories:
   - math.AP
   keywords:
@@ -18119,6 +18225,11 @@
   - 时间概周期
   - Deift conjecture
   - Birkhoff coordinates
+  - KdV
+  - Deift 问题
+  - Stepanov 概周期
+  - 散焦三次 NLS
+  - 空间概周期
 - id: arxiv:2612.10797
   title: A non-commutative sixth $q$-Painlevé hierarchy
   authors:
@@ -19201,3 +19312,3678 @@
   - 低正则性
   - 整体适定性
   - 修正能量
+- id: arxiv:2508.13883
+  title: Properties of the temporal transfer matrix in integrable Floquet circuits
+  authors:
+  - Ilya Vilkoviskiy
+  - Kirill Matirko
+  url: https://arxiv.org/abs/2508.13883
+  arxiv_id: '2508.13883'
+  doi: 10.21468/scipostphyscore.9.4.086
+  submitted: '2025-08-19'
+  submitted_at: '2025-08-19T14:44:41Z'
+  updated: '2026-09-07'
+  version: v3
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - quant-ph
+  journal: SciPost Physics Core
+  year: 2026
+  volume: '9'
+  issue: '4'
+  article_number: 086
+  published: '2026-12-14'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.21468/scipostphyscore.9.4.086
+    date: '2026-12-14'
+    statement: published-online.date-parts = [2026, 12, 14]
+  keywords:
+  - XXZ
+  - Floquet 线路
+  - 时间转移矩阵
+  - Jordan 块
+  - Bethe 波函数
+  - 影响矩阵
+- id: arxiv:2612.17822
+  title: 'On the two-component Camassa-Holm equation: KP reductions and integrable discretizations'
+  authors:
+  - Han-Han Sheng
+  - Bao-Feng Feng
+  - Guo-Fu Yu
+  url: https://arxiv.org/abs/2612.17822
+  arxiv_id: '2612.17822'
+  doi: null
+  submitted: '2026-12-11'
+  submitted_at: '2026-12-11T01:02:25Z'
+  updated: '2026-12-11'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  - math-ph
+  keywords:
+  - 双分量 Camassa–Holm
+  - 2CH
+  - 可积离散化
+  - 离散 KP
+  - Gram 行列式
+  - Lax 对
+- id: arxiv:2612.18037
+  title: Uniqueness of prescribed-node radial bound states for a nonlinear Schrödinger equation with harmonic potential
+  authors:
+  - Wenjing Chen
+  - Zexi Wang
+  url: https://arxiv.org/abs/2612.18037
+  arxiv_id: '2612.18037'
+  doi: null
+  submitted: '2026-12-11'
+  submitted_at: '2026-12-11T06:27:58Z'
+  updated: '2026-12-11'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 非线性 Schrödinger 方程
+  - 谐振子势
+  - 径向束缚态
+  - 节点分类
+  - 唯一性
+- id: arxiv:2612.18076
+  title: Ill-posedness for sign-changing Schrödinger dispersion
+  authors:
+  - Felice Iandoli
+  url: https://arxiv.org/abs/2612.18076
+  arxiv_id: '2612.18076'
+  doi: null
+  submitted: '2026-12-11'
+  submitted_at: '2026-12-11T07:16:25Z'
+  updated: '2026-12-11'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  metadata_note: The AMS lists 10.1090/proc/18066 under accepted articles in press. Formal journal publication has not been established. This entry tracks the independent arXiv
+    announcement.
+  keywords:
+  - quasilinear Schrödinger
+  - 非线性薛定谔方程
+  - 变号色散
+  - 强不适定
+  - 强度依赖色散
+- id: arxiv:2612.18754
+  title: Exponential stabilization of the Airy and Korteweg--de Vries equations on looping-edge graphs
+  authors:
+  - Alexander Muñoz
+  url: https://arxiv.org/abs/2612.18754
+  arxiv_id: '2612.18754'
+  doi: null
+  submitted: '2026-12-11'
+  submitted_at: '2026-12-11T16:12:24Z'
+  updated: '2026-12-11'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - math.OC
+  keywords:
+  - KdV
+  - Airy operator
+  - 度量图
+  - 指数稳定
+  - 阻尼
+- id: arxiv:2612.18794
+  title: Quasiperiodic tori for the periodic Zakharov system
+  authors:
+  - Huining Xue
+  - Xiaoping Yuan
+  - Jing Zhang
+  url: https://arxiv.org/abs/2612.18794
+  arxiv_id: '2612.18794'
+  doi: null
+  submitted: '2026-12-11'
+  submitted_at: '2026-12-11T16:31:27Z'
+  updated: '2026-12-11'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Zakharov system
+  - 拟周期解
+  - 准周期环面
+  - 共振
+  - 正规形
+- id: arxiv:2612.18816
+  title: 'Fundamental Site-Centered DNLS States in Two- and Three-Dimensional Lattices: A Comparative Study'
+  authors:
+  - P. G. Kevrekidis
+  - Su Yang
+  url: https://arxiv.org/abs/2612.18816
+  arxiv_id: '2612.18816'
+  doi: null
+  submitted: '2026-12-11'
+  submitted_at: '2026-12-11T16:51:38Z'
+  updated: '2026-12-11'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.PS
+  keywords:
+  - 离散 NLS
+  - discrete nonlinear Schrödinger
+  - DNLS
+  - Lieb 格点
+  - Vakhitov–Kolokolov
+  - 谱稳定性
+- id: arxiv:2612.18992
+  title: Tau functions in the dimer model
+  authors:
+  - Tomas Berggren
+  - Alexei Borodin
+  - Terrence George
+  url: https://arxiv.org/abs/2612.18992
+  arxiv_id: '2612.18992'
+  doi: null
+  submitted: '2026-12-11'
+  submitted_at: '2026-12-11T18:47:34Z'
+  updated: '2026-12-11'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.CO
+  - math-ph
+  - math.AG
+  keywords:
+  - dimer model
+  - 二聚体
+  - tau function
+  - Kasteleyn
+  - 谱曲线
+  - Fay 恒等式
+- id: arxiv:2612.18999
+  title: Integration of a two-component system for dispersive shock waves in the Korteweg--de Vries equation
+  authors:
+  - R. N. Garifullin
+  url: https://arxiv.org/abs/2612.18999
+  arxiv_id: '2612.18999'
+  doi: null
+  submitted: '2026-12-11'
+  submitted_at: '2026-12-11T18:49:01Z'
+  updated: '2026-12-11'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  - math-ph
+  keywords:
+  - KdV
+  - dispersive shock waves
+  - 椭圆波
+  - Abel 积分
+  - 超几何方程
+- id: doi:10.1016/j.optcom.2026.134052
+  title: Tensor-controlled finite-gap multipole solitons in a quartic Moiré lattice
+  authors:
+  - Woopyo Hong
+  - Bonghwan Kim
+  url: https://doi.org/10.1016/j.optcom.2026.134052
+  metadata_checked_at: '2026-12-26'
+  doi: 10.1016/j.optcom.2026.134052
+  journal: Optics Communications
+  year: 2027
+  volume: '626'
+  article_number: '134052'
+  published: '2026-12-14'
+  first_online_evidence:
+    url: https://www.sciencedirect.com/science/article/pii/S0030401826011922
+    date: '2026-12-14'
+    statement: Available online 14 December 2026
+    unassigned:
+    - issue
+  keywords:
+  - 莫尔晶格
+  - 多极孤子
+  - 四阶衍射
+  - Kerr 非线性
+  - 涡旋四极子
+  - 带隙孤子
+- id: arxiv:2410.01764
+  title: Integrable matrix probabilistic diffusions and the matrix stochastic heat equation
+  authors:
+  - Alexandre Krajenbrink
+  - Pierre Le Doussal
+  url: https://arxiv.org/abs/2410.01764
+  arxiv_id: '2410.01764'
+  doi: 10.1103/yw8b-hmtv
+  submitted: '2024-10-02'
+  submitted_at: '2024-10-02T17:18:09Z'
+  updated: '2026-12-14'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.stat-mech
+  - cond-mat.dis-nn
+  - math-ph
+  - math.PR
+  - nlin.SI
+  journal: Physical Review E
+  year: 2026
+  volume: '112'
+  issue: '3'
+  article_number: L032102
+  published: '2025-09-17'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1103/yw8b-hmtv
+    date: '2025-09-17'
+    statement: published-online.date-parts = [2025, 9, 17]
+  keywords:
+  - 矩阵随机热方程
+  - MSHE
+  - 矩阵 NLS
+  - 逆散射
+  - log-Gamma 聚合物
+  - Lyapunov 指数
+- id: arxiv:2508.19216
+  title: Momentum-mass normalized dark-bright solitons to one dimensional Gross-Pitaevskii systems
+  authors:
+  - Salvador López-Martínez
+  url: https://arxiv.org/abs/2508.19216
+  arxiv_id: '2508.19216'
+  doi: null
+  submitted: '2025-08-26'
+  submitted_at: '2025-08-26T17:27:31Z'
+  updated: '2026-12-14'
+  version: v4
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 双组分 Gross–Pitaevskii
+  - 暗亮孤子
+  - 约束极小化
+  - 次音速
+  - 集中紧性
+- id: arxiv:2605.10309
+  title: Exponential Decay of $L^2$-Solutions to Stochastic Nonlinear Schrödinger Equations Driven by Continuous Martingales
+  authors:
+  - Isamu Dôku
+  - Shunya Hashimoto
+  - Shuji Machihara
+  url: https://arxiv.org/abs/2605.10309
+  arxiv_id: '2605.10309'
+  doi: null
+  submitted: '2026-05-11'
+  submitted_at: '2026-05-11T10:10:40Z'
+  updated: '2026-12-14'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  - math.AP
+  keywords:
+  - 随机 NLS
+  - 连续鞅
+  - 二次变差
+  - 逐路径衰减
+  - 乘性噪声
+- id: arxiv:2605.18651
+  title: Arbitrary-genus dark soliton gases in the defocusing nonlinear Schrödinger hydrodynamics
+  authors:
+  - Marco Bertola
+  - Deng-Shan Wang
+  - Peng Yan
+  - Dinghao Zhu
+  url: https://arxiv.org/abs/2605.18651
+  arxiv_id: '2605.18651'
+  doi: null
+  submitted: '2026-05-18'
+  submitted_at: '2026-05-18T16:57:24Z'
+  updated: '2026-12-14'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - math.AP
+  - nlin.PS
+  - nlin.SI
+  keywords:
+  - 散焦 NLS
+  - 暗孤子气
+  - 有限密度
+  - Fredholm 行列式
+  - Riemann–Hilbert
+  - 非线性最速下降
+  - 有限带
+  - 任意亏格
+- id: arxiv:2609.28034
+  title: Energy conservation of weak solutions and an Onsager-type criterion for the two-component Camassa–Holm system
+  authors:
+  - Jingjing Liu
+  - Zhaoyu Sun
+  url: https://arxiv.org/abs/2609.28034
+  arxiv_id: '2609.28034'
+  doi: 10.3934/dcdsb.2026.104236
+  submitted: '2026-09-23'
+  submitted_at: '2026-09-23T12:56:55Z'
+  updated: '2026-12-13'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  journal: Discrete and Continuous Dynamical Systems - B
+  year: 2027
+  volume: '44'
+  article_number: '104236'
+  published: '2026-11-13'
+  first_online_evidence:
+    url: https://www.aimsciences.org/article/doi/10.3934/dcdsb.2026.104236
+    date: '2026-11-13'
+    statement: 'Published online: November 13, 2026'
+    unassigned:
+    - issue
+  keywords:
+  - 双分量 Camassa–Holm
+  - Onsager 判据
+  - 弱解
+  - 能量缺陷
+  - 唯一性
+- id: arxiv:2610.39146
+  title: Scattering and Conditional Blow-Up Bounds for Nonlinear Schrödinger Equations with the Logarithmic Laplacian
+  authors:
+  - Hichem Hajaiej
+  url: https://arxiv.org/abs/2610.39146
+  arxiv_id: '2610.39146'
+  doi: null
+  submitted: '2026-10-29'
+  submitted_at: '2026-10-29T01:36:36Z'
+  updated: '2026-12-12'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  metadata_note: The v2 PDF abstract and nonlinear superposition results specify the dispersion and scattering hypotheses more precisely than the arXiv landing page.
+  keywords:
+  - 对数 Laplace 算子
+  - NLS
+  - 非线性叠加
+  - 双向散射
+  - 弱强唯一性
+- id: arxiv:2612.19162
+  title: 'Emptiness formation in the XXZ spin chain: a hydrodynamic solution'
+  authors:
+  - Charles Jordan
+  - Alexander G. Abanov
+  url: https://arxiv.org/abs/2612.19162
+  arxiv_id: '2612.19162'
+  doi: null
+  submitted: '2026-12-08'
+  submitted_at: '2026-12-08T18:26:48Z'
+  updated: '2026-12-08'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.stat-mech
+  - cond-mat.quant-gas
+  - math-ph
+  keywords:
+  - XXZ
+  - 空串概率
+  - 流体力学瞬子
+  - 大偏差
+- id: arxiv:2612.19601
+  title: Space-time asymptotics of a time-dependent sine-kernel determinant and Painlevé IV transitions
+  authors:
+  - Zhi-Xuan Meng
+  - Shuai-Xia Xu
+  - Yu-Qiu Zhao
+  url: https://arxiv.org/abs/2612.19601
+  arxiv_id: '2612.19601'
+  doi: null
+  submitted: '2026-12-12'
+  submitted_at: '2026-12-12T03:26:32Z'
+  updated: '2026-12-12'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  keywords:
+  - 正弦核
+  - Fredholm determinant
+  - defocusing NLS
+  - Riemann–Hilbert
+  - Painlevé IV
+  - 相变
+  - 连接公式
+- id: arxiv:2612.19700
+  title: Local Cubic Field Theory for Antiferromagnetic Domain Walls under Spin-Orbit Field
+  authors:
+  - J. A. Vélez
+  - Marta Yanguas
+  - Mu-Kun Lee
+  - Theodor Griepe
+  - D. Laroze
+  - Masahito Mochizuki
+  - U. Atxitia
+  - R. M. Otxoa
+  url: https://arxiv.org/abs/2612.19700
+  arxiv_id: '2612.19700'
+  doi: null
+  submitted: '2026-12-12'
+  submitted_at: '2026-12-12T06:37:19Z'
+  updated: '2026-12-12'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.mes-hall
+  - nlin.PS
+  keywords:
+  - sine-Gordon
+  - 反铁磁畴壁
+  - 自旋波谱
+  - 拓扑孤子
+- id: arxiv:2612.20087
+  title: On negative-order dispersion relations of elliptic solitons
+  authors:
+  - Qing-ping Lu
+  - Ying-ying Sun
+  - Da-jun Zhang
+  url: https://arxiv.org/abs/2612.20087
+  arxiv_id: '2612.20087'
+  doi: null
+  submitted: '2026-12-12'
+  submitted_at: '2026-12-12T16:11:28Z'
+  updated: '2026-12-12'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  keywords:
+  - 椭圆孤子
+  - 负流
+  - AKP
+  - 离散 Toda
+  - 连续极限
+- id: arxiv:2612.20393
+  title: From the three-soliton condition to the $N$-soliton conditions for irreducible symbols and selected reducible families
+  authors:
+  - Shi Zhenhua
+  url: https://arxiv.org/abs/2612.20393
+  arxiv_id: '2612.20393'
+  doi: null
+  submitted: '2026-12-13'
+  submitted_at: '2026-12-13T03:41:31Z'
+  updated: '2026-12-13'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  keywords:
+  - Hirota
+  - 三孤子条件
+  - N-soliton condition
+  - 双线性方程
+  - 色散簇
+- id: arxiv:2612.20705
+  title: 'Large deviations of nonstationary mass transfer in a weakly asymmetric zero-range process: an exact inverse-scattering solution'
+  authors:
+  - Baruch Meerson
+  url: https://arxiv.org/abs/2612.20705
+  arxiv_id: '2612.20705'
+  doi: null
+  submitted: '2026-12-13'
+  submitted_at: '2026-12-13T12:33:16Z'
+  updated: '2026-12-13'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.stat-mech
+  - math-ph
+  - math.PR
+  - nlin.SI
+  keywords:
+  - 逆散射
+  - Levi system
+  - 零程过程
+  - 宏观涨落理论
+  - 大偏差
+- id: arxiv:2612.21373
+  title: Orbital Stability of Peakons for the $b$-Family of Equations
+  authors:
+  - Yonghong Chen
+  - Zhijun Qiao
+  url: https://arxiv.org/abs/2612.21373
+  arxiv_id: '2612.21373'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T02:49:15Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - peakon
+  - b-family
+  - 峰子
+  - 轨道稳定性
+  - Camassa–Holm
+  - Degasperis–Procesi
+- id: arxiv:2612.21411
+  title: Hybrid quantum inverse scattering for soliton and radiation dynamics in reduced AKNS systems
+  authors:
+  - Hongjuan Tian
+  - Jiaxi Peng
+  - Hu Jin
+  url: https://arxiv.org/abs/2612.21411
+  arxiv_id: '2612.21411'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T03:22:07Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  - math-ph
+  - quant-ph
+  keywords:
+  - AKNS
+  - 混合量子逆散射
+  - HQ-IST
+  - GLM
+  - NLS
+  - mKdV
+  - 辐射
+- id: arxiv:2612.21426
+  title: A unified quantum framework for the reducible Korteweg-de Vries equations via inverse scattering
+  authors:
+  - Leyu Chen
+  - Jiaming Sun
+  - Jinhao Yuan
+  - Yuyan Ye
+  - Tiegang Liu
+  - Jin-Peng Liu
+  - Zhen Wang
+  - Kun Wang
+  url: https://arxiv.org/abs/2612.21426
+  arxiv_id: '2612.21426'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T03:33:49Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - quant-ph
+  keywords:
+  - KdV
+  - 变系数
+  - 逆散射
+  - 量子奇异值变换
+  - Marchenko equation
+- id: arxiv:2612.21559
+  title: Floquet spectra and subharmonic stability of elliptic function solutions for the derivative nonlinear Schrodinger equation
+  authors:
+  - Liming Ling
+  - Wang Tang
+  - Guo-Fu Yu
+  url: https://arxiv.org/abs/2612.21559
+  arxiv_id: '2612.21559'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T06:14:15Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  keywords:
+  - DNLS
+  - 导数非线性薛定谔方程
+  - Kaup–Newell
+  - 椭圆波
+  - Floquet spectrum
+  - 平方本征函数
+  - 次谐波稳定性
+  - subharmonic stability
+- id: arxiv:2612.21901
+  title: Critical velocities for the 1D Gross-Pitaevskii equation with a traveling measure potential
+  authors:
+  - David Arcoya
+  - Salvador López-Martínez
+  - Miguel Martínez-Teruel
+  url: https://arxiv.org/abs/2612.21901
+  arxiv_id: '2612.21901'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T10:15:51Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Gross–Pitaevskii
+  - 亚声速
+  - 测度势
+  - 行进杂质
+  - 临界速度
+- id: arxiv:2612.21993
+  title: A new Fredholm kernel for the KPZ fixed point
+  authors:
+  - Mustazee Rahman
+  url: https://arxiv.org/abs/2612.21993
+  arxiv_id: '2612.21993'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T11:08:02Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  - math-ph
+  keywords:
+  - KPZ fixed point
+  - Fredholm determinant
+  - Brownian scattering
+  - 精确分布
+- id: arxiv:2612.22005
+  title: The KPZ fixed point determines the directed landscape
+  authors:
+  - Mustazee Rahman
+  url: https://arxiv.org/abs/2612.22005
+  arxiv_id: '2612.22005'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T11:15:46Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  - math-ph
+  keywords:
+  - KPZ fixed point
+  - directed landscape
+  - 随机变分原理
+  - 可测重构
+- id: arxiv:2612.22176
+  title: Sharp mass threshold for scattering in the focusing Calogero--Moser derivative nonlinear Schrödinger equation
+  authors:
+  - Ruoci Sun
+  url: https://arxiv.org/abs/2612.22176
+  arxiv_id: '2612.22176'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T12:56:47Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Calogero–Moser
+  - CMdNLS
+  - CMDNLS
+  - DNLS
+  - 质量阈值
+  - 散射算子
+  - Hardy 空间
+- id: arxiv:2612.22253
+  title: 'Traveling waves of the Calogero--Moser derivative nonlinear Schrödinger equation: classification, stability and instability'
+  authors:
+  - Ruoci Sun
+  url: https://arxiv.org/abs/2612.22253
+  arxiv_id: '2612.22253'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T13:34:44Z'
+  updated: '2026-12-18'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Calogero–Moser
+  - CMdNLS
+  - CMDNLS
+  - DNLS
+  - 行波分类
+  - 反暗孤子
+  - 暗孤子
+  - 嵌入本征值
+  - 轨道稳定性
+- id: arxiv:2612.22410
+  title: The initial value scattering problem for one-dimensional defocusing nonlinear Schrödinger equations with subcritical long-range nonlinearities
+  authors:
+  - Hayato Miyazaki
+  url: https://arxiv.org/abs/2612.22410
+  arxiv_id: '2612.22410'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T14:57:49Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 散焦 NLS
+  - 长程非线性
+  - 修正散射
+  - 低正则性
+- id: arxiv:2612.22571
+  title: Quasi-periodic traveling waves of the Kawahara equation
+  authors:
+  - Mariia Iepishkina
+  - Xinyu Zhao
+  url: https://arxiv.org/abs/2612.22571
+  arxiv_id: '2612.22571'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T16:03:16Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Kawahara equation
+  - 准周期行波
+  - KAM
+  - Fourier 谱方法
+  - 二次分岔
+- id: arxiv:2612.22830
+  title: 'The double-power nonlinear Schrödinger equation: Strict mass monotonicity up to the mass-critical exponent'
+  authors:
+  - Julien Ricaud
+  url: https://arxiv.org/abs/2612.22830
+  arxiv_id: '2612.22830'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T18:10:14Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 双幂 NLS
+  - 驻波
+  - 质量单调性
+  - Lewin–Rota Nodari
+- id: arxiv:2612.22858
+  title: Half-space KPZ equation in the bulk
+  authors:
+  - Sayan Das
+  - Jimmy He
+  - Ran Tao
+  url: https://arxiv.org/abs/2612.22858
+  arxiv_id: '2612.22858'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T18:28:39Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  keywords:
+  - 半空间 KPZ
+  - 有向景观
+  - Tracy–Widom
+  - 边界涨落
+  - 临界过渡
+- id: arxiv:2612.22922
+  title: 'Soliton condensation for focusing NLS. Part II: Small scales in the infinite-volume limit'
+  authors:
+  - Justin Forlano
+  - Fabian Höfer
+  - Leonardo Tolomeo
+  url: https://arxiv.org/abs/2612.22922
+  arxiv_id: '2612.22922'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T18:54:40Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 聚焦 NLS
+  - Gibbs 测度
+  - 孤子凝聚
+  - 热力学极限
+  - Ornstein–Uhlenbeck
+  - 小尺度
+- id: arxiv:2608.12983
+  title: On solitary wave solutions with two-frequency parameters to the three-component system of quadratic nonlinear Schrödinger equations
+  authors:
+  - Hiroyuki Hirayama
+  - Masahiro Ikeda
+  url: https://arxiv.org/abs/2608.12983
+  arxiv_id: '2608.12983'
+  doi: null
+  submitted: '2026-08-13'
+  submitted_at: '2026-08-13T09:09:01Z'
+  updated: '2026-12-15'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 三分量 NLS
+  - 二次耦合
+  - 双频孤波
+  - 轨道稳定性
+  - 混合 Sobolev 空间
+- id: arxiv:2612.23113
+  title: 'Soliton condensation for focusing NLS. Part I: Large scales and new invariant states on the torus'
+  authors:
+  - Justin Forlano
+  - Tadahiro Oh
+  - Mamoru Okamoto
+  - Leonardo Tolomeo
+  url: https://arxiv.org/abs/2612.23113
+  arxiv_id: '2612.23113'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T18:45:57Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - math.PR
+  keywords:
+  - 聚焦 NLS
+  - mKdV
+  - Gibbs 测度
+  - 孤子凝聚
+  - 白噪声
+  - 大尺度
+- id: arxiv:2612.23157
+  title: Cyclotomic integrable boundaries from four-dimensional Chern-Simons theory
+  authors:
+  - Dong Sheng
+  - Junya Yagi
+  url: https://arxiv.org/abs/2612.23157
+  arxiv_id: '2612.23157'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T19:00:09Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - hep-th
+  - math-ph
+  - nlin.SI
+  keywords:
+  - 可积边界
+  - 反射方程
+  - Yang–Baxter
+  - Chern–Simons
+  - K-matrix
+- id: arxiv:2612.23334
+  title: KdV for completed Masur-Veech volumes and the ADGZZ large genus conjecture for REL Zero
+  authors:
+  - Martin Möller
+  - Miguel Prado
+  url: https://arxiv.org/abs/2612.23334
+  arxiv_id: '2612.23334'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T21:17:26Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AG
+  - math.DS
+  - math.GT
+  keywords:
+  - KdV hierarchy
+  - tau function
+  - Masur–Veech 体积
+  - 大亏格渐近
+- id: arxiv:2612.23425
+  title: Asymptotic stability of the planar kink for the two-dimensional $ϕ^4$ equation
+  authors:
+  - Gong Chen
+  - Zhaojie Yang
+  url: https://arxiv.org/abs/2612.23425
+  arxiv_id: '2612.23425'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T23:06:56Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 二维 φ⁴
+  - 平面扭结
+  - 内模
+  - 渐近稳定
+  - 辐射
+- id: arxiv:2612.23493
+  title: 'Kinks of generalized Korteweg-de Vries equations: asymptotic stability under a positivity condition'
+  authors:
+  - Francisco Alegría
+  - Christopher Maulén
+  url: https://arxiv.org/abs/2612.23493
+  arxiv_id: '2612.23493'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T00:28:44Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - gKdV
+  - mKdV
+  - kink
+  - 双阱势
+  - 渐近稳定性
+- id: arxiv:2612.23660
+  title: Hydrodynamic Large Deviations for the Airy Lines and the Zero Dispersion Limit of the Kadomtsev-Petviashvili Equation
+  authors:
+  - Jeremy Quastel
+  - C. Alexander Rodriguez
+  url: https://arxiv.org/abs/2612.23660
+  arxiv_id: '2612.23660'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T03:35:57Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - math.PR
+  - nlin.SI
+  keywords:
+  - Airy 线系综
+  - KP-II
+  - KdV
+  - 零色散极限
+  - 大偏差
+  - 缺陷测度
+  - Lax–Levermore
+- id: arxiv:2612.24146
+  title: 'Localization of probe pulses in spatiotemporal Bragg gratings induced by noisy soliton trains in optical fibers: Theory and simulations'
+  authors:
+  - Apiano Ferreira Morais
+  - Carlos Emidio Sampaio Nogueira
+  url: https://arxiv.org/abs/2612.24146
+  arxiv_id: '2612.24146'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T10:08:02Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.dis-nn
+  - physics.optics
+  keywords:
+  - 光纤孤子列
+  - 交叉相位调制
+  - Anderson 局域化
+  - 传递矩阵
+  - Bragg 光栅
+- id: arxiv:2612.24196
+  title: Multi-soliton solutions of the (2+1)-dimensional Estévez-Prada equation
+  authors:
+  - Aslı Pekcan
+  url: https://arxiv.org/abs/2612.24196
+  arxiv_id: '2612.24196'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T10:42:16Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  keywords:
+  - Estévez–Prada
+  - Hirota
+  - 任意多孤子
+  - Cauchy matrix
+  - Sylvester equation
+- id: arxiv:2612.24236
+  title: Inverse scattering theory for fully confined interface Hamiltonians
+  authors:
+  - Guillaume Bal
+  - Xixian Wang
+  - Zhongjian Wang
+  url: https://arxiv.org/abs/2612.24236
+  arxiv_id: '2612.24236'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T11:07:36Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - math.AP
+  - math.SP
+  keywords:
+  - 逆散射
+  - 波导
+  - 界面 Hamilton 算子
+  - 预解式
+  - 射线变换
+- id: arxiv:2612.24456
+  title: Degenerate Painlevé Hierarchies through Isomonodromic Deformations
+  authors:
+  - Mohamad Alameddine
+  url: https://arxiv.org/abs/2612.24456
+  arxiv_id: '2612.24456'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T13:22:23Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  - math-ph
+  - math.DG
+  keywords:
+  - 退化 Painlevé 层级
+  - 等单值形变
+  - 谱曲线
+  - Hamiltonian
+  - Lax 对
+- id: arxiv:2612.24459
+  title: Polynomial Q-System for the Periodic XYZ Spin Chain of Any Length
+  authors:
+  - De-liang Zhong
+  url: https://arxiv.org/abs/2612.24459
+  arxiv_id: '2612.24459'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T13:24:22Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - hep-th
+  - math-ph
+  - nlin.SI
+  keywords:
+  - XYZ spin chain
+  - Q-system
+  - Bethe ansatz
+  - 椭圆曲线
+  - Wronskian
+- id: arxiv:2612.24577
+  title: Tracy-Widom calculus, noncommutative algebra, and Edgeworth expansions for unitary ensembles
+  authors:
+  - Frederik Alexander
+  - Folkmar Bornemann
+  url: https://arxiv.org/abs/2612.24577
+  arxiv_id: '2612.24577'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T14:40:15Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  keywords:
+  - Tracy–Widom
+  - 可积核
+  - Fredholm determinant
+  - Edgeworth expansion
+  - SageMath
+- id: arxiv:2612.24610
+  title: Focusing Hartree Gibbs measures from grand-canonical Bose gases in two and three dimensions
+  authors:
+  - Lin Lü
+  url: https://arxiv.org/abs/2612.24610
+  arxiv_id: '2612.24610'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T14:56:52Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - math.AP
+  - math.PR
+  keywords:
+  - Hartree
+  - Gibbs 测度
+  - 玻色气体
+  - 聚焦
+  - 高温极限
+- id: arxiv:2612.24769
+  title: Linear reductions of Laplace sequences and Lax pairs for semi-discrete equations
+  authors:
+  - Maria Kuznetsova
+  url: https://arxiv.org/abs/2612.24769
+  arxiv_id: '2612.24769'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T16:09:11Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  keywords:
+  - Laplace 序列
+  - 半离散方程
+  - Lax pair
+  - 递推算子
+  - 广义对称
+- id: arxiv:2612.24938
+  title: A note on the sharp growth of Sobolev norms for the defocusing cubic NLS on the square torus
+  authors:
+  - Xi Chen
+  url: https://arxiv.org/abs/2612.24938
+  arxiv_id: '2612.24938'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T17:28:45Z'
+  updated: '2026-12-16'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 散焦三次 NLS
+  - Sobolev 范数增长
+  - 能量级联
+  - Bourgain 猜想
+- id: arxiv:2612.24996
+  title: Spectral instability of finite-depth Stokes waves of arbitrary amplitude
+  authors:
+  - Luis Miguel Rodrigues
+  - Changzhen Sun
+  - Zhao Yang
+  url: https://arxiv.org/abs/2612.24996
+  arxiv_id: '2612.24996'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T17:59:30Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - math.SP
+  keywords:
+  - 有限水深
+  - Stokes 波
+  - 谱不稳定性
+  - Krein 符号
+  - 高频谱
+- id: arxiv:2612.25003
+  title: Modulational instabilities of short-crested waves due to crossing seas in deep water
+  authors:
+  - Malek Abid
+  - Christian Kharif
+  - Marc Francius
+  url: https://arxiv.org/abs/2612.25003
+  arxiv_id: '2612.25003'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T18:02:39Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - physics.flu-dyn
+  - nlin.SI
+  keywords:
+  - 耦合 NLS
+  - CNLS
+  - 交叉海浪
+  - 调制不稳定性
+  - 四波共振
+- id: arxiv:2603.26493
+  title: 'Mixed-dispersion Schrödinger equations and Gagliardo-Nirenberg inequalities: ground states with critical mass and optimizers'
+  authors:
+  - Zhisu Liu
+  - Giulio Romani
+  - Yu Su
+  url: https://arxiv.org/abs/2603.26493
+  arxiv_id: '2603.26493'
+  doi: null
+  submitted: '2026-03-27'
+  submitted_at: '2026-03-27T14:56:49Z'
+  updated: '2026-12-16'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 混合色散 NLS
+  - 临界质量
+  - 能量基态
+  - Gagliardo–Nirenberg 不等式
+  - 最优函数
+- id: arxiv:2612.25680
+  title: 'Bilinear Ernst equations: Projective structure and Pfaffian solutions'
+  authors:
+  - Arsen R. Melikyan
+  - Aleksandr Pinzul
+  url: https://arxiv.org/abs/2612.25680
+  arxiv_id: '2612.25680'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T00:31:25Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - hep-th
+  - gr-qc
+  - math-ph
+  - nlin.SI
+  keywords:
+  - Ernst 方程
+  - Pfaffian
+  - Hirota 双线性法
+  - Grassmann 表示
+- id: arxiv:2612.25846
+  title: Orbital Stability of Periodic Peakons for the Degasperis--Procesi Equation
+  authors:
+  - Yue Liu
+  - Wei Luo
+  - Jun Wang
+  - Zhaoyang Yin
+  url: https://arxiv.org/abs/2612.25846
+  arxiv_id: '2612.25846'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T03:58:59Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Degasperis–Procesi
+  - 周期峰子
+  - 轨道稳定性
+  - peakon
+  - 弱解
+- id: arxiv:2612.26125
+  title: Strict Mass Monotonicity for the Two-Dimensional Gross-Pitaevskii Equation with Harmonic and Quartic Traps
+  authors:
+  - Mengxue Bai
+  url: https://arxiv.org/abs/2612.26125
+  arxiv_id: '2612.26125'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T08:16:50Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Gross–Pitaevskii
+  - 谐振子势
+  - 四次势阱
+  - 质量单调性
+  - 驻波
+- id: arxiv:2612.26427
+  title: 'Orbital Stability of Smooth Solitary Waves for the Novikov Equation: An Analytic Proof'
+  authors:
+  - Xijun Deng
+  - Stephane Lafortune
+  url: https://arxiv.org/abs/2612.26427
+  arxiv_id: '2612.26427'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T11:53:24Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - nlin.PS
+  - nlin.SI
+  keywords:
+  - Novikov equation
+  - 轨道稳定性
+  - Hessian
+  - Vakhitov–Kolokolov
+- id: arxiv:2612.26440
+  title: $L^2$-Asymptotic Stability of Oscillatory Shocks for KdV-Burgers Equation under Large Perturbations
+  authors:
+  - Geng Chen
+  - Namhyun Eun
+  - Yannan Shen
+  url: https://arxiv.org/abs/2612.26440
+  arxiv_id: '2612.26440'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T12:05:51Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - KdV–Burgers
+  - 振荡激波
+  - 大扰动
+  - 收缩估计
+  - 衰减率
+- id: arxiv:2612.26475
+  title: The Tracy--Widom distribution for $β=2n$ and the matrix Painlevé II equation
+  authors:
+  - Dong Wang
+  - Shuai-Xia Xu
+  url: https://arxiv.org/abs/2612.26475
+  arxiv_id: '2612.26475'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T12:27:17Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  - math.CA
+  - nlin.SI
+  keywords:
+  - Tracy–Widom
+  - 矩阵 Painlevé II
+  - Riemann–Hilbert
+  - Hastings–McLeod
+  - 尾渐近
+- id: arxiv:2612.26476
+  title: Well-posedness and small-data scattering for mass-critical NLS with stochastic nonlinearity
+  authors:
+  - Reika Fukuizumi
+  - Rowan Killip
+  - Monica Vişan
+  url: https://arxiv.org/abs/2612.26476
+  arxiv_id: '2612.26476'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T12:30:07Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 随机 NLS
+  - 白噪声
+  - 非线性随机系数
+  - 小数据散射
+- id: arxiv:2612.26509
+  title: 'Singularity formation in integrable PDE: a spectral-theoretic perspective'
+  authors:
+  - Patrick Gérard
+  - Alexander Pushnitski
+  url: https://arxiv.org/abs/2612.26509
+  arxiv_id: '2612.26509'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T12:50:28Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Benjamin–Ono
+  - Calogero–Sutherland
+  - Burgers
+  - Hardy 空间
+  - Lax 算子
+  - 等距算子
+  - 奇性形成
+- id: arxiv:2612.26626
+  title: Unstable spectra of near-extreme Stokes waves across all Floquet exponents
+  authors:
+  - Jian Li
+  - Shaojie Yang
+  url: https://arxiv.org/abs/2612.26626
+  arxiv_id: '2612.26626'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T14:16:01Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 深水 Stokes 波
+  - 极限波
+  - Floquet exponent
+  - 谱不稳定性
+- id: arxiv:2612.26677
+  title: Growth of Sobolev norm for NLS with a multiplicative potential
+  authors:
+  - Dario Bambusi
+  - Marcel Guardia
+  - Beatrice Langella
+  url: https://arxiv.org/abs/2612.26677
+  arxiv_id: '2612.26677'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T14:39:42Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - math.DS
+  keywords:
+  - 三次 NLS
+  - 乘法势
+  - Sobolev 范数增长
+  - 二维环面
+- id: arxiv:2612.26708
+  title: Six vertex model with a general integrable reflecting end from modified algebraic Bethe ansatz
+  authors:
+  - Samuel Belliard
+  - Rodrigo A. Pimenta
+  url: https://arxiv.org/abs/2612.26708
+  arxiv_id: '2612.26708'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T14:51:28Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - cond-mat.stat-mech
+  - hep-th
+  keywords:
+  - 六顶点模型
+  - 可积反射边界
+  - 代数 Bethe 拟设
+  - 配分函数
+  - Tsuchiya 行列式
+- id: arxiv:2612.26723
+  title: Self-organized soliton crystals in exceptional-point semiconductor lasers
+  authors:
+  - Artem Prokoshin
+  - Saud Alabdulal
+  - Xiangpeng Ou
+  - Mikhail Mishevskii
+  - Nikita Kondratiev
+  - Aram Mkrtchyan
+  - Yating Wan
+  url: https://arxiv.org/abs/2612.26723
+  arxiv_id: '2612.26723'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T14:59:30Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - physics.optics
+  keywords:
+  - 光学孤子晶体
+  - 例外点
+  - 半导体激光器
+  - 参量增益
+  - 光频梳
+- id: arxiv:2612.26818
+  title: Super power-law long time dynamical localization for nonlinear disordered Schrödinger equation
+  authors:
+  - Lufang Mi
+  - Yingte Sun
+  - Peizhen Wang
+  - Juan Zhao
+  url: https://arxiv.org/abs/2612.26818
+  arxiv_id: '2612.26818'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T15:39:58Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - math.AP
+  keywords:
+  - 离散 NLS
+  - 随机势
+  - 拟周期势
+  - 动力学局域化
+  - 长时间估计
+- id: arxiv:2612.26825
+  title: Sharp $L^p$ Asymptotics, Critical Phase Transition, and Large-Time Profiles for the Time-Discrete Airy Kernel
+  authors:
+  - Edgardo Alvarez
+  - Fernando A. Gallego
+  - Marina Murillo-Arcila
+  url: https://arxiv.org/abs/2612.26825
+  arxiv_id: '2612.26825'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T15:44:57Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Airy 方程
+  - 后向 Euler
+  - 离散色散
+  - 临界指数
+  - 核渐近
+- id: arxiv:2612.27129
+  title: Mirrors of $q$-Painlevé surfaces and mock modularity
+  authors:
+  - Yuma Mizuno
+  url: https://arxiv.org/abs/2612.27129
+  arxiv_id: '2612.27129'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T18:26:17Z'
+  updated: '2026-12-17'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AG
+  - math.CV
+  - math.NT
+  keywords:
+  - q-Painlevé
+  - 镜像对称
+  - theta 基
+  - 拟 Jacobi 形式
+  - Gromov–Witten
+- id: arxiv:2612.27138
+  title: Integrability of the Floquet-PXP model
+  authors:
+  - Thomas M. Edge
+  - Katja Klobas
+  url: https://arxiv.org/abs/2612.27138
+  arxiv_id: '2612.27138'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T18:30:17Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.stat-mech
+  - math-ph
+  - nlin.CG
+  - nlin.SI
+  - quant-ph
+  keywords:
+  - Floquet-PXP
+  - Rule 201
+  - Bethe ansatz
+  - 热力学极限
+  - 准粒子
+- id: arxiv:2612.27183
+  title: Nonlocal integrable equations from string worldsheet symmetries
+  authors:
+  - Ilmar Gahramanov
+  - Ali Pazarci
+  url: https://arxiv.org/abs/2612.27183
+  arxiv_id: '2612.27183'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T18:49:32Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - hep-th
+  - nlin.SI
+  keywords:
+  - AKNS
+  - 非局域 NLS
+  - 弦世界面
+  - 复 sine-Gordon
+  - Pohlmeyer reduction
+- id: arxiv:2612.27723
+  title: Simple wave-breaking criteria for a generalized Degasperis-Procesi equation
+  authors:
+  - Chong Lai
+  url: https://arxiv.org/abs/2612.27723
+  arxiv_id: '2612.27723'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T01:21:48Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Degasperis–Procesi
+  - DP 方程
+  - 波破裂
+  - 特征线
+  - 寿命估计
+- id: arxiv:2612.27938
+  title: Scattering for the repulsive Schrödinger--Poisson system at positive density
+  authors:
+  - Chanjin You
+  url: https://arxiv.org/abs/2612.27938
+  arxiv_id: '2612.27938'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T05:20:10Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - math-ph
+  keywords:
+  - Schrödinger–Poisson
+  - 非零背景
+  - Madelung 变换
+  - 时空共振
+  - 散射
+- id: arxiv:2612.28064
+  title: Construction of ring blow-up solutions for radial nonlinear Schrödinger equation in dimension $3$
+  authors:
+  - Yuanyuan Zhao
+  url: https://arxiv.org/abs/2612.28064
+  arxiv_id: '2612.28064'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T07:09:22Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 三维 NLS
+  - 三次五次非线性
+  - 环状爆破
+  - log-log law
+- id: arxiv:2612.28363
+  title: Bright localized solutions to the driven-dissipative defocusing nonlinear Schrödinger equation in (2+1)D
+  authors:
+  - Johan Wärnegård
+  - Qiang Du
+  url: https://arxiv.org/abs/2612.28363
+  arxiv_id: '2612.28363'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T10:41:11Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.PS
+  - math.AP
+  - math.NA
+  keywords:
+  - 驱动耗散 NLS
+  - 散焦
+  - 亮孤子
+  - 径向失稳
+  - Bogoliubov–de Gennes
+  - 亚稳态
+- id: arxiv:2612.28668
+  title: Instability, blow up and relative orbital stability of the algebraic sonic good-KBK soliton
+  authors:
+  - André de Laire
+  - Olivier Goubet
+  - Claudio Muñoz
+  url: https://arxiv.org/abs/2612.28668
+  arxiv_id: '2612.28668'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T13:33:04Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Kaup–Broer–Kupershmidt
+  - KBK
+  - 音速孤子
+  - 代数衰减
+  - 轨道不稳定性
+  - 有限时爆破
+- id: arxiv:2612.28709
+  title: Toda Lattices and Isomonodromic Tau-Functions Associated with CUE Joint Moments
+  authors:
+  - Dan Dai
+  - Han-Han Sheng
+  - Fei Wei
+  url: https://arxiv.org/abs/2612.28709
+  arxiv_id: '2612.28709'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T13:55:13Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - math.CA
+  - math.NT
+  keywords:
+  - Painlevé III
+  - Toda 格子
+  - Riemann–Hilbert
+  - CUE
+  - 等单值变形
+  - tau 函数
+- id: arxiv:2612.28779
+  title: Improved existence time for nonlinear dispersive equations and systems
+  authors:
+  - Benjamin Melinand
+  - Nadia Skoglund Taki
+  url: https://arxiv.org/abs/2612.28779
+  arxiv_id: '2612.28779'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T14:27:57Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Boussinesq
+  - 浅水波
+  - Strichartz 估计
+  - 长时间存在性
+- id: arxiv:2612.28919
+  title: Singular limit of normalized mountain-pass solutions to the nonlinear Schrödinger equation on lattice graphs and metric grids
+  authors:
+  - Chao Ji
+  - Kai Sheng
+  url: https://arxiv.org/abs/2612.28919
+  arxiv_id: '2612.28919'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T15:26:30Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 格点 NLS
+  - 度量图
+  - 质量临界
+  - 山路解
+  - 连续极限
+- id: arxiv:2612.29027
+  title: Hamiltonian instability bounds and spectral stability in the parametrically driven nonlinear Schrödinger equation
+  authors:
+  - Xijun Hu
+  - Huatong Shen
+  url: https://arxiv.org/abs/2612.29027
+  arxiv_id: '2612.29027'
+  doi: null
+  submitted: '2026-12-11'
+  submitted_at: '2026-12-11T08:51:25Z'
+  updated: '2026-12-11'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - math.DS
+  keywords:
+  - Hamilton 算子
+  - 谱稳定性
+  - 参数驱动 NLS
+  - Morse 指数
+  - 阻尼
+- id: arxiv:2612.29030
+  title: 'Hamiltonian operators of the first and higher orders: compatibility and reciprocal invariance'
+  authors:
+  - Paolo Lorenzoni
+  - Stanislav Opanasenko
+  - Raffaele Vitolo
+  url: https://arxiv.org/abs/2612.29030
+  arxiv_id: '2612.29030'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T16:06:23Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  - math-ph
+  keywords:
+  - Hamiltonian operator
+  - Miura 变换
+  - 倒易变换
+  - Schouten bracket
+  - 弱非局部算子
+- id: arxiv:2609.26424
+  title: The KPZ Upper-Tail Field as a KPZ Fixed Point with Brownian Wedge Initial Data
+  authors:
+  - Ruixuan Zhang
+  url: https://arxiv.org/abs/2609.26424
+  arxiv_id: '2609.26424'
+  doi: null
+  submitted: '2026-09-22'
+  submitted_at: '2026-09-22T13:50:45Z'
+  updated: '2026-12-18'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  keywords:
+  - KPZ 不动点
+  - 上尾场
+  - Brownian wedge
+  - 有向景观
+  - 指数倾斜
+- id: arxiv:2612.29791
+  title: Boundary elliptic Knizhnik-Zamolodchikov equations and quantum models of interacting tops from associative Yang-Baxter equations of ${\rm BC}_n$ type
+  authors:
+  - M. Matushko
+  - A. Mostovskii
+  - A. Zotov
+  url: https://arxiv.org/abs/2612.29791
+  arxiv_id: '2612.29791'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T23:47:43Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - hep-th
+  - nlin.SI
+  keywords:
+  - Knizhnik–Zamolodchikov
+  - Calogero–Inozemtsev
+  - Painlevé VI
+  - 椭圆边界
+  - 量子 Lax 对
+- id: arxiv:2612.30116
+  title: Universality of the critical two-dimensional KPZ field for non-quadratic growth equations
+  authors:
+  - My Ha Le
+  - Luong Minh Doan
+  - Tuan Ngoc Do
+  url: https://arxiv.org/abs/2612.30116
+  arxiv_id: '2612.30116'
+  doi: null
+  submitted: '2026-12-18'
+  submitted_at: '2026-12-18T06:09:10Z'
+  updated: '2026-12-18'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  - math-ph
+  keywords:
+  - KPZ
+  - 二维临界窗
+  - 非二次增长律
+  - 有向聚合物
+  - 普适性
+- id: arxiv:2612.30150
+  title: Inverse Scattering Method Solves the Problem of Full Statistics of Local Time in the Symmetric Simple Exclusion Process
+  authors:
+  - Baruch Meerson
+  - Naftali R. Smith
+  url: https://arxiv.org/abs/2612.30150
+  arxiv_id: '2612.30150'
+  doi: null
+  submitted: '2026-12-18'
+  submitted_at: '2026-12-18T06:40:50Z'
+  updated: '2026-12-18'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.stat-mech
+  - math-ph
+  - math.PR
+  - nlin.SI
+  keywords:
+  - SSEP
+  - 逆散射
+  - 局部时间
+  - 大偏差
+  - 宏观涨落理论
+- id: arxiv:2612.30810
+  title: Nonlinear smoothing effect for the critical g-KdV equation on the half-lines
+  authors:
+  - Márcio Cavalcante
+  - Darliton Cezario Romão
+  url: https://arxiv.org/abs/2612.30810
+  arxiv_id: '2612.30810'
+  doi: null
+  submitted: '2026-12-18'
+  submitted_at: '2026-12-18T14:00:55Z'
+  updated: '2026-12-18'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 临界 gKdV
+  - 半直线
+  - 初边值问题
+  - 非线性光滑效应
+  - Bourgain 空间
+- id: arxiv:2612.30967
+  title: Classical $r$-matrix structure and a Hitchin description of the elliptic spin Calogero-Inozemtsev system
+  authors:
+  - D. Domanevsky
+  - A. Zotov
+  url: https://arxiv.org/abs/2612.30967
+  arxiv_id: '2612.30967'
+  doi: null
+  submitted: '2026-12-18'
+  submitted_at: '2026-12-18T15:26:06Z'
+  updated: '2026-12-18'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - hep-th
+  - nlin.SI
+  keywords:
+  - Calogero–Inozemtsev
+  - Hitchin system
+  - 动力学 r 矩阵
+  - Gaudin
+  - Lax matrix
+- id: arxiv:2612.31035
+  title: 'Asymptotic stability of the ionic Euler--Poisson system around solitary waves: linear theory and dispersive estimates'
+  authors:
+  - Shuang Miao
+  - Senyu Yang
+  - Zhifei Zhang
+  url: https://arxiv.org/abs/2612.31035
+  arxiv_id: '2612.31035'
+  doi: null
+  submitted: '2026-12-18'
+  submitted_at: '2026-12-18T15:59:33Z'
+  updated: '2026-12-18'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Euler–Poisson
+  - 离子声孤波
+  - 嵌入本征值
+  - 畸变 Fourier 变换
+  - Airy 渐近
+- id: arxiv:2612.31120
+  title: 'The half-wave maps equation on the real line: Global well-posedness in energy space and soliton resolution'
+  authors:
+  - Patrick Gérard
+  - Enno Lenzmann
+  url: https://arxiv.org/abs/2612.31120
+  arxiv_id: '2612.31120'
+  doi: null
+  submitted: '2026-12-18'
+  submitted_at: '2026-12-18T16:40:19Z'
+  updated: '2026-12-18'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - math-ph
+  - nlin.SI
+  keywords:
+  - half-wave maps
+  - 半波映射
+  - 能量临界
+  - 孤子分解
+  - Toeplitz operator
+  - Hardy 空间
+- id: arxiv:2612.31297
+  title: Infinitely many sign-changing solutions with arbitrary prescribed mass for the nonlinear Schrödinger equation on bounded domains
+  authors:
+  - Qun Wang
+  - Xiaojun Chang
+  url: https://arxiv.org/abs/2612.31297
+  arxiv_id: '2612.31297'
+  doi: null
+  submitted: '2026-12-18'
+  submitted_at: '2026-12-18T18:32:38Z'
+  updated: '2026-12-18'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 归一化 NLS
+  - 变号解
+  - Dirichlet 谱
+  - Morse 指数
+- id: doi:10.1063/5.0358514
+  title: Dark breathers on a snoidal wave background for the defocusing coupled integrable dispersionless equation and the defocusing short pulse equation
+  authors:
+  - Hui Mao
+  url: https://doi.org/10.1063/5.0358514
+  metadata_checked_at: '2026-12-26'
+  doi: 10.1063/5.0358514
+  journal: Journal of Mathematical Physics
+  year: 2026
+  volume: '67'
+  issue: '12'
+  article_number: '122703'
+  published: '2026-12-21'
+  first_online_evidence:
+    url: https://api.crossref.org/works/10.1063/5.0358514
+    date: '2026-12-21'
+    statement: published-online.date-parts = [2026, 12, 21]
+  keywords:
+  - 暗呼吸子
+  - Jacobi sn
+  - 散焦短脉冲方程
+  - 可积无色散方程
+  - Darboux 变换
+  - 倒易变换
+- id: arxiv:2605.30657
+  title: Well-posedness for the periodic Intermediate nonlinear Schrödinger equation
+  authors:
+  - Andreia Chapouto
+  - Justin Forlano
+  - Thierry Laurens
+  url: https://arxiv.org/abs/2605.30657
+  arxiv_id: '2605.30657'
+  doi: null
+  submitted: '2026-05-28'
+  submitted_at: '2026-05-28T23:34:28Z'
+  updated: '2026-12-21'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 周期 INLS
+  - 中间非线性薛定谔方程
+  - Calogero–Moser
+  - 无穷深极限
+  - 先验估计
+- id: arxiv:2607.29332
+  title: 'Normalized solutions of $L^2$-supercritical NLS equations on noncompact metric graphs with decaying potentials: the role of zero-energy bound states'
+  authors:
+  - Archana Prajapati
+  - Divya Goel
+  url: https://arxiv.org/abs/2607.29332
+  arxiv_id: '2607.29332'
+  doi: null
+  submitted: '2026-07-31'
+  submitted_at: '2026-07-31T12:05:14Z'
+  updated: '2026-12-20'
+  version: v3
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 度量图
+  - NLS
+  - 零能束缚态
+  - 山路解
+  - Morse 指数
+- id: arxiv:2612.31819
+  title: Finite time extinction for stochastic nonlinear Schrödinger equations with nonlinear damping
+  authors:
+  - Zdzisław Brzeźniak
+  - Jianliang Zhai
+  - Jiahui Zhu
+  url: https://arxiv.org/abs/2612.31819
+  arxiv_id: '2612.31819'
+  doi: null
+  submitted: '2026-12-19'
+  submitted_at: '2026-12-19T01:19:12Z'
+  updated: '2026-12-19'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  keywords:
+  - 随机 NLS
+  - 次线性阻尼
+  - 有限时间消失
+  - Strichartz 估计
+- id: arxiv:2612.32145
+  title: Strong stable and unstable manifolds of deep-water Stokes waves
+  authors:
+  - Bing He
+  - Junfei Cao
+  url: https://arxiv.org/abs/2612.32145
+  arxiv_id: '2612.32145'
+  doi: null
+  submitted: '2026-12-19'
+  submitted_at: '2026-12-19T13:33:18Z'
+  updated: '2026-12-19'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Stokes 波
+  - 深水重力波
+  - Bloch 谱
+  - 次谐波
+  - 稳定流形
+- id: arxiv:2612.33004
+  title: Calculating correlation functions in integrable spin chains from local closed differential forms
+  authors:
+  - Kohei Fukai
+  url: https://arxiv.org/abs/2612.33004
+  arxiv_id: '2612.33004'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T08:15:44Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.stat-mech
+  - math-ph
+  - nlin.SI
+  keywords:
+  - 可积自旋链
+  - 局部守恒律
+  - Pfaffian
+  - XXZ chain
+  - Bethe roots
+- id: arxiv:2612.33021
+  title: Nonradial Critical-Norm Scattering for the 3D Defocusing Intercritical NLS
+  authors:
+  - Xuan Liu
+  - Chengbin Xu
+  url: https://arxiv.org/abs/2612.33021
+  arxiv_id: '2612.33021'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T08:35:42Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 散焦 NLS
+  - 临界范数
+  - 非径向散射
+  - 三维空间
+- id: arxiv:2612.33045
+  title: Riemann-Hilbert for linear q-difference equations
+  authors:
+  - Tom Bridgeland
+  - Marius van der Put
+  url: https://arxiv.org/abs/2612.33045
+  arxiv_id: '2612.33045'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T09:10:39Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AG
+  keywords:
+  - q 差分方程
+  - Riemann–Hilbert 对应
+  - 椭圆曲线
+  - 向量丛
+- id: arxiv:2612.33071
+  title: Small-time global controllability of NLS on torus with localized internal control
+  authors:
+  - Jingrui Niu
+  - Shengquan Xiang
+  url: https://arxiv.org/abs/2612.33071
+  arxiv_id: '2612.33071'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T09:41:02Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 三次 NLS
+  - 局部内控制
+  - 环面
+  - 小时间全局可控性
+  - WKB
+- id: arxiv:2612.33077
+  title: Numerical computation of the scattering data for the Zakharov-Shabat problem with general step-like data
+  authors:
+  - Lei Liu
+  - Lei Wang
+  url: https://arxiv.org/abs/2612.33077
+  arxiv_id: '2612.33077'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T09:53:57Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  keywords:
+  - Zakharov–Shabat
+  - NLS
+  - 数值正散射
+  - 阶跃背景
+  - 谱奇点
+  - Wronskian
+  - Chebyshev
+  - 无交换子 Magnus
+- id: arxiv:2612.33384
+  title: Critical threshold for wave breaking in the hyperelastic rod equation
+  authors:
+  - Jian Chen
+  - Zhaonan Luo
+  - Yuchen Yang
+  - Zhaoyang Yin
+  url: https://arxiv.org/abs/2612.33384
+  arxiv_id: '2612.33384'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T15:21:34Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 超弹性杆方程
+  - 波破裂
+  - 临界参数
+  - 局部守恒律
+- id: arxiv:2612.33464
+  title: On the Wave Kinetic Dynamics of the Benjamin-Ono Equation
+  authors:
+  - Yvonne Alama Bronsard
+  - Felipe Hernández
+  - Gigliola Staffilani
+  url: https://arxiv.org/abs/2612.33464
+  arxiv_id: '2612.33464'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T16:39:47Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - math-ph
+  keywords:
+  - Benjamin–Ono
+  - BO equation
+  - 波动力学
+  - 随机初值
+  - 可积色散方程
+  - 随机矩阵
+- id: arxiv:2612.33481
+  title: Quantum integrable systems on minimal nilpotent orbits
+  authors:
+  - Sirui Yu
+  url: https://arxiv.org/abs/2612.33481
+  arxiv_id: '2612.33481'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T16:56:06Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.RT
+  - math-ph
+  - math.QA
+  keywords:
+  - 量子可积系统
+  - 极小幂零轨道
+  - Joseph 理想
+  - Yangian
+  - PBW 对称化
+- id: arxiv:2612.33524
+  title: 'Nonlinear Schrödinger equations with point interaction: indefinite problems'
+  authors:
+  - Bartosz Bieganowski
+  - Jarosław Mederski
+  - Alessio Pomponio
+  - Jacopo Schino
+  url: https://arxiv.org/abs/2612.33524
+  arxiv_id: '2612.33524'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T17:55:49Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 点相互作用
+  - NLS
+  - 奇异驻波
+  - 不定变分问题
+- id: arxiv:2612.33739
+  title: Convex Phase Retrieval for Frequency-Resolved Optical Gating
+  authors:
+  - Samuel Pinilla
+  url: https://arxiv.org/abs/2612.33739
+  arxiv_id: '2612.33739'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T23:33:59Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.OC
+  - math-ph
+  - physics.optics
+  keywords:
+  - FROG
+  - 光学脉冲反演
+  - 相位恢复
+  - 凸优化
+  - 二次谐波
+- id: arxiv:2612.33905
+  title: Integrable Edge Models with Tree-Structured Spin Spaces
+  authors:
+  - Kohei Motegi
+  url: https://arxiv.org/abs/2612.33905
+  arxiv_id: '2612.33905'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T03:12:22Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - cond-mat.stat-mech
+  keywords:
+  - 星三角关系
+  - 可积边模型
+  - 量子自旋链
+  - Drude 权重
+  - 热输运
+- id: arxiv:2612.34052
+  title: Extreme Solitary Water Waves with Favorable Vorticity
+  authors:
+  - Jifeng Chu
+  - Qixing Ding
+  - Zihao Wang
+  - Yong Zhang
+  url: https://arxiv.org/abs/2612.34052
+  arxiv_id: '2612.34052'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T05:21:41Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 水波
+  - 极限孤立波
+  - 涡量
+  - 尖角
+  - 全局分岔
+- id: arxiv:2612.34581
+  title: Convexity of extreme Stokes waves in finite depth
+  authors:
+  - Evgeniy Lokharu
+  url: https://arxiv.org/abs/2612.34581
+  arxiv_id: '2612.34581'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T11:41:49Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Stokes 波
+  - 有限水深
+  - 极限波
+  - 凸性
+  - 波峰渐近
+- id: arxiv:2612.34753
+  title: Quantitative $Σ$-scattering below the Strauss exponent for NLS
+  authors:
+  - Jacopo Bellazzini
+  - Luigi Forcella
+  - Vladimir Georgiev
+  - Tohru Ozawa
+  url: https://arxiv.org/abs/2612.34753
+  arxiv_id: '2612.34753'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T13:22:55Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 质量次临界 NLS
+  - Strauss 指数
+  - 带权散射
+  - Galilei 生成元
+- id: arxiv:2612.35198
+  title: Scattering for the focusing generalized Korteweg-de Vries equation
+  authors:
+  - Luccas Campos
+  - Thyago S. R. Santos
+  url: https://arxiv.org/abs/2612.35198
+  arxiv_id: '2612.35198'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T16:53:25Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 聚焦 gKdV
+  - 基态阈值
+  - 大数据散射
+  - 单调性公式
+- id: arxiv:2612.35221
+  title: Color Lie algebras and integrable Hamiltonian hierarchies
+  authors:
+  - Tao Zhang
+  url: https://arxiv.org/abs/2612.35221
+  arxiv_id: '2612.35221'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T03:04:28Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.RA
+  - nlin.SI
+  keywords:
+  - color Lie algebra
+  - 零曲率方程
+  - Tu 格式
+  - 迹恒等式
+  - Hamiltonian hierarchy
+- id: arxiv:2612.35359
+  title: Total action integral, Landen isogeny and the Widom corner for a family of elliptic Painlevé VI solutions
+  authors:
+  - Ivan Dornic
+  url: https://arxiv.org/abs/2612.35359
+  arxiv_id: '2612.35359'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T17:59:26Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - cond-mat.stat-mech
+  - math.CA
+  - math.PR
+  - nlin.SI
+  keywords:
+  - Painlevé VI
+  - Fredholm determinant
+  - Wiener–Hopf
+  - Landen 变换
+  - 连接常数
+- id: arxiv:2612.35379
+  title: 'The BEC to hard rods interaction quench: stationary state correlations'
+  authors:
+  - Oleksandr Gamayun
+  - Wiktor Kalinowski
+  - Miłosz Panfil
+  url: https://arxiv.org/abs/2612.35379
+  arxiv_id: '2612.35379'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T18:09:52Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.quant-gas
+  - cond-mat.str-el
+  - nlin.SI
+  keywords:
+  - 一维玻色气体
+  - 硬棒模型
+  - 量子淬火
+  - 结构因子
+  - Kirkwood crossover
+- id: arxiv:2612.35495
+  title: Weak Miura Reconstruction and Singular Waves in the Modified Camassa--Holm and Modified Hunter--Saxton Systems
+  authors:
+  - Luis Arce-Gonzalez
+  - Yonghong Chen
+  - Zhijun Qiao
+  - Enrique G. Reyes
+  url: https://arxiv.org/abs/2612.35495
+  arxiv_id: '2612.35495'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T18:55:13Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  - math-ph
+  - math.AP
+  keywords:
+  - modified Camassa–Holm
+  - 逆 Miura 变换
+  - Hunter–Saxton
+  - 多峰子
+  - peakon
+- id: arxiv:2506.05724
+  title: Elliptic asymptotic behaviour of $q$-Painlevé transcendents
+  authors:
+  - Joshua Holroyd
+  url: https://arxiv.org/abs/2506.05724
+  arxiv_id: '2506.05724'
+  doi: null
+  submitted: '2025-06-06'
+  submitted_at: '2025-06-06T04:05:07Z'
+  updated: '2026-12-22'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.CA
+  - math-ph
+  keywords:
+  - q-Painlevé II
+  - 椭圆渐近
+  - 绝热不变量
+  - 自治递推
+- id: arxiv:2605.05321
+  title: Analytical Angle-Finding and Series Expansions for Quantum Signal Processing via Orthogonal Polynomial Theory
+  authors:
+  - Pierre-Antoine Bernard
+  - Nathan Wiebe
+  url: https://arxiv.org/abs/2605.05321
+  arxiv_id: '2605.05321'
+  doi: null
+  submitted: '2026-05-06'
+  submitted_at: '2026-05-06T18:00:26Z'
+  updated: '2026-12-21'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - quant-ph
+  - math-ph
+  keywords:
+  - 非线性 Fourier 变换
+  - Riemann–Hilbert–Weiss
+  - 正交多项式
+  - 量子信号处理
+- id: arxiv:2612.35611
+  title: Integrable Quantum Invisibility in Two Dimensions
+  authors:
+  - Daniele Bielli
+  - Marco S. Bianchi
+  - Francisco Correa
+  - Luís Inzunza
+  url: https://arxiv.org/abs/2612.35611
+  arxiv_id: '2612.35611'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T19:00:01Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - hep-th
+  - math-ph
+  - nlin.PS
+  - nlin.SI
+  - quant-ph
+  keywords:
+  - 二维 Schrödinger 算子
+  - 透明势
+  - 逆散射
+  - Calogero model
+  - 变量分离
+- id: arxiv:2612.35928
+  title: Spectral characterization of rogue waves of infinite order
+  authors:
+  - Deniz Bilman
+  - Thierry Laurens
+  - Peter D. Miller
+  url: https://arxiv.org/abs/2612.35928
+  arxiv_id: '2612.35928'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T22:06:13Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - nlin.SI
+  keywords:
+  - focusing NLS
+  - 无穷阶怪波
+  - 无限阶怪波
+  - Zakharov–Shabat
+  - 扰动行列式
+  - 奇异内因子
+  - AKNS
+- id: arxiv:2612.35938
+  title: On-shell Bethe Ansatz scalar products in open quantum particle models and hyperoctahedral Hall--Littlewood polynomials
+  authors:
+  - Jan Felipe van Diejen
+  url: https://arxiv.org/abs/2612.35938
+  arxiv_id: '2612.35938'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T22:18:27Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - nlin.SI
+  keywords:
+  - q-boson
+  - 开放 Toda
+  - Hall–Littlewood
+  - Bethe ansatz
+  - Gaudin determinant
+- id: arxiv:2612.36338
+  title: Weak noise large deviations of the 2d stochastic heat equation
+  authors:
+  - Pierre Le Doussal
+  url: https://arxiv.org/abs/2612.36338
+  arxiv_id: '2612.36338'
+  doi: null
+  submitted: '2026-12-22'
+  submitted_at: '2026-12-22T05:54:56Z'
+  updated: '2026-12-22'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.dis-nn
+  - cond-mat.stat-mech
+  - math-ph
+  - math.PR
+  - nlin.SI
+  keywords:
+  - 二维随机热方程
+  - KPZ
+  - Townes 孤子
+  - 大偏差
+  - 虚时间 NLS
+- id: arxiv:2612.36370
+  title: Exact physical spectra of breathers and rogue waves in a reverse-space nonlocal nonlinear Schrodinger equation
+  authors:
+  - Xue-Jiao Cheng
+  - Xiu-Bin Wang
+  url: https://arxiv.org/abs/2612.36370
+  arxiv_id: '2612.36370'
+  doi: null
+  submitted: '2026-12-22'
+  submitted_at: '2026-12-22T06:21:21Z'
+  updated: '2026-12-22'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.PS
+  - math-ph
+  keywords:
+  - 非局域 NLS
+  - 反空间约化
+  - Akhmediev breather
+  - Kuznetsov–Ma
+  - 怪波
+  - 物理频谱
+  - 调制不稳定性
+- id: arxiv:2612.37202
+  title: The double ramification hierarchy of the relative projective line and the 2D-Toda hierarchy
+  authors:
+  - Paolo Rossi
+  url: https://arxiv.org/abs/2612.37202
+  arxiv_id: '2612.37202'
+  doi: null
+  submitted: '2026-12-22'
+  submitted_at: '2026-12-22T14:45:12Z'
+  updated: '2026-12-22'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AG
+  - math-ph
+  keywords:
+  - 二维 Toda
+  - 双分歧层级
+  - Gromov–Witten
+  - Lax 算子
+  - 可交换流
+- id: arxiv:2612.37310
+  title: Painlevé IV and Laguerre Asymptotics for the Defocusing mKdV Equation in Transition Regions
+  authors:
+  - Deng-Shan Wang
+  - Shuo Wang
+  - Ding Wen
+  - Shuai-Xia Xu
+  url: https://arxiv.org/abs/2612.37310
+  arxiv_id: '2612.37310'
+  doi: null
+  submitted: '2026-12-22'
+  submitted_at: '2026-12-22T15:35:35Z'
+  updated: '2026-12-22'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - mKdV
+  - 散焦
+  - 阶跃初值
+  - 过渡区
+  - 长时间渐近
+  - 非线性最速下降
+  - Riemann–Hilbert
+  - Painlevé IV
+  - Laguerre
+- id: arxiv:2612.37563
+  title: Type II blowup with collapsing solitons in nonradial interaction for 4D energy-critical wave equation
+  authors:
+  - Charles Collot
+  - Zexing Li
+  url: https://arxiv.org/abs/2612.37563
+  arxiv_id: '2612.37563'
+  doi: null
+  submitted: '2026-12-22'
+  submitted_at: '2026-12-22T17:39:28Z'
+  updated: '2026-12-22'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 能量临界波方程
+  - 双孤子
+  - 非径向碰撞
+  - II 型爆破
+  - 调制分析
+- id: arxiv:2612.37728
+  title: Nonlocal integrable equations from four-dimensional Chern-Simons theory
+  authors:
+  - Ilmar Gahramanov
+  - Ali Pazarci
+  url: https://arxiv.org/abs/2612.37728
+  arxiv_id: '2612.37728'
+  doi: null
+  submitted: '2026-12-22'
+  submitted_at: '2026-12-22T18:56:03Z'
+  updated: '2026-12-22'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - hep-th
+  - nlin.SI
+  keywords:
+  - 非局域 NLS
+  - AKNS
+  - 四维 Chern–Simons
+  - Hirota–Satsuma
+  - 谱参数
+- id: arxiv:2612.37833
+  title: Existence, stability and dynamics of droplet-gas phases in two dimensions
+  authors:
+  - F. Bristy
+  - R. Caywood
+  - G. A. Bougas
+  - E. G. Charalampidis
+  - S. I. Mistakidis
+  url: https://arxiv.org/abs/2612.37833
+  arxiv_id: '2612.37833'
+  doi: null
+  submitted: '2026-12-22'
+  submitted_at: '2026-12-22T19:15:32Z'
+  updated: '2026-12-22'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.quant-gas
+  - nlin.PS
+  keywords:
+  - 双组分 Gross–Pitaevskii
+  - 量子液滴
+  - Lee–Huang–Yang 修正
+  - 谱稳定性
+  - 自蒸发
+- id: arxiv:2612.38164
+  title: Existence of Nontrivial Weakly Localized Asymptotic States for Focusing NLS
+  authors:
+  - Avy Soffer
+  url: https://arxiv.org/abs/2612.38164
+  arxiv_id: '2612.38164'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T02:04:16Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - math-ph
+  keywords:
+  - 聚焦 NLS
+  - 饱和非线性
+  - 弱局域化
+  - 临界质量
+  - 渐近完备性
+- id: arxiv:2612.38185
+  title: 'A Unified Approach to Asymptotics Beyond All Orders: I. Renormalizing the Rainbow'
+  authors:
+  - Minhui Zhu
+  - Nigel Goldenfeld
+  url: https://arxiv.org/abs/2612.38185
+  arxiv_id: '2612.38185'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T02:31:37Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - cond-mat.stat-mech
+  - nlin.PS
+  keywords:
+  - Stokes 现象
+  - 超渐近展开
+  - Airy 方程
+  - 重整化群
+  - Borel 求和
+- id: arxiv:2612.38266
+  title: 'Nonuniqueness in inverse scattering from a single plane wave: I. Schiffer''s problem'
+  authors:
+  - Chengyu Wu
+  - Jiaqing Yang
+  url: https://arxiv.org/abs/2612.38266
+  arxiv_id: '2612.38266'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T03:54:23Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 逆散射
+  - Schiffer 问题
+  - 声软障碍
+  - 远场
+  - 非唯一性
+- id: arxiv:2612.38270
+  title: 'Nonuniqueness in inverse scattering from a single plane wave: II. Homogeneous media'
+  authors:
+  - Chengyu Wu
+  - Jiaqing Yang
+  url: https://arxiv.org/abs/2612.38270
+  arxiv_id: '2612.38270'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T04:00:10Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 逆散射
+  - 可穿透介质
+  - 单次入射
+  - 远场
+  - 非唯一性
+- id: arxiv:2612.38282
+  title: Finite-time blowup for the focusing mass-critical NLS with negative energy
+  authors:
+  - Xuan Liu
+  url: https://arxiv.org/abs/2612.38282
+  arxiv_id: '2612.38282'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T04:10:33Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 聚焦 NLS
+  - 质量临界
+  - 负能量
+  - 有限时间爆破
+  - 非径向
+- id: arxiv:2612.38499
+  title: Uniqueness, nondegeneracy and sharp radial coercivity for mixed-dispersion Schrödinger equations
+  authors:
+  - Bastián Aceitón
+  - Salomón Alarcón
+  url: https://arxiv.org/abs/2612.38499
+  arxiv_id: '2612.38499'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T07:39:02Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 混合色散 NLS
+  - 四阶 Schrödinger
+  - 非退化性
+  - Morse 指数
+  - 谱隙
+- id: arxiv:2612.38616
+  title: 'Macroscopic fluctuation theory of local time in lattice gases: universal relations and a new case of exact integrability'
+  authors:
+  - Baruch Meerson
+  - Naftali R. Smith
+  url: https://arxiv.org/abs/2612.38616
+  arxiv_id: '2612.38616'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T08:54:58Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.stat-mech
+  - math-ph
+  - math.PR
+  - nlin.SI
+  keywords:
+  - KMP 模型
+  - 大偏差
+  - 逆散射
+  - 可积缺陷
+  - 局部时间
+- id: arxiv:2612.38813
+  title: Uniqueness and qualitative properties of bound states for the nonlinear Schrödinger equation with inverse-square potential
+  authors:
+  - Tianhao Liu
+  - Xin Sun
+  - Wenming Zou
+  url: https://arxiv.org/abs/2612.38813
+  arxiv_id: '2612.38813'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T10:48:34Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - NLS
+  - 平方反比势
+  - 径向束缚态
+  - 节点数
+  - 非退化性
+  - Morse 指数
+- id: arxiv:2612.38846
+  title: Dynamics at and below the ground-state mass for the focusing mass-critical gKdV equation
+  authors:
+  - Lei Zhang
+  - Bin Liu
+  - Xiuting Li
+  url: https://arxiv.org/abs/2612.38846
+  arxiv_id: '2612.38846'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T11:10:53Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 聚焦 gKdV
+  - 质量临界
+  - 最小质量爆破
+  - 双向散射
+  - 维里恒等式
+- id: arxiv:2612.39039
+  title: $K$-matrices for Open Integrable Spin-$1/2$ Chains
+  authors:
+  - Xin Gao
+  - Hongfei Shu
+  - Hao Zou
+  url: https://arxiv.org/abs/2612.39039
+  arxiv_id: '2612.39039'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T12:57:37Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  - hep-th
+  - math-ph
+  keywords:
+  - 边界 K 矩阵
+  - 反射方程
+  - XYZ
+  - 可积自旋链
+- id: arxiv:2612.39312
+  title: Korteweg-de Vries dynamical systems on the universal space of hyperelliptic Jacobians
+  authors:
+  - E. Yu. Bunkova
+  url: https://arxiv.org/abs/2612.39312
+  arxiv_id: '2612.39312'
+  doi: null
+  submitted: '2026-12-21'
+  submitted_at: '2026-12-21T09:37:36Z'
+  updated: '2026-12-21'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  - math.CV
+  keywords:
+  - KdV hierarchy
+  - 超椭圆 Jacobian
+  - 多项式动力系统
+  - 谱曲线
+- id: arxiv:2612.39573
+  title: 'Bouchard--Eynard topological recursion: x-y duality and integrability'
+  authors:
+  - N. K. Chidambaram
+  - A. Hock
+  url: https://arxiv.org/abs/2612.39573
+  arxiv_id: '2612.39573'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T17:31:40Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - math.AG
+  - nlin.SI
+  keywords:
+  - 拓扑递推
+  - Bouchard–Eynard
+  - r-KdV
+  - tau function
+  - 高阶分歧点
+- id: arxiv:2612.39696
+  title: Asymptotic analysis of breathers of the $ϕ^4$ equation near the constant solution
+  authors:
+  - Michał Kowalczyk
+  - Yvan Martel
+  url: https://arxiv.org/abs/2612.39696
+  arxiv_id: '2612.39696'
+  doi: null
+  submitted: '2026-12-23'
+  submitted_at: '2026-12-23T18:33:27Z'
+  updated: '2026-12-23'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - φ⁴ 方程
+  - Klein–Gordon
+  - 呼吸子
+  - 小能量极限
+  - sine-Gordon
+- id: arxiv:2612.40259
+  title: Critical spectral scaling of degenerate and nondegenerate Akhmediev breathers in a vector Lakshmanan-Porsezian-Daniel equation
+  authors:
+  - Zhaohua Li
+  - Zhonglong Zhao
+  url: https://arxiv.org/abs/2612.40259
+  arxiv_id: '2612.40259'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T03:47:49Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.PS
+  - math-ph
+  keywords:
+  - 向量 Lakshmanan–Porsezian–Daniel
+  - LPD
+  - Akhmediev breather
+  - 退化呼吸子
+  - 边带
+  - 临界标度
+- id: arxiv:2612.40306
+  title: Long-time asymptotics for the zero-energy Novikov--Veselov equation with critical and subcritical initial data
+  authors:
+  - Zhenbo Wang
+  - Yufeng Zhang
+  - Wenhao Liu
+  url: https://arxiv.org/abs/2612.40306
+  arxiv_id: '2612.40306'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T04:44:06Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  keywords:
+  - Novikov–Veselov
+  - 零能量
+  - 长时间渐近
+  - 逆散射
+  - Airy profile
+  - 临界与次临界
+- id: arxiv:2612.40439
+  title: Grassmannian soliton solutions of the modified KP equation on a periodic background
+  authors:
+  - Guangfu Han
+  - Shilong Huang
+  - Chuanzhong Li
+  - Yuhan Zhang
+  url: https://arxiv.org/abs/2612.40439
+  arxiv_id: '2612.40439'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T06:51:16Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  keywords:
+  - mKP
+  - 周期背景
+  - Grassmannian
+  - 全非负性
+  - Lamé 函数
+  - Miura 变换
+  - 扭结
+- id: arxiv:2612.40466
+  title: Resurgence and exact WKB analysis for the Gross-Pitaevskii equation in a linear trap
+  authors:
+  - Kohei Kanada
+  - Tatsuhiro Misumi
+  url: https://arxiv.org/abs/2612.40466
+  arxiv_id: '2612.40466'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T07:16:48Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - cond-mat.quant-gas
+  - hep-th
+  - math-ph
+  keywords:
+  - Gross–Pitaevskii
+  - 暗孤子
+  - Painlevé II
+  - 精确 WKB
+  - 复苏理论
+  - Stokes 乘子
+- id: arxiv:2612.40485
+  title: Arctic Curves of the Six-Vertex Model with Domain-Wall Boundary Conditions via the Tangent Method
+  authors:
+  - Matteo Mucciconi
+  - Arya Bharathwaj Vijay
+  url: https://arxiv.org/abs/2612.40485
+  arxiv_id: '2612.40485'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T07:30:05Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  - math-ph
+  keywords:
+  - 六顶点模型
+  - 北极曲线
+  - 畴壁边界
+  - 切线法
+  - 极限形状
+- id: arxiv:2612.40866
+  title: 'One Quantum Circuit, Two Hamiltonians: When Discretization Creates Integrability'
+  authors:
+  - Pratik Patnaik
+  - Logan E. Hillberry
+  - Tomaž Prosen
+  - Lincoln D. Carr
+  url: https://arxiv.org/abs/2612.40866
+  arxiv_id: '2612.40866'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T12:06:30Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - quant-ph
+  keywords:
+  - 量子可积性
+  - Trotter 离散化
+  - Goldilocks 元胞自动机
+  - Jordan–Wigner
+  - 守恒律
+- id: arxiv:2612.41013
+  title: Transient focusing and spectral broadening in synchronized soliton collisions
+  authors:
+  - Xin-Yu Liu
+  - Rui Guo
+  url: https://arxiv.org/abs/2612.41013
+  arxiv_id: '2612.41013'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T14:04:57Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.PS
+  keywords:
+  - DNLS
+  - 导数非线性薛定谔方程
+  - 多孤子碰撞
+  - 谱展宽
+  - 啁啾
+  - 同步聚焦
+  - 怪波
+- id: arxiv:2612.41173
+  title: Elliptic dynamical $r$-matrices and Maillet brackets from four-dimensional Chern--Simons theory
+  authors:
+  - Shintarou Yanagida
+  url: https://arxiv.org/abs/2612.41173
+  arxiv_id: '2612.41173'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T15:58:42Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  - hep-th
+  - nlin.SI
+  keywords:
+  - 椭圆动力学 r 矩阵
+  - Felder
+  - Maillet bracket
+  - Lax connection
+  - 非超局域性
+- id: arxiv:2612.41256
+  title: Direct and inverse scattering for the Benjamin-Ono equation
+  authors:
+  - Rupert L. Frank
+  - Larry Read
+  url: https://arxiv.org/abs/2612.41256
+  arxiv_id: '2612.41256'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T17:02:24Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - math.SP
+  - nlin.SI
+  keywords:
+  - Benjamin–Ono
+  - BO equation
+  - IST
+  - 逆散射变换
+  - Jost solutions
+  - 畸变 Fourier 变换
+  - 修正孤子分解
+- id: arxiv:2604.09844
+  title: 'Why the Bethe Ansatz Works: A Structural Explanation via Interaction Propagation'
+  authors:
+  - Joe Gildea
+  url: https://arxiv.org/abs/2604.09844
+  arxiv_id: '2604.09844'
+  doi: null
+  submitted: '2026-04-10'
+  submitted_at: '2026-04-10T19:17:32Z'
+  updated: '2026-12-22'
+  version: v2
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.RA
+  - math-ph
+  status: withdrawn
+  metadata_note: Author withdrawal on arXiv v2, confirmed in the Dec 23 replacement listing. The abstract page records a gap in the justification of the claimed Bethe solvability
+    criterion.
+- id: arxiv:2612.18748
+  title: On the zero mass Chern--Simons--Schrödinger equation
+  authors:
+  - Artur Jorge Marinho
+  - Kanishka Perera
+  url: https://arxiv.org/abs/2612.18748
+  arxiv_id: '2612.18748'
+  doi: null
+  submitted: '2026-12-11'
+  submitted_at: '2026-12-11T16:09:01Z'
+  updated: '2026-12-11'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - Chern–Simons–Schrödinger
+  - 自对偶孤子
+  - Jackiw–Pi
+  - 零质量
+  - 最优不等式
+- id: arxiv:2612.22774
+  title: Correspondence between open KPZ equation and JT gravity
+  authors:
+  - Promit Ghosal
+  - Chihiro Matsui
+  - Masataka Watanabe
+  - Zongrui Yang
+  - Zhengye Zhou
+  url: https://arxiv.org/abs/2612.22774
+  arxiv_id: '2612.22774'
+  doi: null
+  submitted: '2026-12-14'
+  submitted_at: '2026-12-14T17:43:13Z'
+  updated: '2026-12-14'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  - math-ph
+  keywords:
+  - 开放边界 KPZ
+  - ASEP
+  - 转移算子
+  - Liouville 量子力学
+  - JT 引力
+- id: arxiv:2612.24334
+  title: KPZ and Edwards-Wilkinson scale fluctuation bounds for a generalized class of lattice growth models
+  authors:
+  - Bartosz Kołodziejek
+  - Evan Sorensen
+  - Xiaolin Zeng
+  url: https://arxiv.org/abs/2612.24334
+  arxiv_id: '2612.24334'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T12:08:19Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.PR
+  keywords:
+  - KPZ
+  - Edwards–Wilkinson
+  - 有向聚合物
+  - 格点递推
+  - 涨落上界
+- id: arxiv:2612.24682
+  title: On dynamics of non-gauge invariant NLS with inverse square potential
+  authors:
+  - Divyang G. Bhimani
+  - Saikatul Haque
+  - Masahiro Ikeda
+  url: https://arxiv.org/abs/2612.24682
+  arxiv_id: '2612.24682'
+  doi: null
+  submitted: '2026-12-15'
+  submitted_at: '2026-12-15T15:33:12Z'
+  updated: '2026-12-15'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 非规范不变 NLS
+  - 平方反比势
+  - 大初值爆破
+  - 局部弱解
+- id: arxiv:2612.26122
+  title: Existence of finite-time blow-up and global solutions of the defocusing Ablowitz-Ladik equation
+  authors:
+  - Dirk Hennig
+  url: https://arxiv.org/abs/2612.26122
+  arxiv_id: '2612.26122'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T08:16:24Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  - nlin.SI
+  keywords:
+  - 散焦 Ablowitz–Ladik
+  - 离散孤子
+  - 有限时间爆破
+  - 无界整体解
+  - 单位圆
+- id: arxiv:2612.26354
+  title: 'Exact asymptotics of a generalised sine kernel with a saddle point: applications to the impenetrable electron and Bose gases'
+  authors:
+  - Wenhao Liu
+  - Yufeng Zhang
+  - Zhenbo Wang
+  - Zhijun Qiao
+  url: https://arxiv.org/abs/2612.26354
+  arxiv_id: '2612.26354'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T10:56:27Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  keywords:
+  - 广义正弦核
+  - Fredholm 行列式
+  - 鞍点
+  - 不可穿透玻色气体
+  - 电子气体
+- id: arxiv:2612.27415
+  title: Flags of foliations and transversal imprimitivity of the Painlevé equations
+  authors:
+  - Jefferson Nogueira
+  - Fernando Reis
+  url: https://arxiv.org/abs/2612.27415
+  arxiv_id: '2612.27415'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T19:08:47Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.DS
+  - math-ph
+  - nlin.SI
+  keywords:
+  - Painlevé 方程
+  - 代数叶状结构
+  - 横向非本原性
+  - 有理首次积分
+- id: arxiv:2612.27469
+  title: Integrable Boundary Overlaps and Bethe Norms in Spin Chains with Broken $U(1)$ Symmetry
+  authors:
+  - Xin Qian
+  url: https://arxiv.org/abs/2612.27469
+  arxiv_id: '2612.27469'
+  doi: null
+  submitted: '2026-12-16'
+  submitted_at: '2026-12-16T19:52:42Z'
+  updated: '2026-12-16'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  keywords:
+  - XXZ
+  - XYZ
+  - Bethe 范数
+  - 边界交叠
+  - Gaudin 行列式
+  - 变量分离
+- id: arxiv:2612.28272
+  title: 'Temporally modulated nonlinear waves of the generalized massive Thirring model: A complete classification and global reconstruction'
+  authors:
+  - Xiyang Xie
+  - Si Li
+  - Lei Liu
+  url: https://arxiv.org/abs/2612.28272
+  arxiv_id: '2612.28272'
+  doi: null
+  submitted: '2026-12-17'
+  submitted_at: '2026-12-17T09:42:41Z'
+  updated: '2026-12-17'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - nlin.SI
+  metadata_note: The arXiv announcement and abstract omit the final word of the title. The complete title follows the first page of the v1 PDF.
+  keywords:
+  - 广义 massive Thirring 模型
+  - 自相位调制
+  - 暗孤子
+  - 调制不稳定性
+  - 全局重构
+- id: arxiv:2612.31189
+  title: Integrable structures from holomorphic Chern-Simons
+  authors:
+  - Dimitrios Chatzis
+  - Ryan A. Cullinan
+  - Jake Stedman
+  - Daniel C. Thompson
+  url: https://arxiv.org/abs/2612.31189
+  arxiv_id: '2612.31189'
+  doi: null
+  submitted: '2026-12-18'
+  submitted_at: '2026-12-18T17:22:54Z'
+  updated: '2026-12-18'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - hep-th
+  - math-ph
+  keywords:
+  - 全纯 Chern–Simons
+  - Maillet 括号
+  - Takiff 流代数
+  - Lax 算子
+  - Cauchy 输运算子
+- id: arxiv:2612.33141
+  title: Multiple normalized solutions for a coupled fractional Schrödinger system with Sobolev-critical coupling
+  authors:
+  - Shengbing Deng
+  - Peng Liao
+  url: https://arxiv.org/abs/2612.33141
+  arxiv_id: '2612.33141'
+  doi: null
+  submitted: '2026-12-20'
+  submitted_at: '2026-12-20T11:16:02Z'
+  updated: '2026-12-20'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math.AP
+  keywords:
+  - 双分量分数阶 NLS
+  - 临界耦合
+  - 归一化基态
+  - 山路解
+  - 解耦极限
+- id: arxiv:2612.40850
+  title: 'Integrability breaking in quantum circuits: a quantum cellular automata testbed'
+  authors:
+  - Pratik Patnaik
+  - Logan E. Hillberry
+  - Tomaž Prosen
+  - Lincoln D. Carr
+  url: https://arxiv.org/abs/2612.40850
+  arxiv_id: '2612.40850'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T11:55:45Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - quant-ph
+  keywords:
+  - 可积性破缺
+  - 量子元胞自动机
+  - Goldilocks
+  - 准动量
+  - 守恒流
+- id: arxiv:2612.41235
+  title: Multiplier curve for the good Boussinesq equation
+  authors:
+  - Andrey Badanin
+  - Evgeny L. Korotyaev
+  url: https://arxiv.org/abs/2612.41235
+  arxiv_id: '2612.41235'
+  doi: null
+  submitted: '2026-12-24'
+  submitted_at: '2026-12-24T16:41:57Z'
+  updated: '2026-12-24'
+  version: v1
+  metadata_checked_at: '2026-12-26'
+  arxiv_categories:
+  - math-ph
+  keywords:
+  - 良性 Boussinesq
+  - Floquet 乘子
+  - 三阶 Lax 算子
+  - 非自伴谱
+  - 三叶黎曼曲面
