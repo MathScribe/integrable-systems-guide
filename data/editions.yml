@@ -307,6 +307,8 @@ frontier:
     signal_type: new-preprint
   - paper_id: arxiv:2606.24662
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-11-27'
     signal_date: '2026-11-30'
     event_source: https://arxiv.org/catchup/math-ph/2026-11-30?abs=False&page=1
     directions:
@@ -462,8 +464,9 @@ frontier:
     directions:
     - asymptotics
     - waves
-    signal_date: '2026-07-13'
+    signal_date: '2026-08-10'
     signal_type: journal-publication
+    event_source: https://doi.org/10.1103/vbsx-xyjm
   - paper_id: arxiv:2607.15670
     reading_note:
       lead: 将多种可积格点方程中条带状 taishi 奇点的相互作用编码为 Box–Ball 型符号动力学。
@@ -515,6 +518,8 @@ frontier:
   - paper_id: arxiv:2607.16820
     signal_date: '2026-12-08'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-06'
     directions:
     - waves
     - asymptotics
@@ -732,6 +737,8 @@ frontier:
     - structures
     signal_date: '2026-10-27'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-26'
     event_source: https://arxiv.org/catchup/nlin.SI/2026-10-27?abs=False&page=1
   - paper_id: arxiv:2509.12345
     reading_note:
@@ -804,6 +811,8 @@ frontier:
   - paper_id: arxiv:2608.04850
     signal_date: '2026-12-16'
     signal_type: major-revision
+    signal_version: v5
+    version_date: '2026-12-15'
     directions:
     - structures
     - spectral
@@ -882,6 +891,8 @@ frontier:
   - paper_id: arxiv:2608.08455
     signal_date: '2026-12-10'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-09'
     directions:
     - asymptotics
     - structures
@@ -1249,6 +1260,8 @@ frontier:
     - spectral
     signal_date: '2026-09-07'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-09-04'
   - paper_id: arxiv:2609.06241
     reading_note:
       lead: 证明 Fock 逆谱变换与 Harnack 曲线退化的热带化相容，并得到热带 Fay 恒等式。
@@ -1580,6 +1593,8 @@ frontier:
   - paper_id: arxiv:2609.14996
     signal_date: '2026-09-29'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-09-28'
     event_source: https://arxiv.org/catchup/nlin.SI/2026-09-29?abs=False&page=1
     directions:
     - asymptotics
@@ -1685,6 +1700,8 @@ frontier:
   - paper_id: arxiv:2609.14423
     signal_date: '2026-12-16'
     signal_type: major-revision
+    signal_version: v4
+    version_date: '2026-12-15'
     directions:
     - spectral
     - structures
@@ -1728,6 +1745,8 @@ frontier:
   - paper_id: arxiv:2605.18093
     signal_date: '2026-10-28'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-10-27'
     event_source: https://arxiv.org/catchup/math-ph/2026-10-28?abs=False&page=1
     directions:
     - asymptotics
@@ -1739,6 +1758,8 @@ frontier:
   - paper_id: arxiv:2603.09224
     signal_date: '2026-09-16'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-09-15'
     event_source: https://arxiv.org/catchup/nlin.SI/2026-09-16?abs=False&page=1
     directions:
     - spectral
@@ -1750,6 +1771,8 @@ frontier:
   - paper_id: arxiv:2601.13203
     signal_date: '2026-09-21'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-09-18'
     event_source: https://arxiv.org/catchup/nlin.SI/2026-09-21?abs=False&page=1
     directions:
     - structures
@@ -1760,6 +1783,8 @@ frontier:
   - paper_id: arxiv:2608.02567
     signal_date: '2026-09-23'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-09-21'
     event_source: https://arxiv.org/catchup/math-ph/2026-09-23?abs=False&page=1
     directions:
     - waves
@@ -1771,6 +1796,8 @@ frontier:
   - paper_id: arxiv:2605.23229
     signal_date: '2026-09-09'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-09-08'
     event_source: https://arxiv.org/catchup/math.AP/2026-09-09?abs=False&page=1
     directions:
     - waves
@@ -1859,6 +1886,8 @@ frontier:
   - paper_id: arxiv:2609.30858
     signal_date: '2026-10-20'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-19'
     directions:
     - spectral
     - asymptotics
@@ -2129,6 +2158,8 @@ frontier:
   - paper_id: arxiv:2605.24745
     signal_date: '2026-09-29'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-09-26'
     event_source: https://arxiv.org/catchup/nlin.PS/2026-09-29?abs=False&page=1
     directions:
     - waves
@@ -2247,6 +2278,8 @@ frontier:
   - paper_id: arxiv:2510.24407
     signal_date: '2026-09-28'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-09-25'
     event_source: https://arxiv.org/catchup/math.AP/2026-09-28?abs=False&page=1
     directions:
     - waves
@@ -2257,6 +2290,8 @@ frontier:
   - paper_id: arxiv:2605.25327
     signal_date: '2026-09-29'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-09-28'
     event_source: https://arxiv.org/catchup/math.AP/2026-09-29?abs=False&page=1
     directions:
     - spectral
@@ -2268,6 +2303,8 @@ frontier:
   - paper_id: arxiv:2609.02147
     signal_date: '2026-09-29'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-09-28'
     event_source: https://arxiv.org/catchup/math.AP/2026-09-29?abs=False&page=1
     directions:
     - waves
@@ -2278,6 +2315,8 @@ frontier:
   - paper_id: arxiv:2512.22480
     signal_date: '2026-10-01'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-09-30'
     event_source: https://arxiv.org/catchup/math-ph/2026-10-01?abs=False&page=1
     directions:
     - spectral
@@ -2444,6 +2483,8 @@ frontier:
       method_scope: 利用 Lieb–Liniger 模型的可积谱结构研究幺正量子演化，适用范围超出半经典弱耦合区；所得激发是具有有限寿命的准孤子。
   - paper_id: arxiv:2610.09814
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-12-02'
     signal_date: '2026-12-04'
     event_source: https://arxiv.org/catchup/physics.optics/2026-12-04?abs=False&page=1
     directions:
@@ -2454,7 +2495,7 @@ frontier:
       detail: 还求出初始失配辐射的首项质量损失，并用定态 Cherenkov 辐射通量拟合和守恒平衡描述孤子反冲。
       method_scope: 谱比较针对周期区域和文中工作点。模型忽略 Raman 响应及自陡峭，稳态辐射率通过数值测量。
   - paper_id: arxiv:2610.11413
-    signal_date: '2026-10-06'
+    signal_date: '2026-10-26'
     signal_type: journal-publication
     event_source: https://doi.org/10.1364/ol.613134
     directions:
@@ -2487,6 +2528,8 @@ frontier:
   - paper_id: arxiv:2610.03870
     signal_date: '2026-10-19'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-15'
     directions:
     - structures
     - spectral
@@ -2582,6 +2625,8 @@ frontier:
   - paper_id: arxiv:2511.13382
     signal_date: '2026-10-06'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-03'
     event_source: https://arxiv.org/catchup/math.AP/2026-10-06?abs=False&page=1
     directions:
     - asymptotics
@@ -2646,6 +2691,8 @@ frontier:
   - paper_id: arxiv:2610.13753
     signal_date: '2026-11-10'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-11-09'
     event_source: https://arxiv.org/catchup/math.AP/2026-11-10?abs=False&page=1
     directions:
     - spectral
@@ -2748,6 +2795,8 @@ frontier:
   - paper_id: arxiv:2603.05211
     signal_date: '2026-10-12'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-09'
     directions:
     - structures
     reading_note:
@@ -2802,6 +2851,8 @@ frontier:
   - paper_id: arxiv:2610.16564
     signal_date: '2026-11-05'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-04'
     directions:
     - asymptotics
     - spectral
@@ -2916,6 +2967,8 @@ frontier:
   - paper_id: arxiv:2609.13377
     signal_date: '2026-10-14'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-12'
     directions:
     - structures
     reading_note:
@@ -2926,6 +2979,8 @@ frontier:
   - paper_id: arxiv:2504.01701
     signal_date: '2026-10-14'
     signal_type: major-revision
+    signal_version: v4
+    version_date: '2026-10-12'
     directions:
     - structures
     reading_note:
@@ -2936,6 +2991,8 @@ frontier:
   - paper_id: arxiv:2505.23403
     signal_date: '2026-10-14'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-10-11'
     directions:
     - waves
     - asymptotics
@@ -2946,7 +3003,7 @@ frontier:
     event_source: https://arxiv.org/catchup/math.AP/2026-10-14?abs=False&page=1
   - paper_id: arxiv:2508.17534
     signal_type: journal-publication
-    signal_date: '2026-10-13'
+    signal_date: '2026-10-26'
     directions:
     - structures
     - waves
@@ -3019,6 +3076,8 @@ frontier:
   - paper_id: arxiv:2610.22784
     signal_date: '2026-10-26'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-23'
     directions:
     - structures
     - waves
@@ -3094,6 +3153,8 @@ frontier:
   - paper_id: arxiv:2610.22072
     signal_date: '2026-12-22'
     signal_type: major-revision
+    signal_version: v4
+    version_date: '2026-12-20'
     directions:
     - structures
     - waves
@@ -3159,6 +3220,8 @@ frontier:
   - paper_id: arxiv:2604.20830
     signal_date: '2026-10-23'
     signal_type: major-revision
+    signal_version: v5
+    version_date: '2026-10-22'
     directions:
     - structures
     - spectral
@@ -3170,6 +3233,8 @@ frontier:
   - paper_id: arxiv:2608.02534
     signal_date: '2026-10-15'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-14'
     directions:
     - spectral
     - asymptotics
@@ -3181,6 +3246,8 @@ frontier:
   - paper_id: arxiv:2507.02100
     signal_date: '2026-10-15'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-14'
     directions:
     - spectral
     - waves
@@ -3192,6 +3259,8 @@ frontier:
   - paper_id: arxiv:2506.07939
     signal_date: '2026-10-20'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-17'
     directions:
     - asymptotics
     - structures
@@ -3213,7 +3282,7 @@ frontier:
     event_source: https://doi.org/10.1017/jnw.2026.10046
   - paper_id: doi:10.1142/s0129167x26500904
     signal_type: journal-publication
-    signal_date: '2026-10-16'
+    signal_date: '2026-10-28'
     directions:
     - spectral
     - asymptotics
@@ -3224,7 +3293,7 @@ frontier:
     event_source: https://doi.org/10.1142/s0129167x26500904
   - paper_id: doi:10.1088/1402-4896/aeb579
     signal_type: journal-publication
-    signal_date: '2026-10-16'
+    signal_date: '2026-10-28'
     directions:
     - structures
     - spectral
@@ -3819,7 +3888,7 @@ frontier:
     event_source: https://arxiv.org/catchup/math-ph/2026-10-28?abs=False&page=1
   - paper_id: arxiv:2511.19110
     signal_type: journal-publication
-    signal_date: '2026-10-28'
+    signal_date: '2026-11-16'
     directions:
     - asymptotics
     - structures
@@ -3874,6 +3943,8 @@ frontier:
     event_source: https://arxiv.org/list/quant-ph/new
   - paper_id: arxiv:2610.39938
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-23'
     signal_date: '2026-11-24'
     event_source: https://arxiv.org/catchup/nlin.SI/2026-11-24?abs=False&page=1
     directions:
@@ -4016,6 +4087,8 @@ frontier:
     event_source: https://arxiv.org/list/physics.flu-dyn/new
   - paper_id: arxiv:2603.11172
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-10-29'
     signal_date: '2026-10-30'
     directions:
     - structures
@@ -4027,7 +4100,7 @@ frontier:
       method_scope: 必要条件、形式递推及已知模型验证；一般充分性、级数收敛和形变条件的充分性仍开放，不宣称普遍完成 R 算子重构。
   - paper_id: doi:10.1088/1402-4896/aebb6f
     signal_type: journal-publication
-    signal_date: '2026-10-29'
+    signal_date: '2026-11-06'
     directions:
     - structures
     - spectral
@@ -4146,6 +4219,8 @@ frontier:
   - paper_id: arxiv:2611.00233
     signal_date: '2026-12-08'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-07'
     directions:
     - structures
     event_source: https://arxiv.org/catchup/quant-ph/2026-12-08?abs=False&page=1
@@ -4427,6 +4502,8 @@ frontier:
   - paper_id: arxiv:2603.10386
     signal_date: '2026-11-04'
     signal_type: major-revision
+    signal_version: v4
+    version_date: '2026-11-03'
     directions:
     - structures
     - spectral
@@ -4438,6 +4515,8 @@ frontier:
   - paper_id: arxiv:2407.07234
     signal_date: '2026-11-04'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-02'
     directions:
     - waves
     reading_note:
@@ -4448,6 +4527,8 @@ frontier:
   - paper_id: arxiv:2608.22710
     signal_date: '2026-11-04'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-03'
     directions:
     - asymptotics
     - waves
@@ -4459,6 +4540,8 @@ frontier:
   - paper_id: arxiv:2603.15233
     signal_date: '2026-11-03'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-10-31'
     directions:
     - asymptotics
     - structures
@@ -4468,7 +4551,7 @@ frontier:
       method_scope: 借助 DVV 关系与组合估计，应用到 Painlevé I 的特定形式解，并重新证明相关渐近展开的多项式性。
     event_source: https://arxiv.org/catchup/nlin.SI/2026-11-03?abs=False&page=1
   - paper_id: doi:10.1088/1751-8121/aebcf1
-    signal_date: '2026-11-03'
+    signal_date: '2026-11-17'
     signal_type: journal-publication
     directions:
     - structures
@@ -4622,7 +4705,7 @@ frontier:
       detail: 从 Wilton 波纹沿表面张力延拓得到候选解，随后固定一个有限表示，用区间算术计入舍入、截断、混叠及网格到连续域的误差。
       method_scope: Lean 核验的是从数值界到残差定理的推导；这里认证的量是候选波形的残差。
   - paper_id: arxiv:2611.07467
-    signal_date: '2026-11-05'
+    signal_date: '2026-11-10'
     signal_type: journal-publication
     directions:
     - waves
@@ -4868,6 +4951,8 @@ frontier:
   - paper_id: arxiv:2611.11230
     signal_date: '2026-12-17'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-16'
     directions:
     - spectral
     - waves
@@ -5028,6 +5113,8 @@ frontier:
   - paper_id: arxiv:2611.12585
     signal_date: '2026-11-18'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-17'
     directions:
     - waves
     event_source: https://arxiv.org/catchup/math.AP/2026-11-18?abs=False&page=1
@@ -5058,6 +5145,8 @@ frontier:
       method_scope: 作者用边界积分算子和广义循环表示谱曲线数据。
   - paper_id: arxiv:2611.17291
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-03'
     signal_date: '2026-12-04'
     event_source: https://arxiv.org/catchup/math.AP/2026-12-04?abs=False&page=1
     directions:
@@ -5069,6 +5158,8 @@ frontier:
       method_scope: 证明从识别自由辐射出发，通过外锥上的线性化能量估计和对共形族横向误差的控制得到收敛。
   - paper_id: arxiv:2611.17243
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-03'
     signal_date: '2026-12-04'
     event_source: https://arxiv.org/catchup/math.AP/2026-12-04?abs=False&page=1
     directions:
@@ -5081,6 +5172,8 @@ frontier:
   - paper_id: arxiv:2507.03880
     signal_date: '2026-11-13'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-11-11'
     event_source: https://arxiv.org/catchup/nlin.SI/2026-11-13?abs=False&page=1
     directions:
     - waves
@@ -5350,6 +5443,8 @@ frontier:
       method_scope: 证明基于 Madelung 变量下的能量估计。
   - paper_id: arxiv:2611.24906
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-22'
     signal_date: '2026-11-24'
     event_source: https://arxiv.org/catchup/math.AP/2026-11-24?abs=False&page=1
     directions:
@@ -5454,6 +5549,8 @@ frontier:
   - paper_id: arxiv:2611.18335
     signal_date: '2026-12-08'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-07'
     directions:
     - structures
     - waves
@@ -5485,6 +5582,8 @@ frontier:
   - paper_id: arxiv:2611.20373
     signal_date: '2026-12-29'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-27'
     directions:
     - structures
     - spectral
@@ -5527,6 +5626,8 @@ frontier:
       method_scope: 有限秩交换子恒等式将谱行列式与 Q 函数联系起来，并给出适用于更广一类积分算子的机制。
   - paper_id: arxiv:2611.19517
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-27'
     signal_date: '2026-11-30'
     event_source: https://arxiv.org/catchup/hep-th/2026-11-30?abs=False&page=1
     directions:
@@ -5620,6 +5721,8 @@ frontier:
   - paper_id: arxiv:2608.16296
     signal_date: '2026-11-16'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-13'
     directions:
     - waves
     - asymptotics
@@ -5797,6 +5900,8 @@ frontier:
       method_scope: 证明区分调制、边带与全带不稳定，并把背景谱条件与代数局域解的存在条件逐一对应。
   - paper_id: arxiv:2611.29251
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-27'
     signal_date: '2026-11-30'
     event_source: https://arxiv.org/catchup/math.AP/2026-11-30?abs=False&page=1
     directions:
@@ -6240,6 +6345,8 @@ frontier:
       method_scope: 结论要求精确解充分光滑；负拟线性系数还需满足统一的离散椭圆性条件。
   - paper_id: arxiv:2603.02855
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-24'
     signal_date: '2026-11-25'
     event_source: https://arxiv.org/catchup/math-ph/2026-11-25?abs=False&page=1
     directions:
@@ -6251,6 +6358,8 @@ frontier:
       method_scope: 直接散射部分给出半轴上初值与各自背景之差的加权条件，并将此 Riemann–Hilbert 表示与孤子气体问题联系起来。
   - paper_id: arxiv:2609.05483
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-22'
     signal_date: '2026-11-24'
     event_source: https://arxiv.org/catchup/nlin.SI/2026-11-24?abs=False&page=1
     directions:
@@ -6262,6 +6371,8 @@ frontier:
       method_scope: 结论涉及从标准 NLS 系统得到的约化；作者也说明了实位移与自变量平移的关系。
   - paper_id: arxiv:2402.18347
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-24'
     signal_date: '2026-11-25'
     event_source: https://arxiv.org/catchup/math.AP/2026-11-25?abs=False&page=1
     directions:
@@ -6304,6 +6415,8 @@ frontier:
   - paper_id: arxiv:2611.29024
     signal_date: '2026-12-15'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-13'
     directions:
     - structures
     - spectral
@@ -6619,6 +6732,8 @@ frontier:
   - paper_id: arxiv:2611.39360
     signal_date: '2026-12-25'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-24'
     directions:
     - structures
     - waves
@@ -6775,6 +6890,8 @@ frontier:
       method_scope: 构造用 Fourier 乘子归一化卷积权，另对局部权取平均以连接有限状态 Potts 模型。
   - paper_id: arxiv:2605.18388
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-26'
     signal_date: '2026-11-30'
     event_source: https://arxiv.org/catchup/math.AG/2026-11-30?abs=False&page=1
     directions:
@@ -6786,6 +6903,8 @@ frontier:
       method_scope: 明确区分文中已构造的 theta 表示与尚待证明的 isoPrymian 特征刻画。
   - paper_id: arxiv:2609.01891
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-11-30'
     signal_date: '2026-12-01'
     event_source: https://arxiv.org/catchup/math.AP/2026-12-01?abs=False&page=1
     directions:
@@ -7205,6 +7324,8 @@ frontier:
       method_scope: 结果来自临界宽度附近的微扰构造，行波以固定速度沿条带传播。
   - paper_id: arxiv:2610.12798
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-01'
     signal_date: '2026-12-03'
     event_source: https://arxiv.org/catchup/cond-mat.str-el/2026-12-03?abs=False&page=1
     directions:
@@ -7301,6 +7422,8 @@ frontier:
   - paper_id: arxiv:2204.12754
     signal_date: '2026-12-08'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-05'
     directions:
     - waves
     - spectral
@@ -7312,6 +7435,8 @@ frontier:
   - paper_id: arxiv:2207.09043
     signal_date: '2026-12-08'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-05'
     directions:
     - structures
     - waves
@@ -7323,6 +7448,8 @@ frontier:
   - paper_id: arxiv:2603.18310
     signal_date: '2026-12-08'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-07'
     directions:
     - waves
     - asymptotics
@@ -7334,6 +7461,8 @@ frontier:
   - paper_id: arxiv:2607.23932
     signal_date: '2026-12-08'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-05'
     directions:
     - waves
     - asymptotics
@@ -7463,6 +7592,8 @@ frontier:
   - paper_id: arxiv:2612.10534
     signal_date: '2026-12-14'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-11'
     directions:
     - waves
     - asymptotics
@@ -7559,6 +7690,8 @@ frontier:
   - paper_id: arxiv:2612.11685
     signal_date: '2026-12-29'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-26'
     directions:
     - waves
     - asymptotics
@@ -7581,6 +7714,8 @@ frontier:
   - paper_id: arxiv:2610.34267
     signal_date: '2026-12-09'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-08'
     directions:
     - waves
     event_source: https://arxiv.org/catchup/math.AP/2026-12-09?abs=False&page=1
@@ -7731,6 +7866,8 @@ frontier:
   - paper_id: arxiv:2504.19690
     signal_date: '2026-12-10'
     signal_type: major-revision
+    signal_version: v4
+    version_date: '2026-12-08'
     directions:
     - structures
     - spectral
@@ -7817,6 +7954,8 @@ frontier:
   - paper_id: arxiv:2612.14966
     signal_date: '2026-12-29'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-26'
     directions:
     - structures
     event_source: https://arxiv.org/catchup/math.AG/2026-12-29?abs=False&page=1
@@ -7881,6 +8020,8 @@ frontier:
   - paper_id: arxiv:2510.13206
     signal_date: '2026-12-11'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-12-10'
     directions:
     - asymptotics
     - waves
@@ -8095,6 +8236,8 @@ frontier:
   - paper_id: arxiv:2410.01764
     signal_date: '2026-12-15'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-14'
     directions:
     - structures
     - spectral
@@ -8106,6 +8249,8 @@ frontier:
   - paper_id: arxiv:2508.19216
     signal_date: '2026-12-15'
     signal_type: major-revision
+    signal_version: v4
+    version_date: '2026-12-14'
     directions:
     - waves
     event_source: https://arxiv.org/catchup/math.AP/2026-12-15?abs=False&page=1
@@ -8116,6 +8261,8 @@ frontier:
   - paper_id: arxiv:2605.10309
     signal_date: '2026-12-15'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-14'
     directions:
     - waves
     - asymptotics
@@ -8127,6 +8274,8 @@ frontier:
   - paper_id: arxiv:2605.18651
     signal_date: '2026-12-15'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-14'
     directions:
     - spectral
     - asymptotics
@@ -8138,6 +8287,8 @@ frontier:
   - paper_id: arxiv:2607.17613
     signal_date: '2026-12-15'
     signal_type: major-revision
+    signal_version: v4
+    version_date: '2026-12-12'
     directions:
     - spectral
     - structures
@@ -8149,6 +8300,8 @@ frontier:
   - paper_id: arxiv:2609.28034
     signal_date: '2026-12-15'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-13'
     directions:
     - waves
     - structures
@@ -8160,6 +8313,8 @@ frontier:
   - paper_id: arxiv:2609.39891
     signal_date: '2026-12-15'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-12-14'
     directions:
     - waves
     - asymptotics
@@ -8171,6 +8326,8 @@ frontier:
   - paper_id: arxiv:2610.39146
     signal_date: '2026-12-15'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-12'
     directions:
     - waves
     - asymptotics
@@ -8397,6 +8554,8 @@ frontier:
   - paper_id: arxiv:2608.12983
     signal_date: '2026-12-16'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-15'
     directions:
     - waves
     event_source: https://arxiv.org/catchup/math.AP/2026-12-16?abs=False&page=1
@@ -8592,6 +8751,8 @@ frontier:
   - paper_id: arxiv:2603.26493
     signal_date: '2026-12-17'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-16'
     directions:
     - waves
     event_source: https://arxiv.org/catchup/math.AP/2026-12-17?abs=False&page=1
@@ -8889,6 +9050,8 @@ frontier:
   - paper_id: arxiv:2609.26424
     signal_date: '2026-12-21'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-18'
     directions:
     - asymptotics
     event_source: https://arxiv.org/catchup/math.PR/2026-12-21?abs=False&page=1
@@ -8996,6 +9159,8 @@ frontier:
   - paper_id: arxiv:2605.30657
     signal_date: '2026-12-22'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-21'
     directions:
     - waves
     - structures
@@ -9007,6 +9172,8 @@ frontier:
   - paper_id: arxiv:2607.29332
     signal_date: '2026-12-22'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-12-20'
     directions:
     - waves
     - spectral
@@ -9241,6 +9408,8 @@ frontier:
   - paper_id: arxiv:2506.05724
     signal_date: '2026-12-23'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-22'
     directions:
     - asymptotics
     - structures
@@ -9252,6 +9421,8 @@ frontier:
   - paper_id: arxiv:2605.05321
     signal_date: '2026-12-23'
     signal_type: major-revision
+    signal_version: v2
+    version_date: '2026-12-21'
     directions:
     - spectral
     - structures
@@ -9749,6 +9920,8 @@ frontier:
   - paper_id: arxiv:2608.04796
     signal_date: '2026-12-29'
     signal_type: major-revision
+    signal_version: v3
+    version_date: '2026-12-26'
     directions:
     - spectral
     event_source: https://arxiv.org/catchup/math-ph/2026-12-29?abs=False&page=1

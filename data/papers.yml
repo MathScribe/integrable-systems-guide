@@ -872,7 +872,7 @@
   submitted: '2025-08-24'
   updated: '2026-10-13'
   version: v3
-  metadata_checked_at: '2026-10-29'
+  metadata_checked_at: '2026-12-30'
   keywords:
   - matrix Fokas--Lenells equation
   - negative Kaup--Newell flow
@@ -886,11 +886,15 @@
   - nlin.SI
   journal: 'Journal of Physics A: Mathematical and Theoretical'
   year: 2026
-  published: '2026-10-13'
-  metadata_note: Final issue bibliography verified from current Crossref deposit. Earlier archived deposit gave first online Oct13; current deposit gives Oct26. Original Oct13 event retained pending clarification of accepted-manuscript versus final-version chronology.
+  published: '2026-10-26'
   volume: '59'
   issue: '43'
   pages: '435202'
+  first_online_evidence:
+    date: '2026-10-26'
+    url: https://iopscience.iop.org/article/10.1088/1751-8121/aeb3d7/meta
+    statement: Published 26 October 2026
+  metadata_note: The previous entry used 2026-10-13. The publisher deposit checked on 2026-12-30 gives 2026-10-26 for published-online.
 - id: doi:10.1016/j.nonrwa.2017.08.013
   title: General soliton solutions to a coupled Fokas-Lenells equation
   authors:
@@ -2456,8 +2460,8 @@
   arxiv_id: '2603.24832'
   doi: 10.1103/vbsx-xyjm
   journal: Physical Review A
-  published: '2026-07-13'
-  metadata_checked_at: '2026-10-15'
+  published: '2026-08-10'
+  metadata_checked_at: '2026-12-30'
   keywords:
   - soliton gas
   - inverse scattering
@@ -2472,6 +2476,11 @@
   issue: '2'
   year: 2026
   article_number: '023310'
+  first_online_evidence:
+    date: '2026-08-10'
+    url: https://journals.aps.org/pra/abstract/10.1103/vbsx-xyjm
+    statement: Published 10 August, 2026
+  metadata_note: The journal lists 2026-07-13 as Accepted and 2026-08-10 as Published.
 - id: arxiv:2607.15670
   title: 'Singularity Interactions for Lattice Equations: Introducing the Taishi'
   authors:
@@ -7668,7 +7677,7 @@
   submitted_at: '2025-12-27T05:52:08Z'
   updated: '2026-09-30'
   version: v3
-  metadata_checked_at: '2026-10-03'
+  metadata_checked_at: '2026-12-30'
   arxiv_categories:
   - math-ph
   - math.AP
@@ -7684,7 +7693,10 @@
   issue: '7'
   pages: '075006'
   published: '2026-07-13'
-  metadata_note: Publisher-deposited Crossref bibliography verified. Reading note describes arXiv v3, whose gauge obstruction corrects the broader uniqueness claim in the earlier journal abstract; journal first-online date is not the current revision event.
+  first_online_evidence:
+    date: '2026-07-13'
+    url: https://api.crossref.org/works/10.1088/1361-6420/ae81dd
+    statement: Crossref published-online.date-parts = [2026, 7, 13]
 - id: arxiv:2610.02354
   title: A solution to the quantum Yang--Baxter equation associated with a universal two-valued algebraic group
   authors:
@@ -8043,7 +8055,7 @@
   submitted_at: '2026-10-08T07:44:50Z'
   updated: '2026-10-08'
   version: v1
-  metadata_checked_at: '2026-10-11'
+  metadata_checked_at: '2026-12-30'
   arxiv_categories:
   - physics.optics
   - nlin.PS
@@ -8054,8 +8066,15 @@
   - Fabry-Perot resonator
   journal: Optics Letters
   year: 2026
-  published: '2026-10-06'
-  metadata_note: First-online date and bibliography verified against the publisher-deposited Crossref record. arXiv and journal identities merged where available.
+  published: '2026-10-26'
+  volume: '51'
+  issue: '21'
+  pages: 6054-6057
+  first_online_evidence:
+    date: '2026-10-26'
+    url: https://api.crossref.org/works/10.1364/ol.613134
+    statement: Crossref published-online.date-parts = [2026, 10, 26]
+  metadata_note: 'Optica Early Posting: 2026-10-06. The published article is dated 2026-10-26 in the current publisher deposit.'
 - id: arxiv:2610.11536
   title: Nonlinearity management of matter-wave vector solitons of Bose-Einstein condensates in two dimensions
   authors:
@@ -9596,13 +9615,22 @@
   doi: 10.1142/s0129167x26500904
   journal: International Journal of Mathematics
   year: 2026
-  published: '2026-10-16'
-  metadata_checked_at: '2026-10-20'
+  published: '2026-10-28'
+  metadata_checked_at: '2026-12-30'
   keywords:
   - modified Camassa-Holm positive flow
   - step-like initial data
   - Riemann-Hilbert
   - long-time asymptotics
+  article_number: '2650090'
+  first_online_evidence:
+    date: '2026-10-28'
+    url: https://api.crossref.org/works/10.1142/s0129167x26500904
+    statement: Crossref published-online.date-parts = [2026, 10, 28]
+    unassigned:
+    - volume
+    - issue
+  metadata_note: The previous entry used 2026-10-16. The publisher deposit checked on 2026-12-30 gives 2026-10-28 for published-online.
 - id: doi:10.1088/1402-4896/aeb579
   url: https://doi.org/10.1088/1402-4896/aeb579
   title: 'Integrable fractional Sasa-Satsuma equation: Riemann-Hilbert approach and N-soliton solution'
@@ -9613,13 +9641,21 @@
   doi: 10.1088/1402-4896/aeb579
   journal: Physica Scripta
   year: 2026
-  published: '2026-10-16'
-  metadata_checked_at: '2026-10-20'
+  published: '2026-10-28'
+  metadata_checked_at: '2026-12-30'
   keywords:
   - fractional Sasa-Satsuma
   - inverse scattering
   - squared eigenfunctions
   - N-soliton
+  volume: '101'
+  issue: '43'
+  article_number: '435215'
+  first_online_evidence:
+    date: '2026-10-28'
+    url: https://iopscience.iop.org/article/10.1088/1402-4896/aeb579/meta
+    statement: Published 28 October 2026
+  metadata_note: The journal lists 2026-10-16 as Accepted and 2026-10-28 as Published.
 - id: arxiv:2610.23061
   title: 'Thermalization-induced self-polarization of temporally incoherent light: A nonequilibrium wave turbulence kinetic approach'
   authors:
@@ -10829,7 +10865,7 @@
   submitted_at: '2025-11-24T13:43:41Z'
   updated: '2026-04-27'
   version: v2
-  metadata_checked_at: '2026-11-20'
+  metadata_checked_at: '2026-12-30'
   arxiv_categories:
   - cond-mat.stat-mech
   doi: 10.1103/r7zx-f29w
@@ -10839,14 +10875,15 @@
   - Landau-Lifshitz magnet
   - integrability breaking
   - spin diffusion
-  published: '2026-10-28'
+  published: '2026-11-16'
   volume: '114'
   issue: '27'
   article_number: '274304'
   first_online_evidence:
-    url: https://api.crossref.org/works/10.1103/r7zx-f29w
-    date: '2026-10-28'
-    statement: 'Publisher deposit captured 2026-10-29: published-online 2026-10-28; VOR published online 2026-11-16.'
+    date: '2026-11-16'
+    url: https://journals.aps.org/prb/abstract/10.1103/r7zx-f29w
+    statement: Published 16 November, 2026
+  metadata_note: The journal lists 2026-10-28 as Accepted and 2026-11-16 as Published.
 - id: arxiv:2604.04627
   title: 'The Roaming Bethe Roots: An Effective Bethe Ansatz Beyond Integrability'
   authors:
@@ -11236,7 +11273,7 @@
   doi: 10.1088/1402-4896/aebb6f
   journal: Physica Scripta
   year: 2026
-  metadata_checked_at: '2026-10-31'
+  metadata_checked_at: '2026-12-30'
   keywords:
   - generalized Kaup-Newell
   - Darboux transformation
@@ -11246,7 +11283,15 @@
   - Fuchen Huang
   - Yuqin Yao
   - Huihui Pang
-  published: '2026-10-29'
+  published: '2026-11-06'
+  volume: '101'
+  issue: '45'
+  article_number: '455203'
+  first_online_evidence:
+    date: '2026-11-06'
+    url: https://iopscience.iop.org/article/10.1088/1402-4896/aebb6f/meta
+    statement: Published 6 November 2026
+  metadata_note: The journal lists 2026-10-29 as Accepted and 2026-11-06 as Published.
 - id: arxiv:2602.22317
   title: Partial reversibility and counterdiabatic driving in nearly integrable systems
   authors:
@@ -12102,8 +12147,8 @@
   doi: 10.1088/1751-8121/aebcf1
   journal: 'Journal of Physics A: Mathematical and Theoretical'
   year: 2026
-  published: '2026-11-03'
-  metadata_checked_at: '2026-11-27'
+  published: '2026-11-17'
+  metadata_checked_at: '2026-12-30'
   keywords:
   - massive Thirring model
   - discrete KP
@@ -12112,9 +12157,10 @@
   issue: '46'
   pages: '465201'
   first_online_evidence:
+    date: '2026-11-17'
     url: https://api.crossref.org/works/10.1088/1751-8121/aebcf1
-    date: '2026-11-03'
-    statement: 'Archived November 4 Crossref publisher deposit: published-online 2026-11-03. Volume assignment and VOR metadata verified November 27.'
+    statement: Crossref published-online.date-parts = [2026, 11, 17]
+  metadata_note: The previous entry used 2026-11-03. The publisher deposit checked on 2026-12-30 gives 2026-11-17 for published-online.
 - id: doi:10.1007/s11071-026-13117-z
   url: https://doi.org/10.1007/s11071-026-13117-z
   title: An integrable variant of the (2+1)-dimensional generalized Toda lattice equation
@@ -12413,7 +12459,7 @@
   submitted_at: '2026-11-05T05:25:06Z'
   updated: '2026-11-05'
   version: v1
-  metadata_checked_at: '2026-11-06'
+  metadata_checked_at: '2026-12-30'
   arxiv_categories:
   - physics.optics
   - nlin.PS
@@ -12423,7 +12469,15 @@
   - linear stability
   journal: Optics Express
   year: 2026
-  published: '2026-11-05'
+  published: '2026-11-10'
+  volume: '34'
+  issue: '23'
+  pages: 44745-44756
+  first_online_evidence:
+    date: '2026-11-10'
+    url: https://api.crossref.org/works/10.1364/oe.620202
+    statement: Crossref published-online.date-parts = [2026, 11, 10]
+  metadata_note: The previous entry used 2026-11-05. The publisher deposit checked on 2026-12-30 gives 2026-11-10 for published-online.
 - id: arxiv:2611.06780
   title: A local Yang-Baxter obstruction for the hard-square model
   authors:
