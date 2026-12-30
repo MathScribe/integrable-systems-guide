@@ -1,0 +1,6 @@
+schema_version: 2
+frontier_directions:
+  spectral: 散射与谱方法
+  waves: 非线性波与稳定性
+  asymptotics: 渐近与统计
+  structures: 可积结构

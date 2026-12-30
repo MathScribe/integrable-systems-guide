@@ -1,0 +1,44 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local build directories and old local preview logs
+site/
+site-preview/
+site-check/
+.mkdocs-preview.*
+.mkdocs-preview-*.log
+local-github-pages-home.png
+
+# OS/editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local research-radar candidate audits and policy replays
+.agents/radar-evaluation/
+.radar-audit/
+.staged-check-*/
+
+# Local previews, evaluation worktrees and unpublished editorial material
+/output/
+/tmp/
+/guide/
+/guide-site/
+/radar-artifacts/
+/maintenance/problem-candidates.yml
+/maintenance/public-problems.md
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12

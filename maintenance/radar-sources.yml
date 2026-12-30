@@ -1,0 +1,166 @@
+schema_version: 1
+
+arxiv:
+  core_categories:
+    - nlin.SI
+    - nlin.PS
+
+  cross_categories:
+    - math-ph
+    - math.AP
+    - math.AG
+    - math.DG
+    - math.CO
+    - math.PR
+    - math.QA
+    - quant-ph
+    - cond-mat.stat-mech
+    - cond-mat.str-el
+    - cond-mat.quant-gas
+    - hep-th
+    - physics.optics
+
+crossref:
+  # A separate registered-DOI pass catches online-first papers whose publishers
+  # omit published-online metadata. Created dates never become publication dates.
+  created_backstop_query_ids:
+    - inverse-scattering
+    - riemann-hilbert
+    - painleve
+    - darboux-transformation
+    - finite-gap
+  # Crossref is a ranked title backstop, not a database mirror. A daily run
+  # inspects only the first ranked page for each strong phrase. Broader terms
+  # such as "Hamiltonian", "Poisson", and "soliton" are intentionally absent:
+  # by themselves they produce too much unrelated literature.
+  rows_per_page: 50
+  # Crossref rate-limits short concurrent bursts. The bounded weekly pass is
+  # small enough to run serially; modest retries are faster and more reliable
+  # than issuing all title queries at once.
+  concurrent_queries: 1
+  timeout_seconds: 10
+  max_retries: 2
+
+  # Every returned record must also pass a local title regular expression.
+  # This prevents tokenized searches such as "Yang-Baxter" from treating every
+  # occurrence of "Baxter" as relevant.
+  queries:
+    - id: integrability
+      field: title
+      term: integrable
+      patterns:
+        - '\bintegrab(?:le|ility|ilities)\b'
+
+    - id: lax
+      field: title
+      term: Lax
+      patterns:
+        - '\bLax(?:\s+pairs?|\s+representation|\s+operators?)\b'
+
+    - id: inverse-scattering
+      field: title
+      term: inverse scattering
+      patterns:
+        - '\binverse[-\s]+scattering\b'
+
+    - id: riemann-hilbert
+      field: title
+      term: Riemann-Hilbert
+      patterns:
+        - '\bRiemann[-–—\s]+Hilbert\b'
+
+    - id: painleve
+      field: title
+      term: Painleve
+      patterns:
+        - '\bPainlev[eé]\b'
+        - '\bPainlev[eé]\s+(?:I|II|III|IV|V|VI|[1-6])\b'
+
+    - id: isomonodromy
+      field: title
+      term: isomonodromic
+      patterns:
+        - '\bisomonodrom(?:y|ic|ical|ically)\b'
+
+    - id: tau-function
+      field: title
+      term: tau function
+      patterns:
+        - '\btau[-\s]+functions?\b'
+
+    - id: yang-baxter
+      field: title
+      term: Yang-Baxter
+      patterns:
+        - '\bYang[-–—\s]+Baxter\b'
+
+    - id: bethe-ansatz
+      field: title
+      term: Bethe ansatz
+      patterns:
+        - '\bBethe[-\s]+ansatz\b'
+        - '\bBethe[-\s]+equations?\b'
+
+    - id: quantum-spectral-curve
+      field: title
+      term: quantum spectral curve
+      patterns:
+        - '\bquantum[-\s]+spectral[-\s]+curves?\b'
+
+    - id: integrable-hierarchy
+      field: title
+      term: integrable hierarchy
+      patterns:
+        - '\bintegrable[-\s]+hierarch(?:y|ies)\b'
+
+    - id: r-matrix
+      field: title
+      term: r-matrix
+      patterns:
+        - '\br[-\s]*matri(?:x|ces)\b'
+
+    - id: topological-recursion
+      field: title
+      term: topological recursion
+      patterns:
+        - '\btopological[-\s]+recursion\b'
+
+    - id: darboux-transformation
+      field: title
+      term: Darboux transformation
+      patterns:
+        - '\bDarboux[-\s]+transformations?\b'
+
+    - id: finite-gap
+      field: title
+      term: finite-gap
+      patterns:
+        - '\bfinite[-\s]+gap\b'
+
+    - id: integrable-probability
+      field: title
+      term: integrable probability
+      patterns:
+        - '\bintegrable[-\s]+probability\b'
+
+zbmath:
+  future_issue_years: 1
+  # A mathematics-specific backstop for journal papers whose titles do not
+  # contain one of the strong Crossref phrases. This is a bounded MSC query,
+  # not a journal whitelist or a zbMATH database mirror.
+  rows_per_page: 100
+  max_pages: 8
+  timeout_seconds: 20
+  max_retries: 2
+  overlap_days: 30
+  msc_codes:
+    - 37K10
+    - 37K15
+    - 37K20
+    - 37K30
+    - 37K35
+    - 37K40
+    - 37K60
+    - 35Q51
+    - 34M55
+    - 81R12
