@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import re
+from datetime import date as calendar_day
 from pathlib import Path
 
 import yaml
@@ -13,7 +14,8 @@ DATA = ROOT / "data"
 INTAKE = ROOT / "maintenance/radar-intake.json"
 PAPER_FIELDS = {"id", "title", "authors", "cn", "doi", "ax", "journal", "year", "volume",
                 "issue", "pages", "date", "added", "event", "dirs", "lead", "detail", "method",
-                "words", "batch", "kind", "online", "tags", "units"}
+                "words", "batch", "kind", "online", "tags", "units", "submitted",
+                "version", "versions", "announced", "paperDate"}
 
 
 def source(name):
@@ -59,6 +61,24 @@ def radar(entries, books, latest):
         batch = pid in latest
         date = e["signal_date"] or ""
         ax = p.get("arxiv_id") or ""
+        # The issue date and version of a selected event must survive a later
+        # replacement, journal assignment or a routine metadata correction.
+        version = {"new-preprint": "v1", "major-revision": e.get("signal_version")}.get(e["signal_type"], "")
+        submitted = p.get("submitted") or ""
+        versions = dict(p.get("version_dates", {}))
+        if submitted and ax:
+            versions["v1"] = submitted
+        if ax and p.get("version") and p["version"] != "v1" and p.get("updated"):
+            versions[p["version"]] = p["updated"]
+        if e["signal_type"] == "major-revision":
+            versions[version] = e["version_date"]
+        online = p.get("published") or ""
+        if len(online) != 10:
+            online = ""
+        # Do not present older, unsourced dates as official arXiv announcements.
+        announced = date if version and (e.get("event_source") or "").startswith(
+            ("https://arxiv.org/catchup/", "https://arxiv.org/list/")) else ""
+        paper_date = versions[version] if version else date or e.get("added_on", "")
         volume_year = p.get("year")
         year = str(volume_year or (p.get("submitted") or date or e.get("added_on", ""))[:4])
         out.append(dict(id="paper-" + key(pid), title=p["title"], authors=p["authors"],
@@ -66,17 +86,19 @@ def radar(entries, books, latest):
                         journal=p.get("journal", ""), volume=p.get("volume", ""), issue=p.get("issue", ""),
                         pages=p.get("article_number") or p.get("pages", ""), kind="journal" if volume_year else "preprint",
                         date=date, added=e.get("added_on", ""), event=e["signal_type"],
+                        submitted=submitted, version=version, versions=versions, announced=announced,
+                        online=online, paperDate=paper_date,
                         dirs=e["directions"], lead=n.get("lead", ""), detail=n.get("detail", ""),
                         method=n.get("method_scope", ""), batch=batch,
                         words=" ".join(p.get("keywords", []) + p.get("arxiv_categories", []))))
-    return out
+    return sorted(out, key=lambda p: (p["paperDate"], p["id"]), reverse=True)
 
 
 def supplement(papers):
     # A DOI allowlist, independent of the faculty archive. Unverified name matches
     # cannot automatically add a paper to this author's bibliography.
     refs = json.loads((DATA / "bibliography.json").read_text("utf-8"))
-    valid = {"title", "cn", "authors", "journal", "year", "volume", "issue", "pages", "doi", "ax", "online", "kind"}
+    valid = {"title", "cn", "authors", "journal", "year", "volume", "issue", "pages", "doi", "ax", "online", "kind", "submitted"}
     if any(set(b) - valid or b.get("kind", "reply") != "reply" for b in refs):
         raise ValueError("Unexpected bibliography field")
     for b in refs:
@@ -104,7 +126,13 @@ def supplement(papers):
         # A verified journal match upgrades the citation, never the event date.
         if p.get("kind") == "preprint" and b["kind"] == "journal":
             p.update(kind=b["kind"],year=b["year"])
+        for field in ("submitted","online"):
+            if b.get(field) and p.get(field) and b[field] != p[field]:
+                raise ValueError(f"Conflicting {field} for {p['id']}")
         p.update({k: v for k, v in b.items() if (v and not p.get(k)) or k not in p})
+        if not p.get("event"):
+            p["versions"] = {"v1":p["submitted"]} if p.get("submitted") else {}
+            p["paperDate"] = p.get("online") or p.get("submitted") or p["year"]
         for code in (doi, ax):
             if code:
                 index[code] = p
@@ -217,6 +245,15 @@ def audit(db):
         raise ValueError("Repeated facet or direction ID")
     known = set(facets)
     for p in db["papers"]:
+        for day in [p.get("submitted"), p.get("online"), p.get("announced"), *p["versions"].values()]:
+            if day and (len(day)!=10 or calendar_day.fromisoformat(day).isoformat()!=day):
+                raise ValueError("Invalid edition date: " + p["id"])
+        if p.get("version"):
+            if not p["ax"] or p["paperDate"] != p["versions"].get(p["version"]) or (
+                    p["announced"] and p["paperDate"] > p["announced"]):
+                raise ValueError("Check paper version and announcement: " + p["id"])
+        elif p.get("event") == "journal-publication" and p["date"] and p["date"] != p.get("online"):
+            raise ValueError("Journal event and publication date differ: " + p["id"])
         cn = p.get("cn", "")
         if not re.search(r"[\u3400-\u9fff]", cn) or cn.strip()!=cn or cn.count("$")%2 or "�" in cn:
             raise ValueError("Invalid Chinese title: " + p["id"])

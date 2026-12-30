@@ -87,11 +87,33 @@ def validate_frontier_entry(entry: dict[str, Any], papers: dict[str, dict[str, A
     if "added_on" in entry:
         parse_iso_date(entry["added_on"], f"{paper_id}.added_on")
 
+    if signal_type == "major-revision":
+        version = entry.get("signal_version", "")
+        if not isinstance(version, str) or not re.fullmatch(r"v(?:[2-9]|[1-9]\d+)", version):
+            raise ValueError(f"{paper_id}: pin the selected revision in signal_version")
+        day = entry.get("version_date")
+        parse_iso_date(day, f"{paper_id}.version_date")
+        if day > entry["signal_date"] or day < bibliography.get("submitted", ""):
+            raise ValueError(f"{paper_id}: revision outside submission and announcement dates")
+        if bibliography.get("version") == version and bibliography.get("updated") != day:
+            raise ValueError(f"{paper_id}: version_date differs from the selected arXiv version")
+        if bibliography.get("version") and int(version[1:]) > int(bibliography["version"][1:]):
+            raise ValueError(f"{paper_id}: selected version is newer than the verified record")
+    elif {"signal_version","version_date"} & entry.keys():
+        raise ValueError(f"{paper_id}: only a major revision has a pinned replacement")
+    if signal_type != "journal-publication" and (
+            not bibliography.get("arxiv_id") or not bibliography.get("submitted")
+            or bibliography["submitted"] > entry["signal_date"]):
+        raise ValueError(f"{paper_id}: missing arXiv record or submission after listing")
+
     retired = {"week", "summary", "main_result", "integrable_structure", "innovation", "structure_tags", "arxiv_categories"}
     if retired & entry.keys():
         raise ValueError(f"{paper_id} contains retired fields: {sorted(retired & entry.keys())}")
     if entry.get("event_source") and not re.match(r"^https://", str(entry["event_source"])):
         raise ValueError(f"{paper_id}.event_source must be a primary HTTPS source")
+    listing = re.match(r"https://arxiv\.org/catchup/[^/]+/(\d{4}-\d{2}-\d{2})",entry.get("event_source") or "")
+    if listing and listing[1]!=entry["signal_date"]:
+        raise ValueError(f"{paper_id}: signal_date does not match the dated arXiv listing")
 
     directions = entry.get("directions", [])
     if not isinstance(directions, list) or not 1 <= len(directions) <= 2:

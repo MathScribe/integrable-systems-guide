@@ -63,6 +63,9 @@ body[data-view=home] main{padding-block:.85rem 1.25rem}
 #global:focus-within kbd,#query:not(:placeholder-shown)+kbd{display:none}
 #saved,#menu{display:grid;place-items:center;width:34px;height:36px;flex:none;border-radius:5px}
 #saved{margin-left:calc(12px - clamp(18px,3.25vw,54px))}
+.repo-link{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-size:.875rem;font-weight:550;margin-left:calc(16px - clamp(18px,3.25vw,54px))}
+.repo-link .ico{height:.9em;width:.9em}
+.repo-link span{display:flex}
 #saved:hover,#saved[aria-current],#menu:hover{background:#ffffff22}
 #menu{display:none}
 #suggest{position:absolute;top:calc(100% + 9px);right:0;width:min(455px,91vw);padding:7px;border-radius:7px;box-shadow:0 8px 36px #0d23512b;background:white;border:1px solid var(--line);max-height:min(75vh,590px);overflow:auto;z-index:3}
@@ -575,6 +578,7 @@ body[data-view=problem] .titlebar{border:0;margin-bottom:0}
 @media(max-width:1150px){
   .headrow{gap:18px}
   #saved{margin-left:-13px}
+  .repo-link{margin-left:-9px}
   #nav{gap:17px;font-size:.875rem}
   .brand{font-size:1.1875rem}
   .brand img{width:30px}
@@ -602,6 +606,7 @@ body[data-view=problem] .titlebar{border:0;margin-bottom:0}
   .headrow{height:57px;gap:12px}
   #global{width:clamp(230px,43vw,400px)}
   #saved{margin-left:0}
+  .repo-link{margin-left:0}
   #menu{display:grid}
   #nav{display:none;position:absolute;top:100%;right:0;z-index:10;box-shadow:0 12px 32px #0c255128;background:white;color:#14387e;padding:10px;border:1px solid var(--line);border-radius:6px;min-width:236px}
   #nav.visible{display:block}
@@ -638,7 +643,9 @@ body[data-view=problem] .titlebar{border:0;margin-bottom:0}
   .wrap{width:calc(100% - 32px)}
   main{padding-block:21px 35px}
   body[data-view=home] main{padding-top:16px}
-  .headrow{gap:10px;height:auto;display:grid;grid-template-columns:1fr 32px 32px;grid-template-rows:50px 43px}
+  .headrow{gap:7px;height:auto;display:grid;grid-template-columns:1fr 32px auto 32px;grid-template-rows:50px 43px}
+  .repo-link{font-size:.8125rem}
+  .repo-link span{display:none}
   .mast .headrow{row-gap:0}
   .brand{font-size:1.1875rem;gap:7px}
   .ribbon{width:100%}

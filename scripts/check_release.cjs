@@ -5,6 +5,7 @@ const dir=__dirname+'/../src/';
 const source=name=>fs.readFileSync(dir+name,'utf8');
 const html=source('index.html');
 assert(!html.match(/<footer[\s\S]*?group-work[\s\S]*?<\/footer>/),'Personal archive in global footer');
+assert(html.includes('href="https://github.com/MathScribe/integrable-systems-guide"'),'Missing GitHub project link');
 const sandbox={URL,URLSearchParams,console,innerWidth:1360,history:{},location:{hash:'#home'},
   document:{compatMode:'CSS1Compat',querySelector:()=>({addEventListener(){}}),querySelectorAll:()=>[],addEventListener(){}},
   addEventListener(){},katex:require('../src/vendor/katex/katex.min.js')};
@@ -31,6 +32,12 @@ assert(run(`['home','radar','brief','problems','problems?view=detail','resources
 })`));
 assert(run("problems.every(q=>!questionText(q).includes('[['))"));
 assert(run("radar.every(p=>P.has(p.id)) && !db.people && !db.study"));
+assert(run(`radar.every((p,i)=>p.paperDate&&(!i||p.paperDate<=radar[i-1].paperDate)&&
+  (p.version?p.versions[p.version]===p.paperDate:p.paperDate===(p.online||p.added)))`),
+  'Publication and version dates must match the displayed order');
+assert(run(`briefs.every(b=>b.dates.every((d,i)=>d===sourceDate(b.works[i],b.sources[i])))`));
+assert(run(`db.resources.find(r=>r.id==='hietarinta')?.url==='https://arxiv.org/abs/solv-int/9708006'&&
+  db.resources.filter(r=>r.id.startsWith('hietarinta-')).length===4`));
 // Exercise the exact production script without any connection to GoatCounter.
 const origin='https://mathscribe.github.io';
 function stats(host,settings={}){

@@ -154,7 +154,7 @@ Before editing data:
 - verify DOI, journal name, volume, issue, pages or article number, year, and first online publication date when applicable;
 - use arXiv, the paper PDF, DOI records, and publisher pages as final evidence.
 
-Keep bibliographic timestamps separate from the public event date. For an arXiv `new-preprint`, preserve the UTC submission timestamp in `papers.yml`, but use the official listing's announcement date as `signal_date`. For a `major-revision`, use the official replacement-list date. For a `journal-publication`, use the publisher's first-online date. Record the primary `event_source` URL for each newly selected event. The scan timestamp never changes the paper's event date. An OAI modification timestamp alone is not announcement evidence.
+Keep the displayed version date separate from the date of discovery. For an arXiv `new-preprint`, preserve the UTC submission date and timestamp in `papers.yml`. The website uses the v1 submission date. Record the official listing date as `signal_date` and its dated URL as `event_source`. For a `major-revision`, use the replacement-list day for `signal_date`, and record the exact selected `signal_version` and its UTC `version_date` from arXiv's version history. For a `journal-publication`, use the publisher's formal online publication date for both `signal_date` and `published`. Review accepted or early-posted dates against the publication history and publisher deposit. A scan or OAI modification timestamp alone is not announcement evidence.
 
 Publication rule (2026-11-20): every new or updated journal citation or updated
 public journal card requires complete verified bibliography and an exact first-online
@@ -171,7 +171,7 @@ values. Keep it in the batch until resolved; silently omitting the blocked paper
 or reclassifying it as a preprint invalidates the check. Resume the same batch after
 verification. An unrelated failed discovery source remains a separate coverage gap.
 
-arXiv normally has no Friday or Saturday announcements. A paper submitted before the Friday 14:00 US Eastern cutoff can therefore carry a Friday UTC submission date while appearing in the following Monday category list. Preserve both dates and let the rendered card explain the distinction whenever they differ.
+arXiv's Eastern-time announcement schedule and the UTC date printed on a listing differ. A Friday submission may appear in Monday's category list. Preserve both dates, check the listing header and avoid inferring an exact announcement day from a submission timestamp.
 
 `data/papers.yml` contains one current bibliographic record per paper. Do not create separate arXiv and DOI records for the same work.
 
@@ -179,6 +179,8 @@ arXiv normally has no Friday or Saturday announcements. A paper submitted before
 
 - retain the original arXiv ID and submission date;
 - change `signal_type` and `signal_date` to the new qualifying event;
+- pin `signal_version` and `version_date` even if a later correction is already available;
+- preserve earlier versions still cited by briefs in `papers.yml` under `version_dates`, keyed by version such as `v2`, when the latest version changes;
 - update the annotation only where the new event changes the result;
 - do not append a duplicate public card.
 

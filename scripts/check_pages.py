@@ -45,6 +45,8 @@ def check(browser, bundle):
     at("papers/?q=LingLiming", "radar")
     assert page.evaluate("activeList.length>0&&activeList.every(p=>p.auth.includes(LING))")
     assert not page.locator('footer [href*="group-work"]').count()
+    assert page.locator("header .repo-link").get_attribute("href")=="https://github.com/MathScribe/integrable-systems-guide"
+    assert page.evaluate("radar.every((p,i)=>!i||p.paperDate<=radar[i-1].paperDate)")
     total = page.evaluate("radar.length")
     page.goto(BASE + "resources/?section=research")
     page.locator('[data-resource=ling-scut] a[href$="/group-work/"]').click()

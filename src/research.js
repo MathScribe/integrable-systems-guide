@@ -38,7 +38,8 @@ function prepareResearch(problems,records){
     const dates=item.rows.map(([,date])=>date);
     const results=item.rows.map(([,,result])=>result||item.text);
     if(!tiers[item.tier]||!areas[item.area]||!item.title||!item.background||!isDate(item.updated)||
-       dates.some((d,i)=>!isDate(d)||d>item.updated||d>db.date||(i&&d>dates[i-1]))||
+      dates.some((d,i)=>!isDate(d)||d!==sourceDate(works[i],sources[i])||
+        d>item.updated||d>db.date||(i&&d>dates[i-1]))||
        !works.length||results.some(s=>!s)||item.tags.some(k=>!labels[k])||
        (item.problems||[]).some(id=>!problemsByID.has(id)))throw new Error('Check brief '+item.id);
     const linked=(item.problems||[]).map(id=>problemsByID.get(id));
@@ -131,7 +132,7 @@ function digestRow(b,hits,band){
     const name=originalTitles()?plain(p.title):p.cn;
     const showTitle=param.titles==='1'||originalTitles();
     return `<tr class="digest-record${hits[i]?'':' unpicked'}" data-id="${key}">${n?'':subject}
-      <td class="digest-date"><time title="${esc(dateText(p))}" datetime="${b.dates[i]}">${b.dates[i]}</time></td>
+      <td class="digest-date"><time title="${esc(dateText(p,code))}" datetime="${b.dates[i]}">${b.dates[i]}</time></td>
       <td class="authors">${shortAuthors(p)}</td>
       <td class="digest-result"><button class="brief-result" type="button" aria-expanded="false" aria-controls="digest-${key}" data-work="${key}" title="${esc(p.cn+' · '+plain(p.title))}">
         ${icon('next',13)}<span>${showTitle?`<strong class="digest-paper-title">${rich(name)}</strong>`:''}${rich(b.results[i])}</span></button></td>
@@ -173,7 +174,8 @@ function openDigest(button,open){
   const p=P.get(button.dataset.work);
   if(open&&!tr.cells[0].hasChildNodes()){
     const show=originalTitles()||param.titles==='1';
-    tr.cells[0].innerHTML=(show?'':lnk(rich(p.cn),'#'+p.id,'expanded-caption'))+detail(p,false,originalTitles());
+    const b=briefByID.get(button.closest('tbody').dataset.brief);
+    tr.cells[0].innerHTML=(show?'':lnk(rich(p.cn),'#'+p.id,'expanded-caption'))+detail(p,false,originalTitles(),b.sources[b.works.indexOf(p)]);
     siteNav.decorate(tr.cells[0]);
   }
   button.setAttribute('aria-expanded',String(open));tr.hidden=!open;
@@ -251,6 +253,7 @@ function bibliography(q){
         <a class="ref-title" href="${esc(r.url)}" target="_blank" rel="noreferrer">${rich(r.label)} ${icon('out',12)}</a>
         <p class="muted">${esc(r.location)} ${r.doi?ext('期刊版','https://doi.org/'+r.doi):''}
         ${r.extra?ext(r.extraLabel,r.extra):''}
+        ${r.series?lnk('系列论文 I–IV',href('resources',{section:'review',q:r.series})):''}
         ${r.first?ext('初稿','https://arxiv.org/abs/'+r.first):''}
         ${r.paper?ext('arXiv:'+r.paper,r.url)+' '+lnk('站内论文','#'+r.id):''}</p></li>`).join('')+'</ol>';
 }

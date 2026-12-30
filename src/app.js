@@ -147,7 +147,6 @@ for(const p of papers){
   p.catalog=lit.assign(p);
   p.tags=unique([...p.tags,...Object.entries(children).filter(([,list])=>list.some(k=>p.tags.includes(k))).map(([key])=>key)]);
   p.auth=p.authors.map((a,i)=>alias(p,a,i));
-  p.paperDate=p.date||p.added||p.online||p.year;
   for(const code of [p.ax,p.doi?.toLowerCase()])if(code)biblio.set(code,p);
   for(const a of unique(p.auth)){
     if(!authors.has(a))authors.set(a,{name:a,works:[],forms:new Set()});
@@ -269,8 +268,15 @@ function themeSelect(pool,selected){
 }
 const bilingual=(key,raw)=>names[key]?names[key]+' · '+raw:raw;
 const rawAuthors=p=>p.authors.map((a,i)=>au(p.auth[i],bilingual(p.auth[i],a))).join('，');
-function sources(p){
-  return `<span class="sources">${p.doi?ext('DOI','https://doi.org/'+p.doi):''}${p.ax?ext('arXiv','https://arxiv.org/abs/'+p.ax)+ext('PDF','https://arxiv.org/pdf/'+p.ax):''}</span>`;
+function selectedVersion(p,source=''){
+  return source ? (source===p.doi?'':source.slice(p.ax.length)) : p.version||'';
+}
+function sourceDate(p,source){
+  return source===p.doi?p.online:p.versions[selectedVersion(p,source)];
+}
+function sources(p,source=''){
+  const version=selectedVersion(p,source),code=p.ax+version;
+  return `<span class="sources">${p.doi?ext('DOI','https://doi.org/'+p.doi):''}${p.ax?ext('arXiv'+(version?' '+version:''),'https://arxiv.org/abs/'+code)+ext('PDF','https://arxiv.org/pdf/'+code):''}</span>`;
 }
 function journal(p){
   if(!p.journal)return p.ax?'arXiv:'+p.ax:'';
@@ -287,15 +293,15 @@ function bibtex(p){
   }
   return '@'+(p.kind==='chapter'?'incollection':p.journal?'article':'misc')+'{'+p.id.slice(6)+',\n'+entries.filter(([,v])=>v).map(([key,val])=>'  '+key+' = {'+String(val).replace(/(?<!\\)([&#%])/g,'\\$1')+'}').join(',\n')+'\n}';
 }
-function detail(p,full=false,english=false){
+function detail(p,full=false,english=false,source=''){
   const mentions=current==='brief'?[]:briefs.filter(item=>item.works.includes(p));
   const linked=problems.filter(q=>q.refs.some(s=>s.id===p.id));
   const url='#'+p.id;
-  const aux=[p.event&&p.online!==p.date&&dateText(p),p.online?'在线发表 '+p.online:'',p.kind==='reply'?'评论答复':''].filter(Boolean);
+  const aux=[dateText(p,source),p.kind==='reply'?'评论答复':''].filter(Boolean);
   return `<div class="detail">
     ${!full&&p.cn?lnk(rich(english?p.cn:plain(p.title)),url,'original'):''}
     <div class="authorline">${rawAuthors(p)}</div>
-    <div class="citation">${esc(journal(p))} ${sources(p)}</div>
+    <div class="citation">${esc(journal(p))} ${sources(p,source)}</div>
     ${aux.length?muted(esc(aux.join('　·　'))):''}
     ${p.catalog.units?muted('文献所列单位　'+esc(p.catalog.units)):''}
     ${!full?`<div class="subline paper-topics">${topicsHTML(p.tags)}</div>`:''}
@@ -305,7 +311,16 @@ function detail(p,full=false,english=false){
     <div class="rowActions">${!full?lnk('文献详情',url):''}${copy('bib:'+p.id,'复制 BibTeX')}${copy(url)}${star(url)}</div>
   </div>`;
 }
-function dateText(p){return p.date?(events[p.event]||'')+' '+p.date:p.added+' 收录'}
+function dateText(p,source=''){
+  const v=selectedVersion(p,source);
+  const fields=[];
+  if(p.submitted)fields.push('arXiv v1 提交 '+p.submitted);
+  if(v&&v!=='v1')fields.push(v+' 修订 '+p.versions[v]);
+  if(v&&v===p.version&&p.announced)fields.push('arXiv 公告 '+p.announced);
+  if(p.online)fields.push('期刊上线 '+p.online);
+  if(p.event==='journal-publication'&&!p.date&&p.added)fields.push('本站收录 '+p.added);
+  return fields.join('　·　');
+}
 function shortAuthors(p,except){
   const list=p.auth.map((name,i)=>[name,p.authors[i]]).filter(([n])=>n!==except);
   if(!list.length)return '—';
@@ -322,18 +337,23 @@ function shortAuthors(p,except){
   }).join('、')}${list.length>limit?' 等':''}</span>`;
 }
 function sourceCell(p,version=''){
-  const code=version||p.ax;
-  const link=!version&&p.doi?'https://doi.org/'+p.doi:'https://arxiv.org/abs/'+code;
+  const pinned=version||(p.version?p.ax+p.version:'');
+  const code=pinned||p.ax;
+  const link=!pinned&&p.doi?'https://doi.org/'+p.doi:'https://arxiv.org/abs/'+code;
+  const versionLabel=pinned.match(/v\d+$/)?.[0];
+  const arxiv=versionLabel&&versionLabel!=='v1'?'arXiv '+versionLabel:'arXiv';
   const pdf=code?`<a href="https://arxiv.org/pdf/${esc(code)}" target="_blank" rel="noreferrer" aria-label="arXiv 原文 PDF">PDF</a>`:'';
   const citation={'Physical Review Letters':'PRL','Physical Review B':'PRB','Physical Review X':'PRX'};
-  return `<span class="journal" title="${esc(version||journal(p))}">${ext(version?'arXiv':citation[p.journal]||abbr(p.journal),link)}${pdf}</span>`;
+  const label=pinned||!p.doi?arxiv:citation[p.journal]||abbr(p.journal);
+  const second=pinned&&p.doi&&!version?ext('DOI','https://doi.org/'+p.doi):pdf;
+  return `<span class="journal" title="${esc(pinned||journal(p))}">${ext(label,link)}${second}</span>`;
 }
 const originalTitles=()=>param.lang==='en';
 function table(rows,opts={}){
   const {who='',dates=false,mini=false}=opts;
   const eng=originalTitles(),expand=param.open==='1';
   const head=mini?`<div class="lit-table mini ${param.more==='1'?'extended':''} dated">
-    <div class="lit-head"><span>日期</span><span>题名</span><span>作者</span><span>来源与原文</span></div>`:lit.start(dates,who);
+    <div class="lit-head"><span title="预印本按所列版本的提交日，期刊论文按上线日">日期</span><span>题名</span><span>作者</span><span>来源与原文</span></div>`:lit.start(dates,who);
   return `${head}
     ${rows.map((p,i)=>{
       const mid=esc(p.id);
@@ -342,7 +362,7 @@ function table(rows,opts={}){
       const title=eng||!p.cn?plain(p.title):p.cn;
       const note=current==='radar'&&CATALOG.remarks[p.ax];
       return `<article class="pub" data-id="${mid}"><div class="lit">
-        <time datetime="${esc(dates?eventDate:p.year)}" title="${esc(p.event?dateText(p):p.year)}">${esc(date)}${dates&&!p.date?'*':''}</time>
+        <time datetime="${esc(dates?eventDate:p.year)}" title="${esc(dateText(p)||p.year)}">${esc(date)}${dates&&!p.date?'*':''}</time>
         <button class="paper-name" data-toggle="${mid}" aria-expanded="${expand}" aria-controls="info-${mid}" title="${esc(eng?p.cn:plain(p.title))}">${icon('next',13)}<span>${rich(title)}${note?`<small class="paper-note">${rich(note)}</small>`:''}</span></button>
         ${mini?'':lit.cells(p)}
         <span class="authors">${shortAuthors(p,who)}</span>
@@ -510,10 +530,10 @@ function library(pool,who=''){
     </div>
     ${hits.length?table(page.rows,{who,dates:isRadar}):empty(when==='range'&&from>to?'起始日期应早于截止日期。':'没有符合条件的文献。',base)}
     ${page.nav}
-    ${muted(isRadar?'日期对应预印本公告、修订或期刊发表。':'已知在线发表日期与期刊卷年分别列示。可展开题名查看完整书目。')}`;
+    ${muted(isRadar?'展开题名可查看首版提交、所引修订版和期刊上线日期。':'期刊按卷年排列，已核实的上线日期在展开后列出。')}`;
 }
 function radarPage(){
-  return heading('研究论文','收录至 '+db.date,go('浏览论文主题','#topics'))+library(radar);
+  return heading('研究论文','收录至 '+db.date+'　·　日期按所列 arXiv 版本的提交日（UTC）或期刊上线日排列。',go('浏览论文主题','#topics'))+library(radar);
 }
 function about(){
   const stats=window.guideMetrics;
@@ -525,14 +545,15 @@ function about(){
     <h2>研究简报</h2>
     <p>“重点进展”侧重对长期问题给出答案、突破关键限制，或为一类问题建立新方法的工作。“论文选读”收录适用范围较具体的定理、反例、方法与实验结果。选题综合考虑问题的难度、相较已有工作的推进幅度和结论的适用范围。分栏反映本站的阅读判断。</p>
     <p>蓝色主题名直接进入研究专题。点主要进展可展开论文信息，勾选“显示前期工作”可查背景文献。研究专题可切换紧凑列表和详细介绍。</p>
-    <p>同一问题的论文按所引版本的公告、修订或期刊上线日期排列。按月份检索时保留整组，便于对照。预印本按所引版本叙述，核对了主要结论和适用条件，未逐步复核证明。</p>
+    <p>同一问题的论文按简报所引版本的提交日期或期刊上线日期排列。按月份检索时保留整组，便于对照。预印本按所引版本叙述，核对了主要结论和适用条件，未逐步复核证明。</p>
     <h2>作者与书目</h2>
     <p>已核对的中文姓名支持姓在前、名在前的拼音检索，可省略空格与连字符。同一英文拼写可能对应不同作者，中文姓名只标在已核对的论文上。引用和导出保留原始署名。</p>
     <p>部分作者另有个人论文目录，可从${lnk('学术资源 · 研究者主页','#resources?section=research')}进入。目录中的早期文献单独检索。本站为独立整理的学术资料，内容不代表任何机构或课题组。</p>
     <h2 id="sources" tabindex="-1">数据来源</h2>
     <p>${ext('arXiv 公告','https://arxiv.org/catchup')}用于核对预印本和版本记录。${ext('Crossref','https://www.crossref.org/')}和${ext('zbMATH Open','https://zbmath.org/')}用于检索期刊文献和补查书目。正式发表信息依据出版商记录或原论文核对。个人目录随本站书目更新，浏览时不向外部数据库发送检索词。</p>
     <h2 id="policy" tabindex="-1">筛选方法与日期</h2>
-    <p>根据研究问题、主要结果和方法与可积系统的关系选目。新预印本按公告日，实质修订按修订公告日，期刊论文按首次正式上线日排序。DOI 注册日、卷期分配日和本站收录日可能与这些日期不同。</p>
+    <p>首页与研究论文的日期对应所列文献。新预印本取 arXiv 首版提交日，实质修订取入选版本的提交日，均按 UTC 计。期刊发表取正式上线日。按日期排序和筛选使用同一日期，带 * 的日期仅表示本站收录日。</p>
+    <p>arXiv 公告日可能晚于提交日，期刊上线日也可能早于卷期年份。展开题名可查已核对的不同日期。“最近一次收录”按本站更新批次筛选，同一批中的论文可以有不同的提交日期。</p>
     <p>用 DOI 和 arXiv 编号合并同一工作。已收录的预印本见刊后补充期刊信息。新增主要定理、方法、实验或改变主要结论的修订记为实质修订。文字、排版和书目更正不另列。更新次数和篇数取决于可核实的研究进展。</p>
     <h2>使用说明</h2>
     <p>按 / 搜索。收藏和个人书签只保存在当前浏览器。${location.protocol==='file:'?'本地版复制的链接指向本机文件。':''}本站原创内容采用 CC BY-SA 4.0 许可，代码和 KaTeX 采用 MIT 许可。外部资料的权利归原作者和出版机构所有。</p>

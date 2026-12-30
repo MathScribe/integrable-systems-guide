@@ -25,8 +25,11 @@ is generated; raw source pages and editorial judgments are not copied into the s
   annotations use `reading_note.lead/detail/method_scope`. Reviewed overrides in the catalogue expire on an event date change.
 - Merged: paper `tags` and entry `structure_tags` become paper `keywords`; categories
   also move to the bibliography. Keywords remain searchable, not extra UI filters.
-- Retained: `signal_date` and `signal_type`, because new, revised and published events
-  differ. The record's submitted/updated/published dates have separate meanings.
+- `signal_date` and `signal_type` identify the selected event. For a major revision,
+  `signal_version` and `version_date` pin the selected arXiv version independently
+  of later metadata changes. Additional historical `version_dates` on the paper
+  keep older citations verifiable. Display, sorting and date filters use the
+  cited version's UTC date or the journal's formal online date.
 - Retained: `metadata_checked_at`, `metadata_note` and optional exact `submitted_at`
   preserve verification context. They are not shown as recommendation badges.
 - Journal DOI is retained. An arXiv-issued DOI is derivable and no longer duplicated.
@@ -51,9 +54,9 @@ as a compact row with primary links. Historical missing online dates
 are explicit `signal_date: null`, allowed only with journal DOI, citation year,
 primary `event_source` and valid `added_on`. A publisher's Crossref deposit is an
 acceptable primary metadata source. `added_on` is the actual site intake date,
-not a claim about first discovery or publication. Ordering and time filters use
-`signal_date` when known, otherwise `added_on`; the fallback is never printed as
-a publication date. Known event dates are never replaced by newer intake dates.
+not a claim about first discovery or publication. Only a journal entry without
+a verified day may fall back to `added_on`, marked explicitly as an intake.
+Known event dates are never replaced by newer intake dates.
 Keep issue years (including next-year assignments) in the citation. Reconcile
 missing optional fields on a later successful source pass, without repeated
 publisher retries or an active pending item solely for those fields.

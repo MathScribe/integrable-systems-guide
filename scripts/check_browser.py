@@ -48,7 +48,7 @@ def check(page, url, output):
     })""")
     print('Inventory',summary,flush=True)
     assert summary==dict(radar=952,date='2026-12-29',papers=1043,lastBatch=26,ling=97,shared=6,
-                         names=122,briefs=16,sources=29,problems=6,resources=57)
+                         names=122,briefs=16,sources=29,problems=6,resources=61)
     assert ev("!db.study && !db.people && !CATALOG.dossiers")
     text=ev("JSON.stringify([db,CATALOG])")
     assert not any(t in text for t in ['CNM0031','研究提示词','在组时间','研究计划','人物调查',
@@ -89,6 +89,12 @@ def check(page, url, output):
     assert ev("searchPapers(radar,'凌黎明 DNLS').length===searchPapers(radar,'LingLiMing DNLS').length")
     assert ev("searchFor('LiuQingping')[0][1][0][0]==='刘青平 · Qingping Liu'")
     assert not loc('footer a[href*=group-work]').count()
+    assert loc('header .repo-link').get_attribute('href')=='https://github.com/MathScribe/integrable-systems-guide'
+    assert ev("radar.every((p,i)=>!i||radar[i-1].paperDate>=p.paperDate)")
+    assert ev("radar.filter(p=>p.event==='major-revision').every(p=>p.version!=='v1'&&p.versions[p.version]===p.paperDate)")
+    assert ev("biblio.get('2612.45347').paperDate==='2026-12-28'&&biblio.get('2612.45347').announced==='2026-12-29'")
+    assert ev("biblio.get('2608.16296').paperDate==='2026-11-13'&&biblio.get('2608.16296').online==='2026-12-09'")
+    assert ev("biblio.get('10.1103/vbsx-xyjm').paperDate==='2026-08-10'")
     assert ev("searchPapers(radar,'张翼').length===1&&searchPapers(radar,'张勇').length===2")
     assert ev("searchPapers(radar,'刘青平').some(p=>p.ax==='2612.44195')")
     assert ev("searchPapers(radar,'虞国富').some(p=>p.ax==='2612.44567')")
@@ -159,7 +165,7 @@ def check(page, url, output):
     assert loc('.digest-table thead th').all_text_contents()==['研究主题','研究背景','日期','作者','主要进展','来源与原文']
     assert loc('.digest-detail:visible,.digest-note:visible,.digest-prior:visible,.tex-fallback').count()==0
     assert ev("new Set(briefs.flatMap(b=>b.works)).size===29")
-    assert ev("briefs.every(b=>b.dates.every((d,i)=>d===b.works[i].date&&d<=b.dates[0]))")
+    assert ev("briefs.every(b=>b.dates.every((d,i)=>d===sourceDate(b.works[i],b.sources[i])&&d<=b.dates[0]))")
     assert ev("briefs.flatMap(b=>b.dates).filter(d=>d<'2026-12').length===17")
     assert ev("""briefs.every(b=>b.works.every((p,i)=>p.event&&p.date<=b.updated&&
        (b.sources[i]===p.doi||b.sources[i].startsWith(p.ax+'v'))))""")
@@ -175,6 +181,8 @@ def check(page, url, output):
         sources[i].href===(b.sources[i]===p.doi?'https://doi.org/':'https://arxiv.org/abs/')+b.sources[i]);
     })""")
     assert loc('.brief-source [href*="doi.org"]').count()==3
+    assert loc('[data-id=paper-arxiv-2609-16414] time').get_attribute('datetime')=='2026-09-19'
+    assert '2026-09-19' in loc('[data-id=paper-arxiv-2609-16414] time').get_attribute('title')
     assert loc('#brief-bo-weight .digest-record').count()==4
     assert loc('#brief-half-wave .digest-record').count()==2
     def check_table():
@@ -596,7 +604,7 @@ def check(page, url, output):
     page.select_option('.sel-when','range')
     page.fill('[data-key=from]','2026-12-15')
     page.fill('[data-key=to]','2026-12-15')
-    assert ev("activeList.length&&activeList.every(p=>p.date==='2026-12-15')")
+    assert ev("activeList.length&&activeList.every(p=>p.paperDate==='2026-12-15')")
     visit('radar')
     for q in ('2612.44195','https://arxiv.org/pdf/2612.35928v1.pdf','https://doi.org/10.1111/sapm.70340'):
         page.fill('#filter',q)
@@ -642,11 +650,14 @@ def check(page, url, output):
     page.select_option('.sel-model','')
     count(952)
     visit('resources')
-    assert loc('[data-resource]').count()==45 and loc('.resource-block').count()==7
+    assert loc('[data-resource]').count()==49 and loc('.resource-block').count()==7
     assert loc('.resource-lines a[href*="codeberg"]').count()==0
     assert loc('.site-children a[href*="dlmf.nist.gov"]').count()==4
     assert loc('.sec-learn a[href*="codeberg"]').count()==0
     assert loc('.sec-review a[href*="0712.0849"]').count()==1
+    assert loc('[data-resource=hietarinta] a[href="https://arxiv.org/pdf/solv-int/9708006"]').count()==1
+    assert loc('[data-resource=hietarinta] .site-children a[href*="doi.org/10.1063/"]').count()==4
+    assert not loc('[href*="users.utu.fi/hietarin"]').count()
     shot('resources')
     assert not loc('a[href="#group-work"]').count()
     click('.other-links a[href*="section=research"]')
@@ -718,7 +729,7 @@ def check(page, url, output):
     page.goto(url+'?batch=new-preprint')
     page.wait_for_function("()=>current==='radar'&&activeList.length===22&&activeList.every(p=>p.event==='new-preprint'&&p.batch)")
     page.goto(url+'?period=custom&from=2026-12-15&to=2026-12-15')
-    page.wait_for_function("()=>current==='radar'&&param.when==='range'&&activeList.length>0&&activeList.every(p=>p.date==='2026-12-15')")
+    page.wait_for_function("()=>current==='radar'&&param.when==='range'&&activeList.length>0&&activeList.every(p=>p.paperDate==='2026-12-15')")
     page.goto(url+'#home')
     page.wait_for_function("()=>current==='home'")
     routes=ev("""()=>{
@@ -783,6 +794,14 @@ def check(page, url, output):
                 click('#menu')
                 click('#nav a[href="#brief"]')
                 wait('.brief-entry')
+    visit('problem?id=three-soliton&part=ref-hiet')
+    click('#ref-hiet a[href*="Hietarinta"]')
+    wait('[data-resource=hietarinta]')
+    visit('radar?q=2608.16296')
+    click('.paper-name')
+    assert loc('.lit time').get_attribute('datetime')=='2026-11-13'
+    assert loc('.lit a[href$="2608.16296v2"]').count()==1
+    assert all(day in loc('.detail').inner_text() for day in ['2026-08-17','2026-11-13','2026-11-16','2026-12-09'])
     print("Browser issues",errors[:15],flush=True)
     assert not errors
 

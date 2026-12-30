@@ -4,7 +4,8 @@
 function createBookmarks(){
   const catalogue={search:'文献检索',latest:'论文动态',sites:'专业网站',learn:'课程与讲义',review:'综述与问题集',talks:'会议与讨论班',tools:'计算与公式'};
   const sections={...catalogue,notes:'个人学习笔记',research:'研究者主页',mine:'个人书签'};
-  const families={integrable:['soliton-gas'],'nls-atlas':['nls-proof'],dlmf:['theta','weierstrass','painleve','saddles'],'ling-scut':['ling']};
+  const families={integrable:['soliton-gas'],'nls-atlas':['nls-proof'],dlmf:['theta','weierstrass','painleve','saddles'],'ling-scut':['ling'],
+    hietarinta:['hietarinta-i','hietarinta-ii','hietarinta-iii','hietarinta-iv']};
   const feed=['si','ps','ap','mp','pr','optics'];
   const key='is-guide-private-links-v1';
   const path=id=>'#link-'+id;
@@ -45,7 +46,8 @@ function createBookmarks(){
   }
   function row(r,children=[]){
     const more=children.map(id=>smallLink(byId(id),id==='ling'?'本站论文目录 · '+groupWorks.length+' 条':undefined)).join('');
-    return `<div class="link-row" data-resource="${esc(r.id)}"><div>${link(r)}<p>${esc(r.desc)}</p>
+    const pdf=r.id==='hietarinta'?'　'+ext('讲义 PDF',r.url.replace('/abs/','/pdf/')):'';
+    return `<div class="link-row" data-resource="${esc(r.id)}"><div>${link(r)}${pdf}<p>${esc(r.desc)}</p>
       ${more?`<div class="site-children">${more}</div>`:''}</div>
       <div class="tools">${custom.has(r.id)?`<button class="edit-link" data-edit="${esc(r.id)}">编辑</button>`:''}${star(path(r.id))}</div></div>`;
   }

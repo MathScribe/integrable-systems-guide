@@ -24,9 +24,15 @@
 - `data/paper-catalog.json` 按稳定论文编号保存 `cn`、`tags`，可选 `units` 及与文献日期绑定的 `review`。修订时重新确认数学术语、题名、署名和相应结论。`data/taxonomy.json` 保存五组主题与检索别名，`src/literature.js` 按这些标注显示可选列。
 - `data/author-names.json` 中每个 `refs` 元素记录论文编号、从 1 开始的作者位置和原始拼写。`en` 采用名在前的标准拼写，`other` 收录有公开依据的全拼和变体。姓名顺序、连字符、声调与空格用于检索。新论文须重新核实身份，避免把中文姓名自动应用于同名作者。原文署名及 BibTeX 不作替换。
 - `data/group-work.yml` 与 `data/bibliography.json` 保存个人书目的公开身份及逐条核实的书目。按 DOI 和 arXiv 编号与研究论文去重。历史书目在本人目录内检索，新增的近期论文可根据已确认的署名关联。
-- `content/briefs.js` 维护简报。`rows` 每行包含 arXiv 固定版本或 DOI、公告或上线日期及主要结果。`earlier` 保存问题背景和原始出处。选题以问题与主要结果为依据，可跨月组织。`content/reading.js` 放论文短注。首页选读顺序在 `src/research.js` 中设置。
+- `content/briefs.js` 维护简报。`rows` 每行包含 arXiv 固定版本或 DOI、所引版本的 UTC 提交日或期刊上线日及主要结果。若简报引用的是另一版，需保留对应版本的日期，构建时会逐条核对。`earlier` 保存问题背景和原始出处。选题以问题与主要结果为依据，可跨月组织。`content/reading.js` 放论文短注。首页选读顺序在 `src/research.js` 中设置。
 - `content/questions.js`、`content/waves.js`、`content/benjamin-ono.js` 维护专题。`origins` 记录作者年份、出处类型与原文位置。`finding` 与 `scope` 分别用于紧凑和详细列表。每篇正文分三节，使用 `[[key]]` 引用 `refs` 文献，计算或图示放入 `supplement`，`aliases` 保留旧锚点。`src/profiles.js` 绘制示例。
 - `content/resources.json` 只收公开书签。读者自建的链接与收藏保存在本机。不得以整目录复制的方式引入调研文件。
+
+## 日期与版本
+
+首页、研究论文、静态列表和日期筛选共用 `paperDate`。首发取 `submitted`，实质修订取 `signal_version` 所对应的 `version_date`，期刊发表取正式上线日。arXiv 版本日期按 UTC。期刊卷年仍用于期刊引文与 BibTeX。
+
+`signal_date` 仍记录来源公告或期刊上线日，用于更新记录。arXiv 公告日在有对应来源时随展开信息显示。不能从论文的提交时间推算公告日。简报月份按该简报实际引用的版本计算。
 
 ## 构建流程
 

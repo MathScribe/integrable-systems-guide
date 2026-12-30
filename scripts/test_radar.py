@@ -32,7 +32,7 @@ def sample_entry(paper_id: str = "arxiv:2607.13773") -> dict[str, object]:
 
 def test_component_contract():
     entry = sample_entry()
-    paper = {"title":"<example>", "authors":["Ada & Bob"], "arxiv_id":"2607.13773"}
+    paper = {"title":"<example>", "authors":["Ada & Bob"], "arxiv_id":"2607.13773","submitted":"2026-07-14"}
     registry = {entry["paper_id"]:paper}
     render_radar.validate_frontier_entry(entry, registry)
     for fields in ({"directions":["waves","waves"]}, {"directions":["invalid"]},
@@ -55,6 +55,21 @@ def test_component_contract():
     assert 'id="paper-arxiv-2607-13773"' in html and "&lt;example&gt;" in html
     assert "Ada &amp; Bob" in html and "https://arxiv.org/abs/2607.13773" in html
     assert all(v in html for v in entry["reading_note"].values())
+    assert item["paperDate"]=="2026-07-14" and item["date"]=="2026-07-15"
+    versioned = dict(paper,version="v3",updated="2026-08-07")
+    revision = dict(entry,signal_type="major-revision",signal_version="v2",
+                    version_date="2026-07-24",signal_date="2026-07-27")
+    render_radar.validate_frontier_entry(revision, {entry["paper_id"]:versioned})
+    row, = radar([revision],{entry["paper_id"]:versioned},set())
+    assert row["version"]=="v2" and row["paperDate"]=="2026-07-24"
+    assert row["versions"]=={"v1":"2026-07-14","v2":"2026-07-24","v3":"2026-08-07"}
+    for delta in ({"signal_version":"v1"},{"signal_version":"v4"},{"version_date":"2026-07-28"},
+                  {"event_source":"https://arxiv.org/catchup/nlin.SI/2026-07-28?abs=False&page=1"}):
+        try:
+            render_radar.validate_frontier_entry({**revision,**delta},{entry["paper_id"]:versioned})
+        except ValueError:
+            continue
+        raise AssertionError("Revision with inconsistent date or version accepted")
 
 
 def test_intake():

@@ -59,18 +59,28 @@ def static_list(db):
 <title>研究论文 · 可积系统指南</title><style>body{margin:2em auto;padding:0 4%;max-width:70em;
 font:16px/1.7 system-ui;color:#182c4c;overflow-wrap:anywhere}a{color:#194eab}h2,p{margin:.35em 0}
 article{border-top:1px solid #dae3f0;padding:.65em 0}h2{font-size:1.05em}:target{background:#eff6ff}</style>
-</head><body><a href="./papers/">返回研究论文</a><h1>研究论文</h1>"""
+</head><body><a href="./papers/">返回研究论文</a>　<a href="https://github.com/MathScribe/integrable-systems-guide" rel="noreferrer">GitHub</a><h1>研究论文</h1>"""
     for p in db["papers"]:
         if not p.get("event"):
             continue
         ident = p["id"]
         links = []
-        for key, base in (("ax", "https://arxiv.org/abs/"), ("doi", "https://doi.org/")):
-            if p[key]:
-                links.append(f'<a href="{base}{escape(p[key])}">{escape(p[key])}</a>')
+        if p["ax"]:
+            code = escape(p["ax"] + p.get("version", ""))
+            links.append(f'<a href="https://arxiv.org/abs/{code}">arXiv:{code}</a>')
+        if p["doi"]:
+            doi = escape(p["doi"])
+            links.append(f'<a href="https://doi.org/{doi}">{doi}</a>')
         yield f'<article id="{ident}"><h2><a href="./#{ident}">{escape(p["cn"])}</a></h2>'
         yield f'<p>{escape(p["title"])}</p><p>{escape(" · ".join(p["authors"]))}</p>'
-        citation = " · ".join(escape(str(v)) for v in [p["date"] or p["added"],p["journal"],p["volume"],p["pages"]] if v)
+        label = {"new-preprint":"首版提交", "major-revision":"修订提交", "journal-publication":"期刊上线"}[p["event"]]
+        when = (label if p["date"] else "本站收录") + " " + p["paperDate"]
+        dates = [when]
+        if p.get("announced"):
+            dates.append("arXiv 公告 " + p["announced"])
+        if p.get("online") and p["event"]!="journal-publication":
+            dates.append("期刊上线 " + p["online"])
+        citation = " · ".join(escape(str(v)) for v in [*dates,p["journal"],p["volume"],p["pages"],p["year"] if p["journal"] else ""] if v)
         yield f'<p>{citation}　{" · ".join(links)}</p>'
         if p.get("lead"):
             yield '<details><summary>论文提要</summary>'+''.join(
