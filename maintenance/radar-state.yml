@@ -2,79 +2,79 @@ schema_version: 2
 sources:
   arxiv_nlin_si:
     kind: arxiv-announcement
-    announced_through: '2026-12-29'
+    announced_through: '2026-12-31'
     last_status: complete
-    coverage_note: 'Dec 27–29: 45 dated pages in 15 categories, 1710 distinct listings (Dec 27 and 28 empty). Three supplemental primary-category checks
-      on Dec 29.'
+    coverage_note: 'Dec 30–31: 30 dated pages across 15 categories, 1117 distinct paper-day records. Two supplemental primary-category checks (math.RT
+      and math.OC) on Dec 30.'
     replacements:
       last_status: complete
-      checked_through: '2026-12-29'
+      checked_through: '2026-12-31'
       open_gaps: []
-      coverage_note: Screened replacements separately. Compared nine pairs of versions and checked six registered v5+ histories. Catchup excludes changes
-        after v5 and journal-reference-only updates.
-    checked_at: '2026-12-29T11:46:23.965273Z'
+      coverage_note: Screened 347 replacements separately. Compared ten pairs of PDFs and checked six registered v5+ histories. Catchup omits replacements
+        after v5 and journal-reference-only changes.
+    checked_at: '2026-12-31T02:57:10.129257Z'
   arxiv_nlin_ps:
     kind: arxiv-announcement
-    announced_through: '2026-12-29'
+    announced_through: '2026-12-31'
     last_status: complete
-    coverage_note: 'Dec 27–29: 45 dated pages in 15 categories, 1710 distinct listings (Dec 27 and 28 empty). Three supplemental primary-category checks
-      on Dec 29.'
+    coverage_note: 'Dec 30–31: 30 dated pages across 15 categories, 1117 distinct paper-day records. Two supplemental primary-category checks (math.RT
+      and math.OC) on Dec 30.'
     replacements:
       last_status: complete
-      checked_through: '2026-12-29'
+      checked_through: '2026-12-31'
       open_gaps: []
-      coverage_note: Screened replacements separately. Compared nine pairs of versions and checked six registered v5+ histories. Catchup excludes changes
-        after v5 and journal-reference-only updates.
-    checked_at: '2026-12-29T11:46:23.965273Z'
+      coverage_note: Screened 347 replacements separately. Compared ten pairs of PDFs and checked six registered v5+ histories. Catchup omits replacements
+        after v5 and journal-reference-only changes.
+    checked_at: '2026-12-31T02:57:10.129257Z'
   arxiv_cross_category:
     kind: arxiv-announcement
-    announced_through: '2026-12-29'
+    announced_through: '2026-12-31'
     last_status: complete
-    coverage_note: 'Dec 27–29: 45 dated pages in 15 categories, 1710 distinct listings (Dec 27 and 28 empty). Three supplemental primary-category checks
-      on Dec 29.'
+    coverage_note: 'Dec 30–31: 30 dated pages across 15 categories, 1117 distinct paper-day records. Two supplemental primary-category checks (math.RT
+      and math.OC) on Dec 30.'
     replacements:
       last_status: complete
-      checked_through: '2026-12-29'
+      checked_through: '2026-12-31'
       open_gaps: []
-      coverage_note: Screened replacements separately. Compared nine pairs of versions and checked six registered v5+ histories. Catchup excludes changes
-        after v5 and journal-reference-only updates.
-    checked_at: '2026-12-29T11:46:23.965273Z'
+      coverage_note: Screened 347 replacements separately. Compared ten pairs of PDFs and checked six registered v5+ histories. Catchup omits replacements
+        after v5 and journal-reference-only changes.
+    checked_at: '2026-12-31T02:57:10.129257Z'
     additional_category_window:
       category: cond-mat.quant-gas
       from: '2026-09-14'
-      through: '2026-12-29'
-      note: Validated cond-mat.quant-gas pages for Dec 27–29.
+      through: '2026-12-31'
+      note: Validated cond-mat.quant-gas pages for Dec 30–31.
   crossref:
     kind: ranked-title-backstop
     reconciliation_checked_at: '2026-12-29T11:57:33.010024Z'
     reconciliation_cadence: weekly
-    reconciliation_note: 49 title and first-author queries completed, including retries, with two exact matches. Reconciled one journal citation also found
-      in the mathematics index.
+    reconciliation_note: 49 title and first-author queries completed, including retries, with two exact matches. Reconciled one journal citation also
+      found in the mathematics index.
     overlap_days: 3
-    title_query_note: Dec 24–29 overlap. All 16 ranked first-online queries completed including one timeout retry, with 443 raw rows and one phrase match.
-    online_query_through: '2026-12-29'
+    title_query_note: Dec 26–31 overlap. All 16 ranked online-date queries completed, with 470 raw rows and three phrase matches.
+    online_query_through: '2026-12-31'
     online_status: complete
-    registration_query_through: '2026-12-29'
+    registration_query_through: '2026-12-31'
     registration_status: complete
-    registration_note: The five DOI-created queries returned 169 rows and two phrase matches. Creation dates were used for discovery only.
+    registration_note: Five DOI-creation queries completed with 171 rows and four matches. Registration is discovery evidence only.
     reconciliation_last_attempt_at: '2026-12-29T11:57:33.010024Z'
     reconciliation_last_status: complete
     reconciliation_open_queries: []
   zbmath:
     kind: mathematical-index-backstop
     cadence: biweekly
-    checked_at: '2026-12-12T02:15:34Z'
-    last_status: partial
-    coverage_note: Nov 12–Dec 29 overlap. Eight pages returned 800 of 817 distinct MSC records, 74 with datestamps in the window. The previous successful
-      Dec 12 watermark is retained.
+    checked_at: '2026-12-31T03:01:15.863828Z'
+    last_status: complete
+    coverage_note: Nov 12–Dec 31 overlap. A bounded nine-page run with a temporary ten-page cap returned all 818 distinct MSC records. 77 had datestamps
+      in the window. Two earlier preprints matched formal publications.
     publication_years:
     - 2026
     - 2027
-    last_attempt_at: '2026-12-29T11:46:48.539435Z'
-    last_attempt_status: partial
+    last_attempt_at: '2026-12-31T03:02:07.875572Z'
+    last_attempt_status: complete
   publisher_verification:
     kind: candidate-verification
-    checked_at: '2026-12-29T11:57:33.010024Z'
+    checked_at: '2026-12-31T03:12:41.530837Z'
     last_status: candidate-only
-    coverage_note: Verified the Nov 20 first-online deposit and assigned citation of 10.1111/sapm.70340. An accepted manuscript was not treated as a formal
-      journal publication. Candidate checks only.
+    coverage_note: Verified the Dec 30 version of record of 10.1007/s44198-026-00490-x against the publisher and Crossref. Reconciled two November
+      citations without changing the original arXiv events. Accepted manuscripts were excluded.

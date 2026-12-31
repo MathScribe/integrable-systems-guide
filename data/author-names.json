@@ -97,7 +97,7 @@
   {"zh":"陈明明","en":"Mingming Chen","other":[],"refs":[["paper-arxiv-2606-22438",3,"Mingming Chen"]]},
   {"zh":"许晓雪","en":"Xiaoxue Xu","other":[],"refs":[["paper-arxiv-2610-31347",1,"Xiaoxue Xu"]]},
   {"zh":"沈守枫","en":"Shou-Feng Shen","other":[],"refs":[["paper-arxiv-2610-28233",3,"Shou-Feng Shen"]]},
-  {"zh":"张翼","en":"Yi Zhang","other":[],"refs":[["paper-arxiv-2611-34522",3,"Yi Zhang"]]},
+  {"zh":"张翼","en":"Yi Zhang","other":[],"refs":[["paper-arxiv-2611-34522",3,"Yi Zhang"],["paper-arxiv-2612-45865",2,"Yi Zhang"]]},
   {"zh":"闻小永","en":"Xiao-Yong Wen","other":[],"refs":[["paper-doi-10-1007-s12346-026-01624-8",2,"Xiao-Yong Wen"],["paper-arxiv-2607-07345",4,"Xiao-Yong Wen"]]},
   {"zh":"孙莹莹","en":"Ying-ying Sun","other":["Yingying Sun"],"refs":[["paper-arxiv-2612-20087",2,"Ying-ying Sun"]]},
   {"zh":"黄林","en":"Lin Huang","other":[],"refs":[["paper-doi-10-7566-jpsj-96-014001",3,"Lin Huang"],["paper-doi-10-1111-sapm-70345",2,"Lin Huang"]]},
@@ -120,5 +120,13 @@
   {"zh":"杜仲","en":"Zhong Du","other":[],"refs":[["paper-doi-10-1140-epjb-s10051-026-01249-5",3,"Zhong Du"]]},
   {"zh":"王雷","en":"Lei Wang","other":[],"refs":[["paper-arxiv-2612-33077",2,"Lei Wang"],["paper-arxiv-2611-41154",2,"Lei Wang"],["paper-doi-10-1016-j-jde-2026-114897",2,"Lei Wang"],["paper-arxiv-2607-17955",2,"Lei Wang"],["paper-arxiv-2607-10954",3,"Lei Wang"]]},
   {"zh":"冯宝峰","en":"Bao-Feng Feng","other":[],"refs":[["paper-arxiv-2612-17822",2,"Bao-Feng Feng"],["paper-arxiv-2612-02722",2,"Bao-Feng Feng"],["paper-arxiv-2611-26354",2,"Bao-Feng Feng"],["paper-arxiv-2507-03880",4,"Bao-Feng Feng"],["paper-doi-10-1088-1751-8121-aebcf1",2,"Bao-Feng Feng"],["paper-arxiv-2607-06409",1,"Bao-Feng Feng"],["paper-arxiv-2607-04756",5,"Bao-Feng Feng"],["paper-doi-10-1016-j-physd-2016-03-012",2,"Bao-Feng Feng"],["paper-doi-10-1103-physreve-93-052227",1,"Bao-Feng Feng"],["paper-doi-10-1016-j-nonrwa-2017-08-013",2,"Bao-Feng Feng"],["paper-doi-10-1111-sapm-12287",1,"Bao‐Feng Feng"],["paper-doi-10-1098-rspa-2020-0853",1,"Bao-Feng Feng"],["paper-doi-10-1016-j-cnsns-2021-105896",4,"Bao-Feng Feng"],["paper-doi-10-1016-j-physd-2021-132954",2,"Bao-Feng Feng"],["paper-doi-10-1016-j-physd-2022-133332",1,"Bao-Feng Feng"],["paper-doi-10-1103-physreve-96-026202",1,"Bao-Feng Feng"]]},
-  {"zh":"马文秀","en":"Wen-Xiu Ma","other":[],"refs":[["paper-doi-10-1016-j-nuclphysb-2026-117703",5,"Wen-Xiu Ma"],["paper-doi-10-1016-j-physd-2026-135406",1,"Wen-Xiu Ma"],["paper-doi-10-3390-sym13030512",2,"Wen-Xiu Ma"]]}
+  {"zh":"马文秀","en":"Wen-Xiu Ma","other":[],"refs":[["paper-doi-10-1016-j-nuclphysb-2026-117703",5,"Wen-Xiu Ma"],["paper-doi-10-1016-j-physd-2026-135406",1,"Wen-Xiu Ma"],["paper-doi-10-3390-sym13030512",2,"Wen-Xiu Ma"]]},
+  {"zh":"徐帆","en":"Fan Xu","other":[],"refs":[["paper-arxiv-2612-47839",1,"Fan Xu"],["paper-arxiv-2612-46708",1,"Fan Xu"]]},
+  {"zh":"张磊","en":"Lei Zhang","other":[],"refs":[["paper-arxiv-2612-47839",3,"Lei Zhang"],["paper-arxiv-2612-46708",3,"Lei Zhang"],["paper-arxiv-2612-38846",1,"Lei Zhang"]]},
+  {"zh":"刘斌","en":"Bin Liu","other":[],"refs":[["paper-arxiv-2612-38846",2,"Bin Liu"]]},
+  {"zh":"段金桥","en":"Jinqiao Duan","other":[],"refs":[["paper-arxiv-2612-45797",2,"Jinqiao Duan"]]},
+  {"zh":"高洪俊","en":"Hongjun Gao","other":[],"refs":[["paper-arxiv-2612-45797",3,"Hongjun Gao"]]},
+  {"zh":"杨钊","en":"Zhao Yang","other":[],"refs":[["paper-arxiv-2612-46173",1,"Zhao Yang"]]},
+  {"zh":"刁怀安","en":"Huaian Diao","other":[],"refs":[["paper-arxiv-2612-47789",1,"Huaian Diao"]]},
+  {"zh":"朱晓宝","en":"Xiaobao Zhu","other":[],"refs":[["paper-arxiv-2612-48248",2,"Xiaobao Zhu"]]}
 ]
